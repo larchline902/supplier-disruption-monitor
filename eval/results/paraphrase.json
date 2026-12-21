@@ -1,0 +1,1562 @@
+{
+ "items": 187,
+ "rewrites": 361,
+ "dropped": [
+  {
+   "id": "D1-012.a",
+   "attempts": 2,
+   "missing": [
+    "4"
+   ],
+   "error": null
+  },
+  {
+   "id": "D1-015.a",
+   "attempts": 2,
+   "missing": [
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "D1-015.b",
+   "attempts": 2,
+   "missing": [
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "D2-018.b",
+   "attempts": 2,
+   "missing": [
+    "may"
+   ],
+   "error": null
+  },
+  {
+   "id": "D3-008.a",
+   "attempts": 2,
+   "missing": [
+    "1"
+   ],
+   "error": null
+  },
+  {
+   "id": "D3-008.b",
+   "attempts": 2,
+   "missing": [
+    "1"
+   ],
+   "error": null
+  },
+  {
+   "id": "D3-014.a",
+   "attempts": 2,
+   "missing": [
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "D4-010.a",
+   "attempts": 2,
+   "missing": [
+    "japanese-made"
+   ],
+   "error": null
+  },
+  {
+   "id": "DX-038.a",
+   "attempts": 2,
+   "missing": [
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "DX-038.b",
+   "attempts": 2,
+   "missing": [
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "DX-041.a",
+   "attempts": 2,
+   "missing": [
+    "1",
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "DX-041.b",
+   "attempts": 2,
+   "missing": [
+    "1",
+    "2"
+   ],
+   "error": null
+  },
+  {
+   "id": "DX-052.b",
+   "attempts": 2,
+   "missing": [
+    "korea"
+   ],
+   "error": null
+  }
+ ],
+ "usd": 2.6542987,
+ "api_calls": 0,
+ "cache_hits": 1162,
+ "cells": {
+  "full a dev": {
+   "n": 73,
+   "metrics": {
+    "relevance": {
+     "precision": 0.9444444444444444,
+     "recall": 0.9807692307692307,
+     "f1": 0.9622641509433962,
+     "tp": 51,
+     "fp": 3,
+     "fn": 1
+    },
+    "event_type": {
+     "accuracy": 0.9807692307692307,
+     "n": 52
+    },
+    "severity": {
+     "exact": 0.7692307692307693,
+     "within_one": 0.9807692307692307,
+     "n": 52
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.9047619047619048,
+      "recall": 0.9743589743589743,
+      "f1": 0.9382716049382716,
+      "tp": 38,
+      "fp": 4,
+      "fn": 1
+     },
+     "site": {
+      "precision": 0.9166666666666666,
+      "recall": 0.88,
+      "f1": 0.8979591836734694,
+      "tp": 22,
+      "fp": 2,
+      "fn": 3
+     },
+     "lane": {
+      "precision": 0.9629629629629629,
+      "recall": 0.9629629629629629,
+      "f1": 0.9629629629629629,
+      "tp": 52,
+      "fp": 2,
+      "fn": 2
+     },
+     "all": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9491525423728814,
+      "f1": 0.9411764705882353,
+      "tp": 112,
+      "fp": 8,
+      "fn": 6
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D1": {
+       "alerts": 15,
+       "items": 22,
+       "first_alert": "D1-001.a",
+       "first_alert_date": "2021-03-19",
+       "time_to_alert_days": 0,
+       "first_signal_ok": true
+      },
+      "D4": {
+       "alerts": 5,
+       "items": 28,
+       "first_alert": "D4-003.a",
+       "first_alert_date": "2023-12-16",
+       "warning_time_days": -1
+      }
+     },
+     "false_alarms": {
+      "count": 1,
+      "distractors": 23,
+      "per_100_distractors": 4.3478260869565215,
+      "per_window": {
+       "D1": 0,
+       "D2": 0,
+       "D3": 0,
+       "D4": 0,
+       "D5": 0
+      },
+      "items": [
+       "DX-020.a"
+      ]
+     },
+     "alerts_total": 21
+    },
+    "cost": {
+     "items": 73,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 403394,
+       "output_tokens": 46525,
+       "requests": 73,
+       "usd": 0.0636019,
+       "usd_per_item": 0.000871258904109589,
+       "input_tokens_per_item": 5525.945205479452,
+       "output_tokens_per_item": 637.3287671232877
+      }
+     },
+     "usd_total": 0.0636019,
+     "usd_per_item": 0.000871258904109589,
+     "tokens_per_item": 6163.273972602739,
+     "latency_ms_per_item": 3946.6438356164385
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 11,
+    "false_alarms": 1,
+    "items": [
+     "DX-020.a"
+    ],
+    "per_100": 9.090909090909092
+   },
+   "agreement": {
+    "items": 73,
+    "same": 70,
+    "share": 0.958904109589041,
+    "flips": [
+     {
+      "id": "D1-021.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "DX-020.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-008.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "full a test": {
+   "n": 105,
+   "metrics": {
+    "relevance": {
+     "precision": 0.8714285714285714,
+     "recall": 0.9838709677419355,
+     "f1": 0.9242424242424242,
+     "tp": 61,
+     "fp": 9,
+     "fn": 1
+    },
+    "event_type": {
+     "accuracy": 0.967741935483871,
+     "n": 62
+    },
+    "severity": {
+     "exact": 0.7258064516129032,
+     "within_one": 0.9516129032258065,
+     "n": 62
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.8476190476190476,
+      "recall": 0.898989898989899,
+      "f1": 0.8725490196078433,
+      "tp": 89,
+      "fp": 16,
+      "fn": 10
+     },
+     "site": {
+      "precision": 0.8181818181818182,
+      "recall": 0.8571428571428571,
+      "f1": 0.8372093023255814,
+      "tp": 18,
+      "fp": 4,
+      "fn": 3
+     },
+     "lane": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.923076923076923,
+      "tp": 48,
+      "fp": 8,
+      "fn": 0
+     },
+     "all": {
+      "precision": 0.8469945355191257,
+      "recall": 0.9226190476190477,
+      "f1": 0.8831908831908832,
+      "tp": 155,
+      "fp": 28,
+      "fn": 13
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D2": {
+       "alerts": 2,
+       "items": 27,
+       "first_alert": "D2-009.a",
+       "first_alert_date": "2021-03-26",
+       "time_to_alert_days": 3,
+       "first_signal_ok": false
+      },
+      "D3": {
+       "alerts": 8,
+       "items": 13,
+       "first_alert": "D3-002.a",
+       "first_alert_date": "2021-02-17",
+       "time_to_alert_days": 2,
+       "first_signal_ok": false
+      },
+      "D5": {
+       "alerts": 7,
+       "items": 25,
+       "first_alert": "D5-001.a",
+       "first_alert_date": "2025-04-04",
+       "warning_time_days": 61
+      }
+     },
+     "false_alarms": {
+      "count": 0,
+      "distractors": 40,
+      "per_100_distractors": 0.0,
+      "per_window": {
+       "D1": 0,
+       "D2": 0,
+       "D3": 0,
+       "D4": 0,
+       "D5": 0
+      },
+      "items": []
+     },
+     "alerts_total": 17
+    },
+    "cost": {
+     "items": 105,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 579552,
+       "output_tokens": 67834,
+       "requests": 105,
+       "usd": 0.09187220000000001,
+       "usd_per_item": 0.0008749733333333335,
+       "input_tokens_per_item": 5519.542857142857,
+       "output_tokens_per_item": 646.0380952380953
+      }
+     },
+     "usd_total": 0.09187220000000001,
+     "usd_per_item": 0.0008749733333333335,
+     "tokens_per_item": 6165.580952380952,
+     "latency_ms_per_item": 4049.6666666666665
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 29,
+    "false_alarms": 0,
+    "items": [],
+    "per_100": 0.0
+   },
+   "agreement": {
+    "items": 105,
+    "same": 100,
+    "share": 0.9523809523809523,
+    "flips": [
+     {
+      "id": "D2-001.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D2-009.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-002.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-005.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-014.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "full b dev": {
+   "n": 74,
+   "metrics": {
+    "relevance": {
+     "precision": 0.9454545454545454,
+     "recall": 0.9629629629629629,
+     "f1": 0.9541284403669724,
+     "tp": 52,
+     "fp": 3,
+     "fn": 2
+    },
+    "event_type": {
+     "accuracy": 0.9629629629629629,
+     "n": 54
+    },
+    "severity": {
+     "exact": 0.7777777777777778,
+     "within_one": 0.9629629629629629,
+     "n": 54
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1": 0.9268292682926829,
+      "tp": 38,
+      "fp": 4,
+      "fn": 2
+     },
+     "site": {
+      "precision": 0.92,
+      "recall": 0.8846153846153846,
+      "f1": 0.9019607843137256,
+      "tp": 23,
+      "fp": 2,
+      "fn": 3
+     },
+     "lane": {
+      "precision": 0.9629629629629629,
+      "recall": 0.9285714285714286,
+      "f1": 0.9454545454545454,
+      "tp": 52,
+      "fp": 2,
+      "fn": 4
+     },
+     "all": {
+      "precision": 0.9338842975206612,
+      "recall": 0.9262295081967213,
+      "f1": 0.9300411522633746,
+      "tp": 113,
+      "fp": 8,
+      "fn": 9
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D1": {
+       "alerts": 16,
+       "items": 23,
+       "first_alert": "D1-001.b",
+       "first_alert_date": "2021-03-19",
+       "time_to_alert_days": 0,
+       "first_signal_ok": true
+      },
+      "D4": {
+       "alerts": 4,
+       "items": 29,
+       "first_alert": "D4-003.b",
+       "first_alert_date": "2023-12-16",
+       "warning_time_days": -1
+      }
+     },
+     "false_alarms": {
+      "count": 1,
+      "distractors": 22,
+      "per_100_distractors": 4.545454545454546,
+      "per_window": {
+       "D1": 0,
+       "D2": 0,
+       "D3": 0,
+       "D4": 0,
+       "D5": 0
+      },
+      "items": [
+       "DX-020.b"
+      ]
+     },
+     "alerts_total": 21
+    },
+    "cost": {
+     "items": 74,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 408929,
+       "output_tokens": 50087,
+       "requests": 74,
+       "usd": 0.06593639999999999,
+       "usd_per_item": 0.0008910324324324324,
+       "input_tokens_per_item": 5526.0675675675675,
+       "output_tokens_per_item": 676.8513513513514
+      }
+     },
+     "usd_total": 0.06593639999999999,
+     "usd_per_item": 0.0008910324324324324,
+     "tokens_per_item": 6202.918918918919,
+     "latency_ms_per_item": 4456.5
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 11,
+    "false_alarms": 1,
+    "items": [
+     "DX-020.b"
+    ],
+    "per_100": 9.090909090909092
+   },
+   "agreement": {
+    "items": 74,
+    "same": 70,
+    "share": 0.9459459459459459,
+    "flips": [
+     {
+      "id": "D1-021.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "DX-020.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-007.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-008.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "full b test": {
+   "n": 105,
+   "metrics": {
+    "relevance": {
+     "precision": 0.8611111111111112,
+     "recall": 0.9841269841269841,
+     "f1": 0.9185185185185185,
+     "tp": 62,
+     "fp": 10,
+     "fn": 1
+    },
+    "event_type": {
+     "accuracy": 0.9682539682539683,
+     "n": 63
+    },
+    "severity": {
+     "exact": 0.6666666666666666,
+     "within_one": 0.9206349206349206,
+     "n": 63
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.8333333333333334,
+      "recall": 0.85,
+      "f1": 0.8415841584158417,
+      "tp": 85,
+      "fp": 17,
+      "fn": 15
+     },
+     "site": {
+      "precision": 0.7916666666666666,
+      "recall": 0.8636363636363636,
+      "f1": 0.8260869565217391,
+      "tp": 19,
+      "fp": 5,
+      "fn": 3
+     },
+     "lane": {
+      "precision": 0.8275862068965517,
+      "recall": 1.0,
+      "f1": 0.9056603773584906,
+      "tp": 48,
+      "fp": 10,
+      "fn": 0
+     },
+     "all": {
+      "precision": 0.8260869565217391,
+      "recall": 0.8941176470588236,
+      "f1": 0.8587570621468926,
+      "tp": 152,
+      "fp": 32,
+      "fn": 18
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D2": {
+       "alerts": 3,
+       "items": 26,
+       "first_alert": "D2-013.b",
+       "first_alert_date": "2021-03-29",
+       "time_to_alert_days": 6,
+       "first_signal_ok": false
+      },
+      "D3": {
+       "alerts": 8,
+       "items": 14,
+       "first_alert": "D3-002.b",
+       "first_alert_date": "2021-02-17",
+       "time_to_alert_days": 2,
+       "first_signal_ok": false
+      },
+      "D5": {
+       "alerts": 3,
+       "items": 25,
+       "first_alert": "D5-001.b",
+       "first_alert_date": "2025-04-04",
+       "warning_time_days": 61
+      }
+     },
+     "false_alarms": {
+      "count": 0,
+      "distractors": 40,
+      "per_100_distractors": 0.0,
+      "per_window": {
+       "D1": 0,
+       "D2": 0,
+       "D3": 0,
+       "D4": 0,
+       "D5": 0
+      },
+      "items": []
+     },
+     "alerts_total": 14
+    },
+    "cost": {
+     "items": 105,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 579581,
+       "output_tokens": 68698,
+       "requests": 105,
+       "usd": 0.0923071,
+       "usd_per_item": 0.0008791152380952382,
+       "input_tokens_per_item": 5519.8190476190475,
+       "output_tokens_per_item": 654.2666666666667
+      }
+     },
+     "usd_total": 0.0923071,
+     "usd_per_item": 0.0008791152380952382,
+     "tokens_per_item": 6174.085714285714,
+     "latency_ms_per_item": 4144.504761904762
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 29,
+    "false_alarms": 0,
+    "items": [],
+    "per_100": 0.0
+   },
+   "agreement": {
+    "items": 105,
+    "same": 99,
+    "share": 0.9428571428571428,
+    "flips": [
+     {
+      "id": "D2-001.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D2-013.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D2-024.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-006.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D5-011.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D5-015.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "minimal a dev": {
+   "n": 73,
+   "metrics": {
+    "relevance": {
+     "precision": 0.7846153846153846,
+     "recall": 0.9807692307692307,
+     "f1": 0.8717948717948717,
+     "tp": 51,
+     "fp": 14,
+     "fn": 1
+    },
+    "event_type": {
+     "accuracy": 0.9807692307692307,
+     "n": 52
+    },
+    "severity": {
+     "exact": 0.5961538461538461,
+     "within_one": 0.9615384615384616,
+     "n": 52
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.8444444444444444,
+      "recall": 0.9743589743589743,
+      "f1": 0.9047619047619048,
+      "tp": 38,
+      "fp": 7,
+      "fn": 1
+     },
+     "site": {
+      "precision": 0.8148148148148148,
+      "recall": 0.88,
+      "f1": 0.8461538461538461,
+      "tp": 22,
+      "fp": 5,
+      "fn": 3
+     },
+     "lane": {
+      "precision": 0.9629629629629629,
+      "recall": 0.9629629629629629,
+      "f1": 0.9629629629629629,
+      "tp": 52,
+      "fp": 2,
+      "fn": 2
+     },
+     "all": {
+      "precision": 0.8888888888888888,
+      "recall": 0.9491525423728814,
+      "f1": 0.9180327868852458,
+      "tp": 112,
+      "fp": 14,
+      "fn": 6
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D1": {
+       "alerts": 20,
+       "items": 22,
+       "first_alert": "D1-001.a",
+       "first_alert_date": "2021-03-19",
+       "time_to_alert_days": 0,
+       "first_signal_ok": true
+      },
+      "D4": {
+       "alerts": 9,
+       "items": 28,
+       "first_alert": "D4-003.a",
+       "first_alert_date": "2023-12-16",
+       "warning_time_days": -1
+      }
+     },
+     "false_alarms": {
+      "count": 4,
+      "distractors": 23,
+      "per_100_distractors": 17.391304347826086,
+      "per_window": {
+       "D1": 1,
+       "D2": 0,
+       "D3": 1,
+       "D4": 1,
+       "D5": 0
+      },
+      "items": [
+       "DX-001.a",
+       "DX-015.a",
+       "DX-020.a",
+       "DX-055.a"
+      ]
+     },
+     "alerts_total": 33
+    },
+    "cost": {
+     "items": 73,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 110810,
+       "output_tokens": 41845,
+       "requests": 73,
+       "usd": 0.0320035,
+       "usd_per_item": 0.00043840410958904106,
+       "input_tokens_per_item": 1517.945205479452,
+       "output_tokens_per_item": 573.2191780821918
+      }
+     },
+     "usd_total": 0.0320035,
+     "usd_per_item": 0.00043840410958904106,
+     "tokens_per_item": 2091.1643835616437,
+     "latency_ms_per_item": 3662.6438356164385
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 11,
+    "false_alarms": 1,
+    "items": [
+     "DX-020.a"
+    ],
+    "per_100": 9.090909090909092
+   },
+   "agreement": {
+    "items": 73,
+    "same": 65,
+    "share": 0.8904109589041096,
+    "flips": [
+     {
+      "id": "D1-025.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-004.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-005.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-008.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-012.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-017.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-022.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-027.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "minimal a test": {
+   "n": 105,
+   "metrics": {
+    "relevance": {
+     "precision": 0.6888888888888889,
+     "recall": 1.0,
+     "f1": 0.8157894736842105,
+     "tp": 62,
+     "fp": 28,
+     "fn": 0
+    },
+    "event_type": {
+     "accuracy": 0.9838709677419355,
+     "n": 62
+    },
+    "severity": {
+     "exact": 0.46774193548387094,
+     "within_one": 0.967741935483871,
+     "n": 62
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.7111111111111111,
+      "recall": 0.9696969696969697,
+      "f1": 0.8205128205128205,
+      "tp": 96,
+      "fp": 39,
+      "fn": 3
+     },
+     "site": {
+      "precision": 0.4523809523809524,
+      "recall": 0.9047619047619048,
+      "f1": 0.6031746031746031,
+      "tp": 19,
+      "fp": 23,
+      "fn": 2
+     },
+     "lane": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.923076923076923,
+      "tp": 48,
+      "fp": 8,
+      "fn": 0
+     },
+     "all": {
+      "precision": 0.6995708154506438,
+      "recall": 0.9702380952380952,
+      "f1": 0.8129675810473816,
+      "tp": 163,
+      "fp": 70,
+      "fn": 5
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D2": {
+       "alerts": 18,
+       "items": 27,
+       "first_alert": "D2-001.a",
+       "first_alert_date": "2021-03-23",
+       "time_to_alert_days": 0,
+       "first_signal_ok": true
+      },
+      "D3": {
+       "alerts": 10,
+       "items": 13,
+       "first_alert": "D3-002.a",
+       "first_alert_date": "2021-02-17",
+       "time_to_alert_days": 2,
+       "first_signal_ok": false
+      },
+      "D5": {
+       "alerts": 11,
+       "items": 25,
+       "first_alert": "D5-001.a",
+       "first_alert_date": "2025-04-04",
+       "warning_time_days": 61
+      }
+     },
+     "false_alarms": {
+      "count": 5,
+      "distractors": 40,
+      "per_100_distractors": 12.5,
+      "per_window": {
+       "D1": 0,
+       "D2": 0,
+       "D3": 5,
+       "D4": 0,
+       "D5": 0
+      },
+      "items": [
+       "DX-004.a",
+       "DX-005.a",
+       "DX-006.a",
+       "DX-008.a",
+       "DX-009.a"
+      ]
+     },
+     "alerts_total": 44
+    },
+    "cost": {
+     "items": 105,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 158712,
+       "output_tokens": 60423,
+       "requests": 105,
+       "usd": 0.0460827,
+       "usd_per_item": 0.0004388828571428571,
+       "input_tokens_per_item": 1511.5428571428572,
+       "output_tokens_per_item": 575.4571428571429
+      }
+     },
+     "usd_total": 0.0460827,
+     "usd_per_item": 0.0004388828571428571,
+     "tokens_per_item": 2087.0,
+     "latency_ms_per_item": 3716.733333333333
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 29,
+    "false_alarms": 5,
+    "items": [
+     "DX-004.a",
+     "DX-005.a",
+     "DX-006.a",
+     "DX-008.a",
+     "DX-009.a"
+    ],
+    "per_100": 17.24137931034483
+   },
+   "agreement": {
+    "items": 105,
+    "same": 98,
+    "share": 0.9333333333333333,
+    "flips": [
+     {
+      "id": "D2-007.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D2-010.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D2-014.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D2-015.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D2-023.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-007.a",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D5-022.a",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "minimal b dev": {
+   "n": 74,
+   "metrics": {
+    "relevance": {
+     "precision": 0.8,
+     "recall": 0.9629629629629629,
+     "f1": 0.8739495798319328,
+     "tp": 52,
+     "fp": 13,
+     "fn": 2
+    },
+    "event_type": {
+     "accuracy": 0.9629629629629629,
+     "n": 54
+    },
+    "severity": {
+     "exact": 0.6481481481481481,
+     "within_one": 0.9444444444444444,
+     "n": 54
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.8444444444444444,
+      "recall": 0.95,
+      "f1": 0.8941176470588236,
+      "tp": 38,
+      "fp": 7,
+      "fn": 2
+     },
+     "site": {
+      "precision": 0.8214285714285714,
+      "recall": 0.8846153846153846,
+      "f1": 0.8518518518518519,
+      "tp": 23,
+      "fp": 5,
+      "fn": 3
+     },
+     "lane": {
+      "precision": 0.9629629629629629,
+      "recall": 0.9285714285714286,
+      "f1": 0.9454545454545454,
+      "tp": 52,
+      "fp": 2,
+      "fn": 4
+     },
+     "all": {
+      "precision": 0.889763779527559,
+      "recall": 0.9262295081967213,
+      "f1": 0.9076305220883534,
+      "tp": 113,
+      "fp": 14,
+      "fn": 9
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D1": {
+       "alerts": 22,
+       "items": 23,
+       "first_alert": "D1-001.b",
+       "first_alert_date": "2021-03-19",
+       "time_to_alert_days": 0,
+       "first_signal_ok": true
+      },
+      "D4": {
+       "alerts": 12,
+       "items": 29,
+       "first_alert": "D4-003.b",
+       "first_alert_date": "2023-12-16",
+       "warning_time_days": -1
+      }
+     },
+     "false_alarms": {
+      "count": 4,
+      "distractors": 22,
+      "per_100_distractors": 18.181818181818183,
+      "per_window": {
+       "D1": 1,
+       "D2": 0,
+       "D3": 1,
+       "D4": 1,
+       "D5": 0
+      },
+      "items": [
+       "DX-001.b",
+       "DX-015.b",
+       "DX-020.b",
+       "DX-055.b"
+      ]
+     },
+     "alerts_total": 38
+    },
+    "cost": {
+     "items": 74,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 112337,
+       "output_tokens": 44959,
+       "requests": 74,
+       "usd": 0.0337132,
+       "usd_per_item": 0.00045558378378378377,
+       "input_tokens_per_item": 1518.0675675675675,
+       "output_tokens_per_item": 607.5540540540541
+      }
+     },
+     "usd_total": 0.0337132,
+     "usd_per_item": 0.00045558378378378377,
+     "tokens_per_item": 2125.6216216216217,
+     "latency_ms_per_item": 3773.1486486486488
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 11,
+    "false_alarms": 1,
+    "items": [
+     "DX-020.b"
+    ],
+    "per_100": 9.090909090909092
+   },
+   "agreement": {
+    "items": 74,
+    "same": 66,
+    "share": 0.8918918918918919,
+    "flips": [
+     {
+      "id": "D1-019.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D1-023.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-005.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-006.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-017.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-022.b",
+      "original_alert": true,
+      "rewrite_alert": false
+     },
+     {
+      "id": "D4-026.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D4-027.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  },
+  "minimal b test": {
+   "n": 105,
+   "metrics": {
+    "relevance": {
+     "precision": 0.6847826086956522,
+     "recall": 1.0,
+     "f1": 0.8129032258064516,
+     "tp": 63,
+     "fp": 29,
+     "fn": 0
+    },
+    "event_type": {
+     "accuracy": 0.9841269841269841,
+     "n": 63
+    },
+    "severity": {
+     "exact": 0.36507936507936506,
+     "within_one": 0.9682539682539683,
+     "n": 63
+    },
+    "linking": {
+     "supplier": {
+      "precision": 0.7014925373134329,
+      "recall": 0.94,
+      "f1": 0.8034188034188033,
+      "tp": 94,
+      "fp": 40,
+      "fn": 6
+     },
+     "site": {
+      "precision": 0.45454545454545453,
+      "recall": 0.9090909090909091,
+      "f1": 0.6060606060606061,
+      "tp": 20,
+      "fp": 24,
+      "fn": 2
+     },
+     "lane": {
+      "precision": 0.8275862068965517,
+      "recall": 1.0,
+      "f1": 0.9056603773584906,
+      "tp": 48,
+      "fp": 10,
+      "fn": 0
+     },
+     "all": {
+      "precision": 0.6864406779661016,
+      "recall": 0.9529411764705882,
+      "f1": 0.7980295566502463,
+      "tp": 162,
+      "fp": 74,
+      "fn": 8
+     }
+    },
+    "alerting": {
+     "disruptions": {
+      "D2": {
+       "alerts": 21,
+       "items": 26,
+       "first_alert": "D2-001.b",
+       "first_alert_date": "2021-03-23",
+       "time_to_alert_days": 0,
+       "first_signal_ok": false
+      },
+      "D3": {
+       "alerts": 11,
+       "items": 14,
+       "first_alert": "D3-002.b",
+       "first_alert_date": "2021-02-17",
+       "time_to_alert_days": 2,
+       "first_signal_ok": false
+      },
+      "D5": {
+       "alerts": 14,
+       "items": 25,
+       "first_alert": "D5-001.b",
+       "first_alert_date": "2025-04-04",
+       "warning_time_days": 61
+      }
+     },
+     "false_alarms": {
+      "count": 5,
+      "distractors": 40,
+      "per_100_distractors": 12.5,
+      "per_window": {
+       "D1": 0,
+       "D2": 0,
+       "D3": 5,
+       "D4": 0,
+       "D5": 0
+      },
+      "items": [
+       "DX-004.b",
+       "DX-005.b",
+       "DX-006.b",
+       "DX-008.b",
+       "DX-009.b"
+      ]
+     },
+     "alerts_total": 51
+    },
+    "cost": {
+     "items": 105,
+     "by_model": {
+      "anthropic:claude-haiku-5-5": {
+       "input_tokens": 158741,
+       "output_tokens": 61131,
+       "requests": 105,
+       "usd": 0.0464396,
+       "usd_per_item": 0.00044228190476190476,
+       "input_tokens_per_item": 1511.8190476190475,
+       "output_tokens_per_item": 582.2
+      }
+     },
+     "usd_total": 0.0464396,
+     "usd_per_item": 0.00044228190476190476,
+     "tokens_per_item": 2094.019047619048,
+     "latency_ms_per_item": 3708.390476190476
+    },
+    "flagged": []
+   },
+   "lookalikes": {
+    "lookalikes": 29,
+    "false_alarms": 5,
+    "items": [
+     "DX-004.b",
+     "DX-005.b",
+     "DX-006.b",
+     "DX-008.b",
+     "DX-009.b"
+    ],
+    "per_100": 17.24137931034483
+   },
+   "agreement": {
+    "items": 105,
+    "same": 99,
+    "share": 0.9428571428571428,
+    "flips": [
+     {
+      "id": "D2-007.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D2-023.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D3-014.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-009.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-019.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     },
+     {
+      "id": "D5-020.b",
+      "original_alert": false,
+      "rewrite_alert": true
+     }
+    ]
+   }
+  }
+ },
+ "timing": {
+  "full orig": {
+   "D1": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D1-001"
+   },
+   "D4": {
+    "metric": "warning_time_days",
+    "days": -1,
+    "first_alert": "D4-003"
+   },
+   "D2": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D2-001"
+   },
+   "D3": {
+    "metric": "time_to_alert_days",
+    "days": 2,
+    "first_alert": "D3-002"
+   },
+   "D5": {
+    "metric": "warning_time_days",
+    "days": 61,
+    "first_alert": "D5-001"
+   }
+  },
+  "full a": {
+   "D1": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D1-001.a"
+   },
+   "D2": {
+    "metric": "time_to_alert_days",
+    "days": 3,
+    "first_alert": "D2-009.a"
+   },
+   "D3": {
+    "metric": "time_to_alert_days",
+    "days": 2,
+    "first_alert": "D3-002.a"
+   },
+   "D4": {
+    "metric": "warning_time_days",
+    "days": -1,
+    "first_alert": "D4-003.a"
+   },
+   "D5": {
+    "metric": "warning_time_days",
+    "days": 61,
+    "first_alert": "D5-001.a"
+   }
+  },
+  "full b": {
+   "D1": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D1-001.b"
+   },
+   "D2": {
+    "metric": "time_to_alert_days",
+    "days": 6,
+    "first_alert": "D2-013.b"
+   },
+   "D3": {
+    "metric": "time_to_alert_days",
+    "days": 2,
+    "first_alert": "D3-002.b"
+   },
+   "D4": {
+    "metric": "warning_time_days",
+    "days": -1,
+    "first_alert": "D4-003.b"
+   },
+   "D5": {
+    "metric": "warning_time_days",
+    "days": 61,
+    "first_alert": "D5-001.b"
+   }
+  },
+  "minimal orig": {
+   "D1": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D1-001"
+   },
+   "D4": {
+    "metric": "warning_time_days",
+    "days": -1,
+    "first_alert": "D4-003"
+   },
+   "D2": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D2-001"
+   },
+   "D3": {
+    "metric": "time_to_alert_days",
+    "days": 2,
+    "first_alert": "D3-002"
+   },
+   "D5": {
+    "metric": "warning_time_days",
+    "days": 61,
+    "first_alert": "D5-001"
+   }
+  },
+  "minimal a": {
+   "D1": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D1-001.a"
+   },
+   "D2": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D2-001.a"
+   },
+   "D3": {
+    "metric": "time_to_alert_days",
+    "days": 2,
+    "first_alert": "D3-002.a"
+   },
+   "D4": {
+    "metric": "warning_time_days",
+    "days": -1,
+    "first_alert": "D4-003.a"
+   },
+   "D5": {
+    "metric": "warning_time_days",
+    "days": 61,
+    "first_alert": "D5-001.a"
+   }
+  },
+  "minimal b": {
+   "D1": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D1-001.b"
+   },
+   "D2": {
+    "metric": "time_to_alert_days",
+    "days": 0,
+    "first_alert": "D2-001.b"
+   },
+   "D3": {
+    "metric": "time_to_alert_days",
+    "days": 2,
+    "first_alert": "D3-002.b"
+   },
+   "D4": {
+    "metric": "warning_time_days",
+    "days": -1,
+    "first_alert": "D4-003.b"
+   },
+   "D5": {
+    "metric": "warning_time_days",
+    "days": 61,
+    "first_alert": "D5-001.b"
+   }
+  }
+ }
+}

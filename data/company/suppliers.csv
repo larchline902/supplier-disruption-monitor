@@ -1,0 +1,24 @@
+supplier_id,name,aliases,country_hq,type,listed,role
+S01,Renesas Electronics,"Renesas; Renesas Electronics Corp; 6723.T",JP,semiconductors,yes,Motor control MCU
+S02,NXP Semiconductors,"NXP; NXP Semiconductors N.V.; NXPI",NL,semiconductors,yes,Battery management MCU
+S03,Infineon Technologies,"Infineon; Infineon Technologies AG; IFX",DE,semiconductors,yes,Power MOSFETs; display MCU
+S04,STMicroelectronics,"ST; STMicro; STM",CH,semiconductors,yes,Servo power devices; alternative BMS MCU
+S05,Ningbo Yunsheng,"Ningbo Yunsheng Co Ltd; Yunsheng; 600366.SS",CN,rare-earth magnets,yes,NdFeB magnets for mid-drive motor
+S06,JL Mag Rare-Earth,"JL Mag; Jiangxi Jinli Permanent Magnet Technology; 300748.SZ",CN,rare-earth magnets,yes,NdFeB magnets for hub motor
+S07,Beijing Zhong Ke San Huan High-Tech,"Zhong Ke San Huan; San Huan; 000970.SZ",CN,rare-earth magnets,yes,High-temperature NdFeB magnets for servo motor
+S08,Shin-Etsu Chemical,"Shin-Etsu; 4063.T",JP,rare-earth magnets,yes,Alternative servo magnets
+S09,Vacuumschmelze,"VAC; VACUUMSCHMELZE GmbH",DE,rare-earth magnets,no,Alternative mid-drive magnets (limited capacity)
+S10,Samsung SDI,"Samsung SDI Co Ltd; 006400.KS",KR,battery cells,yes,21700 Li-ion cells
+S11,LG Energy Solution,"LGES; LG Energy Solution Ltd; 373220.KS",KR,battery cells,yes,Alternative 21700 cells
+S12,Zollner Elektronik,"Zollner; Zollner Elektronik AG",DE,electronics manufacturing services,no,PCB assembly (motor controller; BMS; servo drive)
+S13,Kitron,"Kitron ASA; KIT.OL",NO,electronics manufacturing services,yes,Display PCB assembly
+S14,Elektrisola,"Elektrisola Dr. Gerd Schildbach",DE,copper wire,no,Enamelled winding wire
+S15,Schaeffler,"Schaeffler AG; SHA",DE,bearings,yes,Precision bearings
+S16,SKF,"AB SKF; SKF-B.ST",SE,bearings,yes,Alternative bearings
+S17,GKN Powder Metallurgy,"GKN PM; GKN Sinter Metals",DE,metal parts,no,Sintered planetary gear set
+S18,Nemak,"Nemak SAB de CV; NEMAKA.MX",MX,aluminium castings,yes,Die-cast motor housings
+S19,TE Connectivity,"TE; TE Connectivity plc",CH,connectors,yes,Connectors
+S20,Heidenhain,"Dr. Johannes Heidenhain GmbH",DE,encoders,no,Servo motor encoder
+S21,A.P. Moller-Maersk,"Maersk; MAERSK-B.CO",DK,ocean carrier,yes,Asia to North Europe ocean freight
+S22,Hapag-Lloyd,"Hapag-Lloyd AG; HLAG",DE,ocean carrier,yes,Asia to North Europe ocean freight (backup)
+S23,Kuehne+Nagel,"Kuehne + Nagel; K+N; KNIN.SW",CH,freight forwarder,yes,Forwarding; air freight for chips

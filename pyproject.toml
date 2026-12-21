@@ -1,0 +1,31 @@
+[project]
+name = "supplier-disruption-monitor"
+version = "0.1.0"
+description = "Agent that watches supplier news, maps disruptions to exposed parts and drafts mitigation notes for human approval"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastembed>=0.9.1",
+    "pydantic-ai-slim[anthropic,google,mcp,openai]>=2.52,<3",
+    "python-dotenv>=1.0",
+    "streamlit>=1.66.1",
+]
+
+[project.scripts]
+sdm = "sdm.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "sdm"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

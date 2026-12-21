@@ -1,0 +1,6028 @@
+{
+ "embedder": "hash-256",
+ "results": [
+  {
+   "mode": "vector",
+   "min_cosine": null,
+   "recall_at_5": 0.5,
+   "mrr": 0.3927777777777778,
+   "mean_returned": 5.0,
+   "precision": 0.10666666666666667,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-S08-FM-5",
+      "C-S07-FM-5",
+      "C-S10-FM-5",
+      "C-S05-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S20-AL-2",
+      "C-S05-AL-2",
+      "C-S02-AL-2",
+      "C-S09-AL-2",
+      "C-S18-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S01-NT-2"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S02-FM-5",
+      "C-S07-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-FM-3",
+      "C-S01-FM-3",
+      "C-PB-FN-8",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S02-AL-3",
+      "C-S01-AL-3",
+      "C-S20-AL-3",
+      "C-S03-AL-3",
+      "C-S19-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-S11-SC-3",
+      "C-S04-FC-2",
+      "C-S15-SC-2"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-NT-2",
+      "C-S07-NT-2",
+      "C-S05-EX-1",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "C-PF-AL-14",
+      "CT-S17-preamble",
+      "C-S09-FM-1",
+      "CT-S09-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S08-preamble",
+      "C-S12-SC-2",
+      "C-S08-SC-1",
+      "CT-S09-preamble",
+      "CT-S16-preamble"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S16-FC-3",
+      "C-S09-FC-3",
+      "C-S08-FC-3",
+      "CT-S11-preamble"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S13-SC-2",
+      "C-S08-SC-1",
+      "C-S09-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "PF-AL-preamble",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14",
+      "PB-SI-preamble",
+      "C-PB-FN-4"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S15-SC-3",
+      "C-S12-AL-3",
+      "C-S14-AL-3",
+      "C-S16-AL-3"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-TP-6",
+      "C-S02-NT-2",
+      "C-PB-LS-8",
+      "C-PB-NH-3",
+      "C-PB-NH-4"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S20-FM-2",
+      "C-PF-AL-17",
+      "C-PB-LB-9",
+      "C-S09-FM-2",
+      "C-PF-AL-10"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-FM-4",
+      "C-PF-DS-11",
+      "C-PB-LA-7",
+      "C-S14-SC-1",
+      "C-S08-NT-1"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "C-PB-LB-3",
+      "C-PB-FN-4",
+      "C-PB-LB-1",
+      "PB-FN-preamble"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-12",
+      "C-PB-FN-6",
+      "C-PB-FN-2"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S13-SC-3",
+      "C-PB-CY-4",
+      "C-S12-SC-3",
+      "C-S02-NT-2",
+      "C-S02-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-AL-17",
+      "C-S18-AL-1",
+      "C-S20-AL-2",
+      "C-S14-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S18-NT-2",
+      "C-S06-NT-2",
+      "C-PF-DS-5",
+      "C-PB-TP-5"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-PB-TP-4",
+      "C-PB-TP-8",
+      "C-S06-NT-2",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "C-PB-LB-11",
+      "C-PB-LB-2",
+      "C-PB-FN-12",
+      "C-PB-LS-12"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PF-AL-1",
+      "C-PF-SS-10"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-TP-9",
+      "C-PB-NH-9",
+      "C-S18-SC-3",
+      "C-S06-SC-1",
+      "C-PB-OT-4"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-TP-6",
+      "C-S12-AL-3",
+      "C-S12-AL-2"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-SI-10",
+      "C-PB-TP-10",
+      "C-PF-DS-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PF-AL-13",
+      "C-PF-AL-14",
+      "C-PB-TP-10",
+      "PF-AL-preamble"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "bm25",
+   "min_cosine": null,
+   "recall_at_5": 0.8666666666666667,
+   "mrr": 0.7161111111111111,
+   "mean_returned": 5.0,
+   "precision": 0.18000000000000002,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-2",
+      "C-S01-FM-4",
+      "C-S01-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-FM-2",
+      "C-S05-FM-2",
+      "C-S06-FM-2",
+      "C-S09-FM-2",
+      "C-S05-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-PB-LB-10",
+      "C-PB-LS-11",
+      "C-PB-LA-11"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S03-FM-5",
+      "C-S03-AL-4",
+      "C-S04-FM-5",
+      "C-S05-FM-5",
+      "C-S10-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S01-AL-1",
+      "C-S04-AL-4",
+      "C-S05-AL-4",
+      "C-S10-AL-4"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S03-AL-3",
+      "C-S02-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-2",
+      "C-S05-EX-1",
+      "C-PF-DS-9",
+      "C-S06-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-SC-1",
+      "C-S09-NT-1",
+      "CT-S17-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S08-SC-1",
+      "CT-S08-preamble",
+      "C-S08-FC-3",
+      "C-S08-SC-2",
+      "C-PF-DS-7"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S11-SC-2",
+      "C-S09-FC-3",
+      "C-S08-FC-3",
+      "C-S16-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-SC-1",
+      "C-S12-NT-1",
+      "C-S12-FM-2"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "C-S14-SC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S15-FM-1",
+      "C-PB-FN-1",
+      "C-S08-AL-3",
+      "C-S11-AL-3",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-PB-LS-6",
+      "C-PB-NH-7",
+      "C-PB-SI-4"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-PB-NH-4",
+      "C-S02-NT-2",
+      "C-S02-FM-3",
+      "C-S03-FM-3"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LS-1",
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-PB-SI-5",
+      "C-PB-LS-7"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-PB-LA-1",
+      "C-PB-LS-10",
+      "C-PB-LA-2",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-8",
+      "C-S12-AL-3",
+      "C-PB-LB-1",
+      "C-S13-AL-3",
+      "C-PB-LB-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-PB-FN-5",
+      "C-PB-FN-6",
+      "C-S01-SC-3",
+      "C-PB-FN-12"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-7",
+      "C-PB-CY-10",
+      "PB-CY-preamble",
+      "C-PB-NH-5",
+      "C-S02-AL-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-SS-16",
+      "C-PB-CY-1",
+      "C-PF-SS-10",
+      "C-S20-FC-2"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-9",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-S06-EX-1",
+      "C-PB-TP-4"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-OT-5",
+      "C-PB-OT-6",
+      "C-PB-OT-11"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "PF-AL-preamble",
+      "C-PF-AL-2",
+      "C-PB-LB-10",
+      "C-PB-OT-10",
+      "C-PB-SI-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1",
+      "C-PB-NH-9",
+      "C-S07-SC-1"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-LA-10",
+      "C-PF-SS-15",
+      "PF-SS-preamble"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PB-LB-8",
+      "C-PF-SS-14",
+      "C-PB-TP-10",
+      "C-PB-SI-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PF-SS-16",
+      "PF-SS-preamble",
+      "C-PF-SS-17",
+      "C-PF-SS-12"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": null,
+   "recall_at_5": 0.7333333333333333,
+   "mrr": 0.565,
+   "mean_returned": 5.0,
+   "precision": 0.15333333333333335,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S01-FM-2",
+      "C-S08-FM-2",
+      "C-S07-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-PF-DS-7",
+      "CT-S06-preamble",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "CT-S09-preamble",
+      "CT-S17-preamble",
+      "C-S09-NT-1",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-SC-2",
+      "C-S14-FC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S11-SC-1",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-S02-SC-1",
+      "C-PB-LS-1",
+      "C-S20-FM-2"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S03-FC-2",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-10",
+      "C-PB-CY-7",
+      "C-S13-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-S07-NT-2",
+      "C-S06-FC-2"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-S06-SC-1",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-PB-SI-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PF-SS-17",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  }
+ ],
+ "sweep": [
+  {
+   "mode": "hybrid",
+   "min_cosine": null,
+   "recall_at_5": 0.7333333333333333,
+   "mrr": 0.565,
+   "mean_returned": 5.0,
+   "precision": 0.15333333333333335,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S01-FM-2",
+      "C-S08-FM-2",
+      "C-S07-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-PF-DS-7",
+      "CT-S06-preamble",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "CT-S09-preamble",
+      "CT-S17-preamble",
+      "C-S09-NT-1",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-SC-2",
+      "C-S14-FC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S11-SC-1",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-S02-SC-1",
+      "C-PB-LS-1",
+      "C-S20-FM-2"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S03-FC-2",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-10",
+      "C-PB-CY-7",
+      "C-S13-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-S07-NT-2",
+      "C-S06-FC-2"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-S06-SC-1",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-PB-SI-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PF-SS-17",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.0,
+   "recall_at_5": 0.7333333333333333,
+   "mrr": 0.565,
+   "mean_returned": 5.0,
+   "precision": 0.15333333333333335,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S01-FM-2",
+      "C-S08-FM-2",
+      "C-S07-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-PF-DS-7",
+      "CT-S06-preamble",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "CT-S09-preamble",
+      "CT-S17-preamble",
+      "C-S09-NT-1",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-SC-2",
+      "C-S14-FC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S11-SC-1",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-S02-SC-1",
+      "C-PB-LS-1",
+      "C-S20-FM-2"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S03-FC-2",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-10",
+      "C-PB-CY-7",
+      "C-S13-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-S07-NT-2",
+      "C-S06-FC-2"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-S06-SC-1",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-PB-SI-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PF-SS-17",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.05,
+   "recall_at_5": 0.7333333333333333,
+   "mrr": 0.565,
+   "mean_returned": 5.0,
+   "precision": 0.15333333333333335,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S01-FM-2",
+      "C-S08-FM-2",
+      "C-S07-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-PF-DS-7",
+      "CT-S06-preamble",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "CT-S09-preamble",
+      "CT-S17-preamble",
+      "C-S09-NT-1",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-SC-2",
+      "C-S14-FC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S11-SC-1",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-S02-SC-1",
+      "C-PB-LS-1",
+      "C-S20-FM-2"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S03-FC-2",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-10",
+      "C-PB-CY-7",
+      "C-S13-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-S07-NT-2",
+      "C-S06-FC-2"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-S06-SC-1",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-PB-SI-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PF-SS-17",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.1,
+   "recall_at_5": 0.7333333333333333,
+   "mrr": 0.565,
+   "mean_returned": 5.0,
+   "precision": 0.15333333333333335,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S01-FM-2",
+      "C-S08-FM-2",
+      "C-S07-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-PF-DS-7",
+      "CT-S06-preamble",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "CT-S09-preamble",
+      "CT-S17-preamble",
+      "C-S09-NT-1",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-SC-2",
+      "C-S14-FC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S11-SC-1",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-S02-SC-1",
+      "C-PB-LS-1",
+      "C-S20-FM-2"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S03-FC-2",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-10",
+      "C-PB-CY-7",
+      "C-S13-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-S07-NT-2",
+      "C-PB-LS-8"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-S06-SC-1",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-PB-SI-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PF-SS-17",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.15,
+   "recall_at_5": 0.7333333333333333,
+   "mrr": 0.5427777777777778,
+   "mean_returned": 5.0,
+   "precision": 0.15333333333333335,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S01-FM-2",
+      "C-S08-FM-2",
+      "C-S07-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-PF-DS-7",
+      "CT-S06-preamble",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "CT-S09-preamble",
+      "CT-S17-preamble",
+      "C-S09-NT-1",
+      "C-PF-AL-14"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-SC-2",
+      "C-S14-FC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-S11-SC-1",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-S02-SC-1",
+      "C-PB-LS-1",
+      "C-S20-FM-2"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S03-FC-2",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-10",
+      "C-PB-CY-7",
+      "C-S13-SC-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-S18-NT-2"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-S06-SC-1",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-PB-SI-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PF-SS-17",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.2,
+   "recall_at_5": 0.7,
+   "mrr": 0.5594444444444445,
+   "mean_returned": 5.0,
+   "precision": 0.14666666666666667,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S07-FM-2",
+      "C-S14-FM-2",
+      "C-S20-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-PB-LB-10"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S06-FM-5",
+      "C-S02-FM-5",
+      "C-S04-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-AL-4",
+      "C-S04-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S07-EX-2",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S05-EX-2",
+      "C-S06-NT-2",
+      "C-S07-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S09-SC-1",
+      "C-PF-AL-14",
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-NT-1"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "PF-AL-preamble"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-S15-SC-3",
+      "C-PB-LS-6",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-FN-5",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LS-1",
+      "C-S20-FM-2",
+      "C-PB-LS-4",
+      "C-PF-AL-17",
+      "C-PB-LB-9"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-S06-FM-4",
+      "C-PB-LA-1",
+      "C-PF-DS-11",
+      "C-PB-LS-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-5",
+      "C-PB-CY-4",
+      "C-PB-CY-7",
+      "C-S13-SC-3",
+      "C-PB-CY-10"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PB-CY-1",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-EX-1",
+      "C-S05-NT-2",
+      "C-S07-EX-1",
+      "C-S06-NT-2"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-NH-9",
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PF-SS-16",
+      "C-PB-LA-10",
+      "C-PB-TP-6"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-LB-8",
+      "C-PB-SI-10",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "PF-SS-preamble",
+      "C-PF-SS-16",
+      "C-PF-DS-10",
+      "C-PB-TP-10"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.25,
+   "recall_at_5": 0.8,
+   "mrr": 0.6088888888888888,
+   "mean_returned": 5.0,
+   "precision": 0.16666666666666666,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-4",
+      "C-S01-FM-5",
+      "C-S08-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-AL-2",
+      "C-S09-AL-2",
+      "C-S20-AL-2",
+      "C-S01-FM-2",
+      "C-S02-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-S15-NT-2",
+      "C-S02-FM-5",
+      "C-S01-NT-2"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-FM-5",
+      "C-S10-FM-5",
+      "C-S02-FM-5",
+      "C-S07-FM-5",
+      "C-S03-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S08-FM-3",
+      "C-S01-AL-1",
+      "C-S01-FM-3",
+      "C-S04-AL-4"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S06-NT-2",
+      "C-S07-NT-2",
+      "C-S05-EX-2"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-SC-1",
+      "C-S09-NT-1",
+      "CT-S17-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S08-SC-2",
+      "C-S08-SC-3",
+      "C-S08-FM-3"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-FM-3",
+      "C-S13-SC-2",
+      "C-S08-SC-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "C-S14-SC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-PB-LS-6",
+      "C-PB-NH-7",
+      "C-PB-SI-4"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-S02-NT-2",
+      "C-PB-NH-4",
+      "C-PB-TP-6",
+      "C-PB-LS-8"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LS-1",
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-PB-SI-5",
+      "C-PB-LS-7"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-PB-LA-1",
+      "C-PB-LS-10",
+      "C-PB-LA-2",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-S01-SC-3",
+      "C-PB-FN-6",
+      "C-PB-FN-12",
+      "C-PB-FN-1"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-7",
+      "C-S13-SC-3",
+      "C-PB-CY-10",
+      "PB-CY-preamble",
+      "C-PB-NH-5"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-AL-17",
+      "C-PF-SS-16",
+      "C-PB-CY-1",
+      "C-S18-AL-1"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-4",
+      "C-S05-NT-2",
+      "C-S06-NT-2",
+      "C-PF-DS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-SI-10",
+      "C-PB-OT-5",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LB-10",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PB-TP-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-9",
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1",
+      "C-PB-NH-9"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-LA-10",
+      "C-PF-SS-15",
+      "PF-SS-preamble"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PF-SS-14",
+      "C-PB-SI-10",
+      "C-PB-LB-8",
+      "C-PB-TP-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PB-TP-10",
+      "C-PF-AL-13",
+      "C-PF-SS-16",
+      "C-PF-AL-14"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.3,
+   "recall_at_5": 0.8666666666666667,
+   "mrr": 0.6516666666666667,
+   "mean_returned": 5.0,
+   "precision": 0.18000000000000002,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S08-FM-5",
+      "C-S01-FM-2",
+      "C-S07-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S20-AL-2",
+      "C-S01-FM-2",
+      "C-S05-FM-2",
+      "C-S06-FM-2",
+      "C-S09-FM-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-PB-LB-10",
+      "C-PB-LS-11",
+      "C-PB-LA-11"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S03-FM-5",
+      "C-S03-AL-4",
+      "C-S04-FM-5",
+      "C-S05-FM-5",
+      "C-S10-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S01-AL-1",
+      "C-S04-AL-4",
+      "C-S05-AL-4",
+      "C-S10-AL-4"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-1",
+      "C-S07-NT-2",
+      "C-S05-EX-2",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-SC-1",
+      "C-S09-NT-1",
+      "CT-S17-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S12-SC-2",
+      "C-S08-FC-3",
+      "C-S08-SC-2"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S13-SC-2",
+      "C-S12-SC-1",
+      "C-S12-NT-1"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "C-S14-SC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "PB-SI-preamble",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-PB-SI-14"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-PB-LS-6",
+      "C-PB-NH-7",
+      "C-PB-SI-4"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-PB-TP-6",
+      "C-PB-NH-4",
+      "C-S02-NT-2",
+      "C-S02-FM-3"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LS-1",
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-PB-SI-5",
+      "C-PB-LS-7"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-PB-LA-1",
+      "C-PB-LS-10",
+      "C-PB-LA-2",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-LB-1",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-PB-FN-5",
+      "C-PB-FN-6",
+      "C-S01-SC-3",
+      "C-PB-FN-12"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-7",
+      "C-S13-SC-3",
+      "C-PB-CY-10",
+      "PB-CY-preamble",
+      "C-PB-NH-5"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-SS-16",
+      "C-PB-CY-1",
+      "C-PF-SS-10",
+      "C-S20-FC-2"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-9",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-S06-EX-1",
+      "C-PB-TP-4"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-OT-5",
+      "C-PB-OT-6",
+      "C-PB-OT-11"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "PF-AL-preamble",
+      "C-PB-LA-11",
+      "C-PB-LS-11",
+      "C-PF-AL-1",
+      "C-PF-AL-2"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1",
+      "C-PB-NH-9",
+      "C-S07-SC-1"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-LA-10",
+      "C-PF-SS-15",
+      "PF-SS-preamble"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PB-LB-8",
+      "C-PF-SS-14",
+      "C-PB-TP-10",
+      "C-PB-SI-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PF-AL-13",
+      "C-PF-SS-16",
+      "PF-SS-preamble",
+      "C-PF-SS-17"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.35,
+   "recall_at_5": 0.8666666666666667,
+   "mrr": 0.6922222222222222,
+   "mean_returned": 5.0,
+   "precision": 0.18000000000000002,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-2",
+      "C-S01-FM-4",
+      "C-S01-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-FM-2",
+      "C-S05-FM-2",
+      "C-S06-FM-2",
+      "C-S09-FM-2",
+      "C-S05-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-PB-LB-10",
+      "C-PB-LS-11",
+      "C-PB-LA-11"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S03-FM-5",
+      "C-S03-AL-4",
+      "C-S04-FM-5",
+      "C-S05-FM-5",
+      "C-S10-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S01-AL-1",
+      "C-S04-AL-4",
+      "C-S05-AL-4",
+      "C-S10-AL-4"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S02-AL-3",
+      "C-S03-AL-3",
+      "C-S04-AL-3",
+      "C-S19-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-2",
+      "C-S05-EX-1",
+      "C-PF-DS-9",
+      "C-S06-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-SC-1",
+      "C-S09-NT-1",
+      "CT-S17-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S12-SC-2",
+      "C-S08-FC-3",
+      "C-S08-SC-2"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S09-FC-3",
+      "C-S16-FC-3",
+      "C-S11-SC-2",
+      "C-S08-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-SC-1",
+      "C-S12-NT-1",
+      "C-S12-FM-2"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "C-S14-SC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "C-S15-FM-1",
+      "C-PB-LB-1",
+      "C-S08-AL-3",
+      "C-S11-AL-3"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-PB-LS-6",
+      "C-PB-NH-7",
+      "C-PB-SI-4"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-PB-NH-4",
+      "C-S02-NT-2",
+      "C-S02-FM-3",
+      "C-S03-FM-3"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LS-1",
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-PB-SI-5",
+      "C-PB-LS-7"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-PB-LA-1",
+      "C-PB-LS-10",
+      "C-PB-LA-2",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-3",
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3",
+      "C-PB-LB-1"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-PB-FN-5",
+      "C-PB-FN-6",
+      "C-S01-SC-3",
+      "C-PB-FN-12"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-7",
+      "C-PB-CY-10",
+      "PB-CY-preamble",
+      "C-PB-NH-5",
+      "C-S02-AL-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-SS-16",
+      "C-PB-CY-1",
+      "C-PF-SS-10",
+      "C-S20-FC-2"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-9",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-S06-EX-1",
+      "C-PB-TP-4"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-OT-5",
+      "C-PB-OT-6",
+      "C-PB-OT-11"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "PF-AL-preamble",
+      "C-PF-AL-2",
+      "C-PB-LB-10",
+      "C-PB-OT-10",
+      "C-PB-SI-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1",
+      "C-PB-NH-9",
+      "C-S07-SC-1"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-LA-10",
+      "C-PF-SS-15",
+      "PF-SS-preamble"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PB-LB-8",
+      "C-PF-SS-14",
+      "C-PB-TP-10",
+      "C-PB-SI-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PF-SS-16",
+      "PF-SS-preamble",
+      "C-PF-SS-17",
+      "C-PF-SS-12"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.4,
+   "recall_at_5": 0.8666666666666667,
+   "mrr": 0.6977777777777778,
+   "mean_returned": 5.0,
+   "precision": 0.18000000000000002,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-2",
+      "C-S01-FM-4",
+      "C-S01-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-FM-2",
+      "C-S05-FM-2",
+      "C-S06-FM-2",
+      "C-S09-FM-2",
+      "C-S05-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-PB-LB-10",
+      "C-PB-LS-11",
+      "C-PB-LA-11"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S03-FM-5",
+      "C-S03-AL-4",
+      "C-S04-FM-5",
+      "C-S05-FM-5",
+      "C-S10-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S01-AL-1",
+      "C-S04-AL-4",
+      "C-S05-AL-4",
+      "C-S10-AL-4"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S03-AL-3",
+      "C-S02-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-2",
+      "C-S05-EX-1",
+      "C-PF-DS-9",
+      "C-S06-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-SC-1",
+      "C-S09-NT-1",
+      "CT-S17-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "CT-S08-preamble",
+      "C-S08-SC-1",
+      "C-S12-SC-2",
+      "C-S08-FC-3",
+      "C-S08-SC-2"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S11-SC-2",
+      "C-S09-FC-3",
+      "C-S08-FC-3",
+      "C-S16-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-SC-1",
+      "C-S12-NT-1",
+      "C-S12-FM-2"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "C-S14-SC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-1",
+      "C-S15-FM-1",
+      "C-S08-AL-3",
+      "C-S11-AL-3",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-PB-LS-6",
+      "C-PB-NH-7",
+      "C-PB-SI-4"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-PB-NH-4",
+      "C-S02-NT-2",
+      "C-S02-FM-3",
+      "C-S03-FM-3"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LS-1",
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-PB-SI-5",
+      "C-PB-LS-7"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-PB-LA-1",
+      "C-PB-LS-10",
+      "C-PB-LA-2",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-1",
+      "C-PB-LB-8",
+      "C-S12-AL-3",
+      "C-PB-LB-1",
+      "C-S13-AL-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-PB-FN-5",
+      "C-PB-FN-6",
+      "C-S01-SC-3",
+      "C-PB-FN-12"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-7",
+      "C-PB-CY-10",
+      "PB-CY-preamble",
+      "C-PB-NH-5",
+      "C-S02-AL-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-SS-16",
+      "C-PB-CY-1",
+      "C-PF-SS-10",
+      "C-S20-FC-2"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-9",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-S06-EX-1",
+      "C-PB-TP-4"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-OT-5",
+      "C-PB-OT-6",
+      "C-PB-OT-11"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "PF-AL-preamble",
+      "C-PF-AL-2",
+      "C-PB-LB-10",
+      "C-PB-OT-10",
+      "C-PB-SI-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1",
+      "C-PB-NH-9",
+      "C-S07-SC-1"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-LA-10",
+      "C-PF-SS-15",
+      "PF-SS-preamble"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PB-LB-8",
+      "C-PF-SS-14",
+      "C-PB-TP-10",
+      "C-PB-SI-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PF-SS-16",
+      "PF-SS-preamble",
+      "C-PF-SS-17",
+      "C-PF-SS-12"
+     ]
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "min_cosine": 0.5,
+   "recall_at_5": 0.8666666666666667,
+   "mrr": 0.7161111111111111,
+   "mean_returned": 5.0,
+   "precision": 0.18000000000000002,
+   "rows": [
+    {
+     "query": "force majeure notice period Renesas",
+     "recall": 1.0,
+     "rr": 0.3333333333333333,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-7",
+      "C-PB-NH-8",
+      "C-S01-FM-2",
+      "C-S01-FM-4",
+      "C-S01-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas must tell us within seven working days of a force majeure event",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-FM-2",
+      "C-S05-FM-2",
+      "C-S06-FM-2",
+      "C-S09-FM-2",
+      "C-S05-AL-2"
+     ]
+    },
+    {
+     "query": "how many days does NXP have to tell us about a force majeure event",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PB-FN-11",
+      "C-S02-NT-2",
+      "C-PB-LB-10",
+      "C-PB-LS-11",
+      "C-PB-LA-11"
+     ]
+    },
+    {
+     "query": "can we cancel Infineon orders if force majeure lasts a long time",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S03-FM-5",
+      "C-S03-AL-4",
+      "C-S04-FM-5",
+      "C-S05-FM-5",
+      "C-S10-FM-5"
+     ]
+    },
+    {
+     "query": "Renesas allocation basis during a shortage",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-4",
+      "C-S01-AL-1",
+      "C-S04-AL-4",
+      "C-S05-AL-4",
+      "C-S10-AL-4"
+     ]
+    },
+    {
+     "query": "get allocated MCU volume from another Renesas site or from stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S01-AL-3",
+      "C-S03-AL-3",
+      "C-S02-AL-3",
+      "C-S04-AL-3",
+      "C-S15-AL-3"
+     ]
+    },
+    {
+     "query": "export licence application for magnets from JL Mag",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S06-EX-1",
+      "C-S06-NT-2",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-PF-DS-9"
+     ]
+    },
+    {
+     "query": "how long does Ningbo Yunsheng expect an export licence to take",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S05-NT-2",
+      "C-S05-EX-2",
+      "C-S05-EX-1",
+      "C-PF-DS-9",
+      "C-S06-EX-1"
+     ]
+    },
+    {
+     "query": "Vacuumschmelze reserved capacity for mid-drive magnets",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "CT-S09-preamble",
+      "C-PF-DS-6",
+      "C-S09-SC-1",
+      "C-S09-NT-1",
+      "CT-S17-preamble"
+     ]
+    },
+    {
+     "query": "Shin-Etsu qualification time as second source for servo magnets",
+     "recall": 1.0,
+     "rr": 0.25,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S08-SC-1",
+      "CT-S08-preamble",
+      "C-S08-FC-3",
+      "C-S08-SC-2",
+      "C-PF-DS-7"
+     ]
+    },
+    {
+     "query": "call off reserved LG Energy Solution cell output",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S11-FC-3",
+      "C-S11-SC-2",
+      "C-S09-FC-3",
+      "C-S08-FC-3",
+      "C-S16-FC-3"
+     ]
+    },
+    {
+     "query": "Zollner is the only source for our PCB assemblies",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S12-SC-2",
+      "CT-S12-preamble",
+      "C-S12-SC-1",
+      "C-S12-NT-1",
+      "C-S12-FM-2"
+     ]
+    },
+    {
+     "query": "copper price adjustment for winding wire",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-S14-SC-4",
+      "CT-S14-preamble",
+      "C-S14-SC-1",
+      "C-S14-FM-1",
+      "C-S14-SC-2"
+     ]
+    },
+    {
+     "query": "what to do after a fire at a supplier plant",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-S15-FM-1",
+      "C-PB-FN-1",
+      "C-S08-AL-3",
+      "C-S11-AL-3",
+      "C-S12-AL-3"
+     ]
+    },
+    {
+     "query": "supplier plant gives no restart date, when do we escalate",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-SI-7",
+      "C-PB-LA-6",
+      "C-PB-LS-6",
+      "C-PB-NH-7",
+      "C-PB-SI-4"
+     ]
+    },
+    {
+     "query": "how long until a fab restarts after a power outage",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.4,
+     "top": [
+      "C-PB-NH-3",
+      "C-PB-NH-4",
+      "C-S02-NT-2",
+      "C-S02-FM-3",
+      "C-S03-FM-3"
+     ]
+    },
+    {
+     "query": "container ships rerouted round the Cape of Good Hope",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LS-1",
+      "C-PB-LS-4",
+      "C-PB-OT-5",
+      "C-PB-SI-5",
+      "C-PB-LS-7"
+     ]
+    },
+    {
+     "query": "airport closed, air freight capacity and rates",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LA-7",
+      "C-PB-LA-1",
+      "C-PB-LS-10",
+      "C-PB-LA-2",
+      "C-PB-LA-10"
+     ]
+    },
+    {
+     "query": "strike at a supplier plant, should we build ahead",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-LB-8",
+      "C-S12-AL-3",
+      "C-PB-LB-1",
+      "C-S13-AL-3",
+      "C-PB-LB-3"
+     ]
+    },
+    {
+     "query": "supplier files for insolvency, last-time buy",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-FN-8",
+      "C-PB-FN-5",
+      "C-PB-FN-6",
+      "C-S01-SC-3",
+      "C-PB-FN-12"
+     ]
+    },
+    {
+     "query": "supplier asks us to change bank details after a cyberattack",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-7",
+      "C-PB-CY-10",
+      "PB-CY-preamble",
+      "C-PB-NH-5",
+      "C-S02-AL-3"
+     ]
+    },
+    {
+     "query": "order by hand while the supplier's IT systems are down",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-CY-6",
+      "C-PF-SS-16",
+      "C-PB-CY-1",
+      "C-PF-SS-10",
+      "C-S20-FC-2"
+     ]
+    },
+    {
+     "query": "customs holds on export controlled goods",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-TP-5",
+      "C-PB-LS-8",
+      "C-PB-LA-8",
+      "C-PF-SS-9",
+      "C-S05-EX-1"
+     ]
+    },
+    {
+     "query": "end-use statement for an export licence",
+     "recall": 1.0,
+     "rr": 0.2,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-9",
+      "C-S05-EX-1",
+      "C-S07-EX-1",
+      "C-S06-EX-1",
+      "C-PB-TP-4"
+     ]
+    },
+    {
+     "query": "a quality escape, block the stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PB-OT-4",
+      "PB-OT-preamble",
+      "C-PB-OT-5",
+      "C-PB-OT-6",
+      "C-PB-OT-11"
+     ]
+    },
+    {
+     "query": "which product to protect first when a part is short",
+     "recall": 1.0,
+     "rr": 0.5,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "PF-AL-preamble",
+      "C-PF-AL-2",
+      "C-PB-LB-10",
+      "C-PB-OT-10",
+      "C-PB-SI-11"
+     ]
+    },
+    {
+     "query": "hub rotor magnets have no alternative supplier",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-DS-8",
+      "C-S06-SC-1",
+      "C-S08-SC-1",
+      "C-PB-NH-9",
+      "C-S07-SC-1"
+     ]
+    },
+    {
+     "query": "how much to raise safety stock during a disruption",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-11",
+      "C-PF-SS-10",
+      "C-PB-LA-10",
+      "C-PF-SS-15",
+      "PF-SS-preamble"
+     ]
+    },
+    {
+     "query": "holding cost of extra safety stock",
+     "recall": 1.0,
+     "rr": 1.0,
+     "returned": 5,
+     "precision": 0.2,
+     "top": [
+      "C-PF-SS-13",
+      "C-PB-LB-8",
+      "C-PF-SS-14",
+      "C-PB-TP-10",
+      "C-PB-SI-10"
+     ]
+    },
+    {
+     "query": "normal safety stock target for magnet parts",
+     "recall": 0.0,
+     "rr": 0.0,
+     "returned": 5,
+     "precision": 0.0,
+     "top": [
+      "C-PF-SS-1",
+      "C-PF-SS-16",
+      "PF-SS-preamble",
+      "C-PF-SS-17",
+      "C-PF-SS-12"
+     ]
+    }
+   ]
+  }
+ ],
+ "chosen_min_cosine": 0.5
+}

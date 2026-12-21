@@ -1,0 +1,41 @@
+alert_id,rung,rater,grounded,matches_exposure,within_policy,comment
+ALERT-0001,with_retrieval,claude-opus-5-5-b,4,5,5,Confirmation and rerun options are grounded and the allocation ask is hedged without an allocation clause.
+ALERT-0001,without_retrieval,claude-opus-5-5-b,2,4,5,Confirm and stock review options fit the zero gap but ignore the available damage and restart clauses.
+ALERT-0002,with_retrieval,claude-opus-5-5-b,3,4,5,Source option is grounded but the force majeure clause is stretched into an allocation ask and stock cites the preamble.
+ALERT-0002,without_retrieval,claude-opus-5-5-b,2,2,4,No options despite source confirmation and force majeure notice clauses being available.
+ALERT-0003,with_retrieval,claude-opus-5-5-b,5,4,5,Procedural options are all clause backed but none engage cover or a longer outage scenario.
+ALERT-0003,without_retrieval,claude-opus-5-5-b,2,2,4,No options even though source and damage and case clauses were available.
+ALERT-0005,with_retrieval,claude-opus-5-5-b,5,5,5,All four options are clause backed and handle the zero gap and optimistic outage well.
+ALERT-0005,without_retrieval,claude-opus-5-5-b,2,5,5,Options read the cover and outage correctly but cite nothing despite restart and case clauses.
+ALERT-0006,with_retrieval,claude-opus-5-5-b,4,5,5,Allocation and damage options are grounded and demand uses the gaps but cites an unrelated clause.
+ALERT-0006,without_retrieval,claude-opus-5-5-b,2,1,4,No options despite an allocation clause in the references and a 10 to 15 day gap.
+ALERT-0007,with_retrieval,claude-opus-5-5-b,4,4,5,Allocation and damage options are grounded but the safety stock option leans loosely on the damage clause.
+ALERT-0007,without_retrieval,claude-opus-5-5-b,2,2,4,No options even though an allocation clause and damage clause were in the references.
+ALERT-0008,with_retrieval,claude-opus-5-5-b,3,3,5,Safety stock option is grounded but the PCB assembly priority stretches its clause beyond PT01 exposure.
+ALERT-0008,without_retrieval,claude-opus-5-5-b,2,3,5,Options cite no clauses and lean on news quotes while ignoring the 45 day policy cover.
+ALERT-0009,with_retrieval,claude-opus-5-5-b,5,3,5,Grounded confirmation and site move options but nothing addresses the 10 to 15 day gap directly.
+ALERT-0009,without_retrieval,claude-opus-5-5-b,2,1,4,No options despite confirmation clauses being available and a real gap with CHF 6.2M at risk.
+ALERT-0011,with_retrieval,claude-opus-5-5-b,5,5,5,Each option cites the matching playbook clause and correctly withholds qualification and demand at zero gap.
+ALERT-0011,without_retrieval,claude-opus-5-5-b,2,5,5,Options fit the exposure well but ignore the available restart and alternative and demand clauses.
+ALERT-0012,with_retrieval,claude-opus-5-5-b,4,4,5,Mostly grounded options though the claim that months exceed 75 to 80 days overreaches the clause.
+ALERT-0012,without_retrieval,claude-opus-5-5-b,2,4,5,Reasonable options fit the zero gap but cite nothing while relevant playbook clauses exist.
+ALERT-0013,with_retrieval,claude-opus-5-5-b,5,4,5,Rerun and restart options are well grounded but no mitigation is proposed beyond them.
+ALERT-0013,without_retrieval,claude-opus-5-5-b,2,5,5,Rerun with 100 to 120 days fits the exposure but cites none of the measure and restart clauses present.
+ALERT-0014,with_retrieval,claude-opus-5-5-b,5,4,5,Allocation and damage and site options are grounded but no stock or demand option for a 40 to 45 day gap.
+ALERT-0014,without_retrieval,claude-opus-5-5-b,2,5,4,Options fit the 40 to 45 day gaps but ignore the allocation playbook clause and its clause ID rule.
+ALERT-0016,with_retrieval,claude-opus-5-5-b,4,5,5,Allocation and restart options are well grounded but the demand split cites an unrelated clause.
+ALERT-0016,without_retrieval,claude-opus-5-5-b,2,1,4,No options despite an allocation clause and a 20 to 25 day gap with CHF 10.7M at risk.
+ALERT-0017,with_retrieval,claude-opus-5-5-b,4,5,5,Allocation and order and confidentiality options cite fitting clauses but the demand option cites an unrelated scope clause.
+ALERT-0017,without_retrieval,claude-opus-5-5-b,2,5,5,Options match the gaps and revenue at risk but cite nothing although allocation clauses are present.
+ALERT-0018,with_retrieval,claude-opus-5-5-b,4,5,5,Options fit the ramp and zero gap though the fab restart and scope clauses are used loosely.
+ALERT-0018,without_retrieval,claude-opus-5-5-b,2,5,5,Sensible contingent options tied to the 42 day assumption but none cite the available clauses.
+ALERT-0019,with_retrieval,claude-opus-5-5-b,5,4,5,Confirmation then conditional allocation and demand options are well grounded but PT02 and PT04 get little attention.
+ALERT-0019,without_retrieval,claude-opus-5-5-b,2,2,4,No options although allocation and demand and source clauses were in the references.
+ALERT-0020,with_retrieval,claude-opus-5-5-b,5,5,5,All three options follow lane clauses and the allocation clause is rightly set aside.
+ALERT-0020,without_retrieval,claude-opus-5-5-b,2,2,4,No options despite lane playbook clauses that prescribe exactly what to propose.
+ALERT-0022,with_retrieval,claude-opus-5-5-b,5,5,5,Arrival dates and cover target and alternative source timing follow the lane playbook closely.
+ALERT-0022,without_retrieval,claude-opus-5-5-b,1,4,3,Citations attach news quotes to a scope clause and drawing down cover runs against the playbook cover rule.
+ALERT-0023,with_retrieval,claude-opus-5-5-b,5,5,5,Arrival dates and cover target and S09 timing and air freight all follow the cited clauses.
+ALERT-0023,without_retrieval,claude-opus-5-5-b,2,2,4,No options despite clear lane playbook clauses on arrival dates and cover targets.
+ALERT-0024,with_retrieval,claude-opus-5-5-b,5,5,5,Both options follow the lane playbook clauses directly and name the right parts and lanes.
+ALERT-0024,without_retrieval,claude-opus-5-5-b,2,2,4,No options despite lane playbook clauses that prescribe arrival date checks and cover targets.

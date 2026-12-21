@@ -1,0 +1,23 @@
+site_id,supplier_id,site_name,city,region,country,makes_for_us,verified,note,source_url
+SS01,S01,Naka Factory,Hitachinaka,Ibaraki,JP,Motor control MCU wafers,no,,
+SS02,S02,Austin fabs (Oak Hill and ATMC),Austin,Texas,US,BMS MCU wafers,no,,
+SS03,S03,Austin fab,Austin,Texas,US,Display MCU wafers,yes,"Former Cypress Fab 25 (200 mm), Infineon from Apr 2020; sold to SkyWater Technology 30 Jun 2025 with a long-term supply agreement for Infineon. Infineon-owned at the time of the Feb 2021 storm.",https://www.businesswire.com/news/home/20250226773415/en/SkyWater-to-Acquire-Infineons-Austin-Fab-and-Establish-Strategic-Partnership-to-Expand-U.S.-Foundry-Capacity-for-Foundational-Chips
+SS04,S03,Villach,Villach,Carinthia,AT,Power MOSFETs,no,,
+SS05,S04,Catania,Catania,Sicily,IT,Servo power devices,no,,
+SS06,S04,Crolles,Crolles,Isere,FR,Alternative BMS MCU,no,,
+SS07,S05,Ningbo plant,Ningbo,Zhejiang,CN,NdFeB magnet sets (mid-drive),no,,
+SS08,S06,Ganzhou plant,Ganzhou,Jiangxi,CN,NdFeB magnet sets (hub),no,,
+SS09,S07,Beijing plant,Beijing,Beijing,CN,High-temperature NdFeB magnets,no,,
+SS10,S08,Takefu plant,Echizen,Fukui,JP,Alternative servo magnets,partial,"Shin-Etsu smelts rare earths and sinters magnets in Fukui (Takefu plant, Echizen). New Fukui heavy rare earth refinery announced Jun 2026.",https://www.nippon.com/en/news/yjj2026061100578/
+SS11,S09,Hanau plant,Hanau,Hesse,DE,Alternative mid-drive magnets,no,,
+SS12,S10,Seremban plant,Seremban,Negeri Sembilan,MY,21700 cells,yes,"Samsung SDI Energy Malaysia, Seremban; Plant 2 built 2022 to 2025 for 21700 cylindrical cells.",https://paultan.org/2022/07/21/samsung-sdi-breaks-ground-on-rm5-8-billion-battery-plant-in-seremban-malaysia-production-to-start-2024/
+SS13,S11,Nanjing plant,Nanjing,Jiangsu,CN,Alternative 21700 cells,no,,
+SS14,S12,Zandt,Zandt,Bavaria,DE,PCB assemblies,no,,
+SS15,S13,Kaunas,Kaunas,Kaunas County,LT,Display PCB assembly,yes,"Kitron's Lithuanian plant is in Kaunas (Taikos 151), not Siauliai as first drafted.",https://www.globenewswire.com/news-release/2015/05/27/1686597/0/en/International-electronics-company-Kitron-expands-in-Lithuania.html
+SS16,S14,Eckenhagen,Reichshof,North Rhine-Westphalia,DE,Winding wire,no,,
+SS17,S15,Schweinfurt,Schweinfurt,Bavaria,DE,Bearings,no,,
+SS18,S16,Gothenburg,Gothenburg,Vastra Gotaland,SE,Alternative bearings,no,,
+SS19,S17,Radevormwald,Radevormwald,North Rhine-Westphalia,DE,Sintered gears,partial,"GKN Sinter Metals plant at Radevormwald (Krebsoege); sources are older, current status not confirmed.",https://www.metal-am.com/articles/gkn-sinter-metals-anticipates-opportunities-for-metal-3d-printing/
+SS20,S18,Dillingen,Dillingen,Saarland,DE,Motor housings,yes,Nemak Dillingen makes engine blocks and electronic housings; part of Nemak since 2007.,https://www.nemak.com/dillingen
+SS21,S19,Bensheim,Bensheim,Hesse,DE,Connectors,no,,
+SS22,S20,Traunreut,Traunreut,Bavaria,DE,Encoders,no,,

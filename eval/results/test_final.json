@@ -1,0 +1,283 @@
+{
+ "minimal": {
+  "metrics": {
+   "relevance": {
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8,
+    "tp": 64,
+    "fp": 32,
+    "fn": 0
+   },
+   "event_type": {
+    "accuracy": 0.984375,
+    "n": 64
+   },
+   "severity": {
+    "exact": 0.46875,
+    "within_one": 0.96875,
+    "n": 64
+   },
+   "linking": {
+    "supplier": {
+     "precision": 0.7021276595744681,
+     "recall": 0.9705882352941176,
+     "f1": 0.8148148148148149,
+     "tp": 99,
+     "fp": 42,
+     "fn": 3
+    },
+    "site": {
+     "precision": 0.4583333333333333,
+     "recall": 0.9166666666666666,
+     "f1": 0.611111111111111,
+     "tp": 22,
+     "fp": 26,
+     "fn": 2
+    },
+    "lane": {
+     "precision": 0.8,
+     "recall": 1.0,
+     "f1": 0.888888888888889,
+     "tp": 48,
+     "fp": 12,
+     "fn": 0
+    },
+    "all": {
+     "precision": 0.678714859437751,
+     "recall": 0.9712643678160919,
+     "f1": 0.7990543735224586,
+     "tp": 169,
+     "fp": 80,
+     "fn": 5
+    }
+   },
+   "alerting": {
+    "disruptions": {
+     "D2": {
+      "alerts": 19,
+      "items": 27,
+      "first_alert": "D2-001",
+      "first_alert_date": "2021-03-23",
+      "time_to_alert_days": 0,
+      "first_signal_ok": true
+     },
+     "D3": {
+      "alerts": 11,
+      "items": 15,
+      "first_alert": "D3-002",
+      "first_alert_date": "2021-02-17",
+      "time_to_alert_days": 2,
+      "first_signal_ok": false
+     },
+     "D5": {
+      "alerts": 11,
+      "items": 25,
+      "first_alert": "D5-001",
+      "first_alert_date": "2025-04-04",
+      "warning_time_days": 61
+     }
+    },
+    "false_alarms": {
+     "count": 5,
+     "distractors": 41,
+     "per_100_distractors": 12.195121951219512,
+     "per_window": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 5,
+      "D4": 0,
+      "D5": 0
+     },
+     "items": [
+      "DX-004",
+      "DX-005",
+      "DX-006",
+      "DX-008",
+      "DX-009"
+     ]
+    },
+    "alerts_total": 46
+   },
+   "cost": {
+    "items": 108,
+    "by_model": {
+     "anthropic:claude-haiku-5-5": {
+      "input_tokens": 161151,
+      "output_tokens": 61537,
+      "requests": 108,
+      "usd": 0.0468836,
+      "usd_per_item": 0.0004341074074074074,
+      "input_tokens_per_item": 1492.138888888889,
+      "output_tokens_per_item": 569.7870370370371
+     }
+    },
+    "usd_total": 0.0468836,
+    "usd_per_item": 0.0004341074074074074,
+    "tokens_per_item": 2061.925925925926,
+    "latency_ms_per_item": 3508.490740740741
+   },
+   "flagged": []
+  },
+  "alerts": 46,
+  "budget_trips": 0,
+  "cases": {
+   "D2": 7,
+   "D3": 5,
+   "D5": 4
+  },
+  "citations": {
+   "notes": 0,
+   "options": 0,
+   "citations": 0,
+   "citations_resolved": 0,
+   "invalid_numbers": 0,
+   "quotes_ok": 0,
+   "options_without_citation": 0,
+   "options_only_superseded": 0,
+   "notes_all_valid": 0
+  }
+ },
+ "full": {
+  "metrics": {
+   "relevance": {
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "f1": 0.9411764705882353,
+    "tp": 64,
+    "fp": 8,
+    "fn": 0
+   },
+   "event_type": {
+    "accuracy": 0.96875,
+    "n": 64
+   },
+   "severity": {
+    "exact": 0.625,
+    "within_one": 0.953125,
+    "n": 64
+   },
+   "linking": {
+    "supplier": {
+     "precision": 0.853448275862069,
+     "recall": 0.9705882352941176,
+     "f1": 0.9082568807339448,
+     "tp": 99,
+     "fp": 17,
+     "fn": 3
+    },
+    "site": {
+     "precision": 0.8076923076923077,
+     "recall": 0.875,
+     "f1": 0.8400000000000001,
+     "tp": 21,
+     "fp": 5,
+     "fn": 3
+    },
+    "lane": {
+     "precision": 0.8888888888888888,
+     "recall": 1.0,
+     "f1": 0.9411764705882353,
+     "tp": 48,
+     "fp": 6,
+     "fn": 0
+    },
+    "all": {
+     "precision": 0.8571428571428571,
+     "recall": 0.9655172413793104,
+     "f1": 0.908108108108108,
+     "tp": 168,
+     "fp": 28,
+     "fn": 6
+    }
+   },
+   "alerting": {
+    "disruptions": {
+     "D2": {
+      "alerts": 2,
+      "items": 27,
+      "first_alert": "D2-001",
+      "first_alert_date": "2021-03-23",
+      "time_to_alert_days": 0,
+      "first_signal_ok": true
+     },
+     "D3": {
+      "alerts": 8,
+      "items": 15,
+      "first_alert": "D3-002",
+      "first_alert_date": "2021-02-17",
+      "time_to_alert_days": 2,
+      "first_signal_ok": false
+     },
+     "D5": {
+      "alerts": 4,
+      "items": 25,
+      "first_alert": "D5-001",
+      "first_alert_date": "2025-04-04",
+      "warning_time_days": 61
+     }
+    },
+    "false_alarms": {
+     "count": 0,
+     "distractors": 41,
+     "per_100_distractors": 0.0,
+     "per_window": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0
+     },
+     "items": []
+    },
+    "alerts_total": 14
+   },
+   "cost": {
+    "items": 108,
+    "by_model": {
+     "anthropic:claude-haiku-5-5": {
+      "input_tokens": 728943,
+      "output_tokens": 83386,
+      "requests": 149,
+      "usd": 0.1145873,
+      "usd_per_item": 0.0010609935185185186,
+      "input_tokens_per_item": 6749.472222222223,
+      "output_tokens_per_item": 772.0925925925926
+     },
+     "anthropic:claude-sonnet-5-5": {
+      "input_tokens": 33548,
+      "output_tokens": 20419,
+      "requests": 14,
+      "usd": 0.271286,
+      "usd_per_item": 0.0025119074074074076,
+      "input_tokens_per_item": 310.6296296296296,
+      "output_tokens_per_item": 189.0648148148148
+     }
+    },
+    "usd_total": 0.38587330000000003,
+    "usd_per_item": 0.003572900925925926,
+    "tokens_per_item": 8021.259259259259,
+    "latency_ms_per_item": 6256.462962962963
+   },
+   "flagged": []
+  },
+  "alerts": 14,
+  "budget_trips": 0,
+  "cases": {
+   "D2": 2,
+   "D3": 3,
+   "D5": 2
+  },
+  "citations": {
+   "notes": 14,
+   "options": 45,
+   "citations": 66,
+   "citations_resolved": 66,
+   "invalid_numbers": 0,
+   "quotes_ok": 45,
+   "options_without_citation": 0,
+   "options_only_superseded": 0,
+   "notes_all_valid": 14
+  }
+ }
+}

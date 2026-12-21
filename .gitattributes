@@ -1,0 +1,2 @@
+# Keep the CRLF fixture as CRLF on every platform.
+tests/fixtures/docs/pf-mag-dual.md -text

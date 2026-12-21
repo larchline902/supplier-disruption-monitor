@@ -1,0 +1,1026 @@
+{
+ "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+ "split": "dev",
+ "label_status": "checked",
+ "excluded_few_shot": [
+  "D1-002",
+  "D4-002"
+ ],
+ "few_shot_in_every_training_fold": true,
+ "config": {
+  "folds": 5,
+  "seed": 0,
+  "epochs": 4,
+  "lr": 0.0006,
+  "lora": {
+   "r": 4,
+   "alpha": 8,
+   "dropout": 0.0,
+   "targets": [
+    "q_proj",
+    "v_proj"
+   ]
+  },
+  "batch_size": 1,
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.14.1"
+ },
+ "system_prompt": "You triage supplier news for Talgrat, a manufacturer. An item is relevant only if it reports something that could change the supply of a part Talgrat buys: through one of its suppliers, a supplier site, a commodity it buys or an inbound shipping lane. Opinion, market commentary, earnings, product launches and events at companies Talgrat does not buy from are not relevant. Answer with two lines: 'relevant: yes' or 'relevant: no', then 'event_type: ' followed by one of site_incident, natural_hazard, logistics, trade_policy, labour, financial, cyber, other, or none when not relevant.",
+ "trainable_params": 230400,
+ "train_seconds_total": 467.3,
+ "invalid_outputs": 0,
+ "folds": [
+  {
+   "fold": 0,
+   "n_train": 63,
+   "n_held_out": 16,
+   "train_seconds": 95.5,
+   "train_loss_by_epoch": [
+    0.337,
+    0.1195,
+    0.0804,
+    0.0602
+   ],
+   "adapter_bytes": 937056,
+   "ms_per_item": 428.5,
+   "metrics": {
+    "n": 16,
+    "precision": 0.6875,
+    "recall": 1.0,
+    "f1": 0.8148148148148148,
+    "tp": 11,
+    "fp": 5,
+    "fn": 0,
+    "event_type_accuracy": 0.9090909090909091,
+    "event_type_n": 11
+   }
+  },
+  {
+   "fold": 1,
+   "n_train": 63,
+   "n_held_out": 16,
+   "train_seconds": 92.8,
+   "train_loss_by_epoch": [
+    0.3528,
+    0.1463,
+    0.0846,
+    0.0703
+   ],
+   "adapter_bytes": 937056,
+   "ms_per_item": 383.4,
+   "metrics": {
+    "n": 16,
+    "precision": 0.6363636363636364,
+    "recall": 0.6363636363636364,
+    "f1": 0.6363636363636364,
+    "tp": 7,
+    "fp": 4,
+    "fn": 4,
+    "event_type_accuracy": 0.45454545454545453,
+    "event_type_n": 11
+   }
+  },
+  {
+   "fold": 2,
+   "n_train": 64,
+   "n_held_out": 15,
+   "train_seconds": 95.7,
+   "train_loss_by_epoch": [
+    0.3496,
+    0.1109,
+    0.0893,
+    0.0676
+   ],
+   "adapter_bytes": 937056,
+   "ms_per_item": 413.2,
+   "metrics": {
+    "n": 15,
+    "precision": 0.7333333333333333,
+    "recall": 1.0,
+    "f1": 0.846153846153846,
+    "tp": 11,
+    "fp": 4,
+    "fn": 0,
+    "event_type_accuracy": 0.9090909090909091,
+    "event_type_n": 11
+   }
+  },
+  {
+   "fold": 3,
+   "n_train": 64,
+   "n_held_out": 15,
+   "train_seconds": 91.4,
+   "train_loss_by_epoch": [
+    0.3223,
+    0.113,
+    0.081,
+    0.0567
+   ],
+   "adapter_bytes": 937056,
+   "ms_per_item": 358.4,
+   "metrics": {
+    "n": 15,
+    "precision": 1.0,
+    "recall": 0.36363636363636365,
+    "f1": 0.5333333333333333,
+    "tp": 4,
+    "fp": 0,
+    "fn": 7,
+    "event_type_accuracy": 0.36363636363636365,
+    "event_type_n": 11
+   }
+  },
+  {
+   "fold": 4,
+   "n_train": 64,
+   "n_held_out": 15,
+   "train_seconds": 91.9,
+   "train_loss_by_epoch": [
+    0.3601,
+    0.0996,
+    0.078,
+    0.0596
+   ],
+   "adapter_bytes": 937056,
+   "ms_per_item": 388.1,
+   "metrics": {
+    "n": 15,
+    "precision": 0.7142857142857143,
+    "recall": 0.9090909090909091,
+    "f1": 0.8,
+    "tp": 10,
+    "fp": 4,
+    "fn": 1,
+    "event_type_accuracy": 0.6363636363636364,
+    "event_type_n": 11
+   }
+  }
+ ],
+ "pooled": {
+  "lora": {
+   "n": 77,
+   "precision": 0.7166666666666667,
+   "recall": 0.7818181818181819,
+   "f1": 0.7478260869565218,
+   "tp": 43,
+   "fp": 17,
+   "fn": 12,
+   "event_type_accuracy": 0.6545454545454545,
+   "event_type_n": 55
+  },
+  "haiku_v2": {
+   "n": 77,
+   "precision": 0.9473684210526315,
+   "recall": 0.9818181818181818,
+   "f1": 0.9642857142857142,
+   "tp": 54,
+   "fp": 3,
+   "fn": 1,
+   "event_type_accuracy": 0.9818181818181818,
+   "event_type_n": 55
+  },
+  "always_yes_logistics": {
+   "n": 77,
+   "precision": 0.7142857142857143,
+   "recall": 1.0,
+   "f1": 0.8333333333333333,
+   "tp": 55,
+   "fp": 22,
+   "fn": 0,
+   "event_type_accuracy": 0.509090909090909,
+   "event_type_n": 55
+  }
+ },
+ "haiku_by_fold": {
+  "0": {
+   "n": 16,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "event_type_accuracy": 1.0,
+   "event_type_n": 11
+  },
+  "1": {
+   "n": 16,
+   "precision": 0.9166666666666666,
+   "recall": 1.0,
+   "f1": 0.9565217391304348,
+   "tp": 11,
+   "fp": 1,
+   "fn": 0,
+   "event_type_accuracy": 1.0,
+   "event_type_n": 11
+  },
+  "2": {
+   "n": 15,
+   "precision": 0.9090909090909091,
+   "recall": 0.9090909090909091,
+   "f1": 0.9090909090909091,
+   "tp": 10,
+   "fp": 1,
+   "fn": 1,
+   "event_type_accuracy": 0.9090909090909091,
+   "event_type_n": 11
+  },
+  "3": {
+   "n": 15,
+   "precision": 0.9166666666666666,
+   "recall": 1.0,
+   "f1": 0.9565217391304348,
+   "tp": 11,
+   "fp": 1,
+   "fn": 0,
+   "event_type_accuracy": 1.0,
+   "event_type_n": 11
+  },
+  "4": {
+   "n": 15,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 11,
+   "fp": 0,
+   "fn": 0,
+   "event_type_accuracy": 1.0,
+   "event_type_n": 11
+  }
+ },
+ "haiku_ms_per_item": 3896.9,
+ "items": [
+  {
+   "item_id": "D4-007",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-009",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-013",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-016",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-020",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-012",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-025",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-028",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "DX-003",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "natural_hazard"
+  },
+  {
+   "item_id": "D1-021",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-004",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "DX-038",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-055",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-026",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-062",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-046",
+   "fold": 0,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "D1-014",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-007",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-001",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: natural_hazard",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "natural_hazard",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "DX-013",
+   "fold": 1,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-013",
+   "fold": 1,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-023",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-014",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-008",
+   "fold": 1,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-015",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-003",
+   "fold": 1,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-004",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "DX-057",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-040",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-033",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-049",
+   "fold": 1,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-044",
+   "fold": 1,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "D4-019",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-016",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-006",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-023",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-005",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-005",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-024",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-017",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-015",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-009",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-027",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "DX-053",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-015",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-019",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-050",
+   "fold": 2,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "D4-022",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-003",
+   "fold": 3,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-021",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-026",
+   "fold": 3,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-019",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-006",
+   "fold": 3,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-011",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-020",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D1-024",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-010",
+   "fold": 3,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-001",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "DX-028",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-016",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-052",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-036",
+   "fold": 3,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "D4-011",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-030",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-022",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-025",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-017",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-029",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D4-012",
+   "fold": 4,
+   "output": "relevant: no\nevent_type: none",
+   "valid": true,
+   "pred_relevant": false,
+   "pred_event_type": null,
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-010",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "D4-008",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": true,
+   "gold_event_type": "logistics"
+  },
+  {
+   "item_id": "D1-018",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "site_incident"
+  },
+  {
+   "item_id": "DX-020",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": true,
+   "gold_event_type": "natural_hazard"
+  },
+  {
+   "item_id": "D4-018",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-037",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: logistics",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "logistics",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-048",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  },
+  {
+   "item_id": "DX-001",
+   "fold": 4,
+   "output": "relevant: yes\nevent_type: site_incident",
+   "valid": true,
+   "pred_relevant": true,
+   "pred_event_type": "site_incident",
+   "gold_relevant": false,
+   "gold_event_type": null
+  }
+ ]
+}

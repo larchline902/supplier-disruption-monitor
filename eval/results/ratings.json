@@ -1,0 +1,138 @@
+{
+ "means": {
+  "rater A": {
+   "without": {
+    "grounded": 1.9,
+    "matches_exposure": 3.05,
+    "within_policy": 4.3
+   },
+   "with": {
+    "grounded": 4.7,
+    "matches_exposure": 4.55,
+    "within_policy": 5
+   }
+  },
+  "rater B": {
+   "without": {
+    "grounded": 1.95,
+    "matches_exposure": 3.1,
+    "within_policy": 4.35
+   },
+   "with": {
+    "grounded": 4.45,
+    "matches_exposure": 4.45,
+    "within_policy": 5
+   }
+  },
+  "Sonnet judge": {
+   "without": {
+    "grounded": 2.6,
+    "matches_exposure": 3.25,
+    "within_policy": 4.55
+   },
+   "with": {
+    "grounded": 3.6,
+    "matches_exposure": 4.25,
+    "within_policy": 4.95
+   }
+  },
+  "Haiku judge": {
+   "without": {
+    "grounded": 3.45,
+    "matches_exposure": 3.25,
+    "within_policy": 4.3
+   },
+   "with": {
+    "grounded": 3.8,
+    "matches_exposure": 3.95,
+    "within_policy": 4.55
+   }
+  }
+ },
+ "agreement": {
+  "rater A vs rater B": {
+   "grounded": [
+    0.75,
+    1.0
+   ],
+   "matches_exposure": [
+    0.78,
+    1.0
+   ],
+   "within_policy": [
+    0.97,
+    1.0
+   ]
+  },
+  "Sonnet vs rater A": {
+   "grounded": [
+    0.25,
+    0.85
+   ],
+   "matches_exposure": [
+    0.45,
+    1.0
+   ],
+   "within_policy": [
+    0.8,
+    1.0
+   ]
+  },
+  "Sonnet vs rater B": {
+   "grounded": [
+    0.3,
+    0.9
+   ],
+   "matches_exposure": [
+    0.33,
+    0.95
+   ],
+   "within_policy": [
+    0.82,
+    1.0
+   ]
+  },
+  "Haiku vs rater A": {
+   "grounded": [
+    0.17,
+    0.6
+   ],
+   "matches_exposure": [
+    0.33,
+    0.97
+   ],
+   "within_policy": [
+    0.55,
+    0.93
+   ]
+  },
+  "Haiku vs rater B": {
+   "grounded": [
+    0.17,
+    0.65
+   ],
+   "matches_exposure": [
+    0.28,
+    0.9
+   ],
+   "within_policy": [
+    0.53,
+    0.93
+   ]
+  },
+  "Sonnet vs Haiku": {
+   "grounded": [
+    0.45,
+    0.88
+   ],
+   "matches_exposure": [
+    0.75,
+    1.0
+   ],
+   "within_policy": [
+    0.6,
+    0.93
+   ]
+  }
+ }
+}

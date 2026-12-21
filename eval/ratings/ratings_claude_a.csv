@@ -1,0 +1,41 @@
+alert_id,rung,rater,grounded,matches_exposure,within_policy,comment
+ALERT-0001,with_retrieval,claude-opus-5-5-a,4,5,5,Well grounded confirm and rerun options and allocation request lacks an allocation clause
+ALERT-0001,without_retrieval,claude-opus-5-5-a,2,4,5,Only two uncited options and falsely says no force majeure clause was available
+ALERT-0002,with_retrieval,claude-opus-5-5-a,4,4,5,Mostly grounded though FM-2 is stretched into a request and one option cites the preamble loosely
+ALERT-0002,without_retrieval,claude-opus-5-5-a,2,2,4,No options and claims no sources while force majeure and notice clauses were present
+ALERT-0003,with_retrieval,claude-opus-5-5-a,5,4,5,Confirm-source consent and case-tracking options are grounded but light on the cover question
+ALERT-0003,without_retrieval,claude-opus-5-5-a,2,2,4,No options and falsely says no sources were retrieved while confirm and update clauses were present
+ALERT-0005,with_retrieval,claude-opus-5-5-a,4,5,5,Well cited monitoring options though SI-4 is applied loosely given only a 30-day scenario exists
+ALERT-0005,without_retrieval,claude-opus-5-5-a,2,5,5,Precise exposure reasoning but uncited despite SI-3 SI-4 and SC-1 being available
+ALERT-0006,with_retrieval,claude-opus-5-5-a,5,5,5,Allocation damage and demand options grounded and matched to the 10-15 day gaps
+ALERT-0006,without_retrieval,claude-opus-5-5-a,2,2,4,No options and wrongly claims no allocation clause was retrieved despite AL-3 and FM-1 in the references
+ALERT-0007,with_retrieval,claude-opus-5-5-a,5,5,5,Allocation and damage options are grounded and phrased as team decisions
+ALERT-0007,without_retrieval,claude-opus-5-5-a,2,2,4,No options although AL-3 FM-1 and SI-3 were in the references
+ALERT-0008,with_retrieval,claude-opus-5-5-a,4,3,5,Uses SC-1 and PF-SS-2 well but stretches NH-4 and PF-SS-6 and exposure was not computed
+ALERT-0008,without_retrieval,claude-opus-5-5-a,1,2,4,Options cite nothing and quote the news while ignoring SC-1 and PF-SS-2 which answer its own gaps
+ALERT-0009,with_retrieval,claude-opus-5-5-a,5,4,5,Confirm and damage options grounded but no lever for the 10-15 day gap besides a site move
+ALERT-0009,without_retrieval,claude-opus-5-5-a,2,2,4,No options and claims no documents were retrieved although SC-1 and confirm-event steps were available
+ALERT-0011,with_retrieval,claude-opus-5-5-a,5,5,5,Clean use of SI-3 SI-4 SI-9 and SI-11 with correct zero-gap logic
+ALERT-0011,without_retrieval,claude-opus-5-5-a,2,4,5,Uncited options although SI-3 SI-9 and SI-11 directly support them
+ALERT-0012,with_retrieval,claude-opus-5-5-a,5,4,5,Grounded options though it overstates urgency for a zero gap
+ALERT-0012,without_retrieval,claude-opus-5-5-a,2,4,5,Reasonable uncited options that ignore SC-1 SI-1 and SI-3 in the references
+ALERT-0013,with_retrieval,claude-opus-5-5-a,5,4,5,Rerun and record options grounded in SI-5 NH-6 SI-3 and SI-4 but few options
+ALERT-0013,without_retrieval,claude-opus-5-5-a,2,4,5,Rerun option is sound but uncited although SI-5 and NH-6 support it directly
+ALERT-0014,with_retrieval,claude-opus-5-5-a,4,4,5,Allocation option follows SI-8 loosely without a clause ID and no demand option for a 45-day gap
+ALERT-0014,without_retrieval,claude-opus-5-5-a,2,5,4,Options fit the 40-45 day gaps but cite nothing and skip the SI-8 clause-ID rule
+ALERT-0016,with_retrieval,claude-opus-5-5-a,5,5,5,Allocation with force majeure context and damage options grounded and sized to the gaps
+ALERT-0016,without_retrieval,claude-opus-5-5-a,2,2,4,No options for a 20-25 day gap and falsely says force majeure and allocation terms were missing
+ALERT-0017,with_retrieval,claude-opus-5-5-a,5,5,5,Allocation and confidentiality options cite the right clauses and match the 40-45 day gaps and revenue figures
+ALERT-0017,without_retrieval,claude-opus-5-5-a,2,5,5,Options fit the 40-45 day gaps well but cite nothing despite AL-3 being in the references
+ALERT-0018,with_retrieval,claude-opus-5-5-a,4,5,5,Good ramp-aware options but the first rests on news with an inapplicable NH-4 citation
+ALERT-0018,without_retrieval,claude-opus-5-5-a,2,4,5,Uncited options fit the 42-day zero-gap case but ignore the available playbook clauses
+ALERT-0019,with_retrieval,claude-opus-5-5-a,5,4,5,Confirm-source allocation and demand options all cited and proportionate to the zero gap
+ALERT-0019,without_retrieval,claude-opus-5-5-a,2,2,4,No options although AL-3 SI-11 and SI-1 were available
+ALERT-0020,with_retrieval,claude-opus-5-5-a,5,5,5,Correct use of LS-10 LS-7 and LS-9 and rightly explains why LS-8 does not apply
+ALERT-0020,without_retrieval,claude-opus-5-5-a,2,2,4,No options despite LS-10 and LS-7 being directly applicable and claims no sources
+ALERT-0022,with_retrieval,claude-opus-5-5-a,5,5,5,Arrival dates cover target and no-switch options all correctly grounded
+ALERT-0022,without_retrieval,claude-opus-5-5-a,1,4,3,Cites [1] for news quotes it does not contain and proposes drawing down cover against LS-10
+ALERT-0023,with_retrieval,claude-opus-5-5-a,5,5,5,All four options correctly apply LS-7 LS-10 and LS-9 to the zero-gap lane event
+ALERT-0023,without_retrieval,claude-opus-5-5-a,2,2,4,No options and false claim of no sources while LS playbook clauses were present
+ALERT-0024,with_retrieval,claude-opus-5-5-a,5,5,5,Cover-target and arrival-date options follow LS-10 and LS-7 and fit the zero gap
+ALERT-0024,without_retrieval,claude-opus-5-5-a,2,2,4,No options although LS-10 and LS-7 were directly applicable

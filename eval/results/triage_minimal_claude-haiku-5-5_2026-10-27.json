@@ -1,0 +1,3852 @@
+{
+ "prompt": "minimal",
+ "model": "anthropic:claude-haiku-5-5",
+ "date": "2026-10-27",
+ "split": "dev",
+ "cache_mode": "replay",
+ "label_status": [
+  "checked"
+ ],
+ "n_items": 77,
+ "excluded_few_shot": [
+  "D1-002",
+  "D4-002"
+ ],
+ "metrics": {
+  "relevance": {
+   "precision": 0.7910447761194029,
+   "recall": 0.9636363636363636,
+   "f1": 0.8688524590163933,
+   "tp": 53,
+   "fp": 14,
+   "fn": 2
+  },
+  "event_type": {
+   "accuracy": 0.9636363636363636,
+   "n": 55
+  },
+  "severity": {
+   "exact": 0.6727272727272727,
+   "within_one": 0.9272727272727272,
+   "n": 55
+  },
+  "linking": {
+   "supplier": {
+    "precision": 0.851063829787234,
+    "recall": 0.975609756097561,
+    "f1": 0.9090909090909092,
+    "tp": 40,
+    "fp": 7,
+    "fn": 1
+   },
+   "site": {
+    "precision": 0.8214285714285714,
+    "recall": 0.8518518518518519,
+    "f1": 0.8363636363636364,
+    "tp": 23,
+    "fp": 5,
+    "fn": 4
+   },
+   "lane": {
+    "precision": 0.9629629629629629,
+    "recall": 0.9285714285714286,
+    "f1": 0.9454545454545454,
+    "tp": 52,
+    "fp": 2,
+    "fn": 4
+   },
+   "all": {
+    "precision": 0.8914728682170543,
+    "recall": 0.9274193548387096,
+    "f1": 0.9090909090909091,
+    "tp": 115,
+    "fp": 14,
+    "fn": 9
+   }
+  },
+  "alerting": {
+   "disruptions": {
+    "D1": {
+     "alerts": 23,
+     "items": 24,
+     "first_alert": "D1-001",
+     "first_alert_date": "2021-03-19",
+     "time_to_alert_days": 0,
+     "first_signal_ok": true
+    },
+    "D4": {
+     "alerts": 8,
+     "items": 29,
+     "first_alert": "D4-003",
+     "first_alert_date": "2023-12-16",
+     "warning_time_days": -1
+    }
+   },
+   "false_alarms": {
+    "count": 4,
+    "distractors": 24,
+    "per_100_distractors": 16.666666666666668,
+    "per_window": {
+     "D1": 1,
+     "D2": 0,
+     "D3": 1,
+     "D4": 1,
+     "D5": 0
+    },
+    "items": [
+     "DX-001",
+     "DX-015",
+     "DX-020",
+     "DX-055"
+    ]
+   },
+   "alerts_total": 35
+  },
+  "cost": {
+   "items": 77,
+   "by_model": {
+    "anthropic:claude-haiku-5-5": {
+     "input_tokens": 115733,
+     "output_tokens": 44243,
+     "requests": 77,
+     "usd": 0.033694800000000004,
+     "usd_per_item": 0.0004375948051948052,
+     "input_tokens_per_item": 1503.025974025974,
+     "output_tokens_per_item": 574.5844155844156
+    }
+   },
+   "usd_total": 0.033694800000000004,
+   "usd_per_item": 0.0004375948051948052,
+   "tokens_per_item": 2077.6103896103896,
+   "latency_ms_per_item": 3792.6623376623374
+  },
+  "flagged": []
+ },
+ "items": [
+  {
+   "item_id": "DX-001",
+   "date": "2020-09-10",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Unimicron",
+     "Bosch"
+    ],
+    "locations": [
+     "Kunshan",
+     "Jiangsu",
+     "China"
+    ],
+    "commodities": [
+     "printed circuit boards"
+    ],
+    "signal_stage": "impact",
+    "confidence": "low",
+    "rationale": "A fire at Unimicron's Kunshan PCB plant may halt automotive board production for about four weeks, but whether Talgrat buys from Unimicron or these boards is not stated, so severity 3 assumes a delay covered by inventory.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S11"
+    ],
+    "site_ids": [
+     "SS13"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-003",
+   "date": "2021-02-15",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "natural_hazard",
+    "severity": 2,
+    "companies": [
+     "Renesas Electronics"
+    ],
+    "locations": [
+     "Naka Factory",
+     "Ibaraki",
+     "Fukushima Prefecture",
+     "Coast of Fukushima"
+    ],
+    "commodities": [
+     "semiconductor wafers"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "high",
+    "rationale": "A February 13, 2021 earthquake briefly stopped Renesas's Naka Factory, a semiconductor supplier site, but wafer input had restarted, no supply-chain damage was reported, and restoration finished on schedule on February 21, so the effect is watch-level.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "natural_hazard",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D1-001",
+   "date": "2021-03-19",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas",
+     "Toyota"
+    ],
+    "locations": [
+     "Japan"
+    ],
+    "commodities": [
+     "automotive chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire halted output at a Renesas chip plant in Japan and damaged manufacturing equipment, which could extend the existing automotive chip shortage, but Talgrat's exposure to Renesas parts and its inventory cover are not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-003",
+   "date": "2021-03-20",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductors"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka Factory damaged utilities and equipment and stopped production on the N3 300mm line, which likely causes a semiconductor shortage beyond inventory cover for some parts, though Talgrat's exposure to Renesas is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-004",
+   "date": "2021-03-21",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductors"
+    ],
+    "signal_stage": "impact",
+    "confidence": "high",
+    "rationale": "A fire at Renesas's Naka semiconductor fab burned about 5% of the N3 clean room and damaged 11 tools, with restart targeted within a month, which likely causes shortages beyond inventory cover for chips Talgrat may buy from Renesas.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-005",
+   "date": "2021-03-21",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "automotive chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire halted the 300mm line at Renesas's Naka site, which makes about two thirds of its output as automotive chips, with at least a month to restart, no spare capacity elsewhere, and possibly longer for full output, which could cause a shortage beyond inventory cover if Talgrat buys these parts.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-006",
+   "date": "2021-03-22",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas",
+     "Toyota",
+     "Nissan",
+     "Honda"
+    ],
+    "locations": [
+     "Naka",
+     "Japan"
+    ],
+    "commodities": [
+     "automotive microcontrollers"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka chip plant threatens supply of automotive MCUs, a category Renesas dominates at about 30% global share, so a Talgrat microcontroller supplier could be affected, though Talgrat's own exposure and inventory cover are not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D1-007",
+   "date": "2021-03-22",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas",
+     "Toyota",
+     "Honda",
+     "Nissan"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "semiconductor chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka site halted a major 300mm chip line with restart estimated at a month or more, likely causing chip shortages beyond cover for some parts, though Talgrat's direct exposure to Renesas is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D1-008",
+   "date": "2021-03-23",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "TrendForce",
+     "Renesas",
+     "TSMC"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "automotive MCUs",
+     "automotive PMICs",
+     "V850 MCUs",
+     "R-Car SoCs",
+     "wafers"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka 12-inch fab is projected to cut wafer starts for automotive MCUs, PMICs and SoCs for about three months, which could cause shortages beyond inventory cover if Talgrat buys these parts.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D1-009",
+   "date": "2021-03-24",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas",
+     "Ford",
+     "Honda"
+    ],
+    "locations": [
+     "Asia",
+     "Europe",
+     "North America",
+     "Ohio",
+     "Kentucky",
+     "US",
+     "Canada",
+     "Mexico"
+    ],
+    "commodities": [
+     "chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A weekend fire at a Renesas chip facility removed most of that site's output, causing chip shortages that are halting car plants, and the recovery could take three to six months, though Talgrat's exposure to these chips is not stated in the item.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "impact"
+   }
+  },
+  {
+   "item_id": "D1-010",
+   "date": "2021-03-24",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas",
+     "Hyundai"
+    ],
+    "locations": [
+     "Naka plant",
+     "Japan"
+    ],
+    "commodities": [
+     "semiconductors",
+     "chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka plant has halted chip output, and replacing damaged machines could take months, which likely causes shortages beyond inventory cover if Talgrat buys affected chips from Renesas; the Talgrat link is inferred because the item does not name Talgrat's suppliers.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-011",
+   "date": "2021-03-29",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas",
+     "Nikkei"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka chip plant caused worse-than-stated tool damage, with replacement taking months and carmaker-bound chips affected, which likely means shortages beyond inventory cover for a chip supplier if Talgrat buys from Renesas.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-012",
+   "date": "2021-03-30",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductors",
+     "work-in-process wafers"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka semiconductor factory has damaged a clean room, but about three quarters of work-in-process wafers are undamaged and production is expected to resume within a month, so a covered delay is likely if Talgrat buys from Renesas.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-013",
+   "date": "2021-03-30",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka",
+     "Japan"
+    ],
+    "commodities": [
+     "semiconductors"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire damaged 23 machines at Renesas's Naka plant, cutting output for 100 to 120 days and likely drying up automotive chip supply from late April, which could exceed inventory cover for some Talgrat parts.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-014",
+   "date": "2021-03-30",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Japan",
+     "Taiwan",
+     "Naka"
+    ],
+    "commodities": [
+     "chips",
+     "semiconductor manufacturing equipment"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka plant damaged 23 machines with full recovery estimated at 100 to 120 days, so a likely shortage beyond inventory cover is plausible for chips Talgrat may buy, though Talgrat's exposure to Renesas is inferred rather than stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-015",
+   "date": "2021-03-31",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas",
+     "Nomura Securities",
+     "Nikkei"
+    ],
+    "locations": [
+     "Japan"
+    ],
+    "commodities": [
+     "car semiconductors"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas, a chip supplier, could cut automotive semiconductor supply for several months, but Talgrat's exposure to Renesas and its inventory cover are not stated, so severity 3 is a judgement.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D1-016",
+   "date": "2021-03-31",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas",
+     "Dialog Semiconductor"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka site, with chemical contamination and normal output at least 100 days away, is a supplier site outage that could cause a shortage beyond inventory cover for some part, though the item does not name Talgrat's specific parts or confirm it buys from Renesas.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-017",
+   "date": "2021-04-02",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas",
+     "Barclays",
+     "Hyundai"
+    ],
+    "locations": [
+     "Naka plant",
+     "Japan"
+    ],
+    "commodities": [
+     "car MCUs",
+     "microcontrollers",
+     "automotive chips",
+     "chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka plant, a major source of automotive microcontrollers, has damaged the site and may take up to four months to recover, which could create shortages beyond inventory cover for chip-dependent parts, though Talgrat's exposure to Renesas is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D1-018",
+   "date": "2021-04-10",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "semiconductors"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka semiconductor factory has been followed by the N3 clean room returning to operation after decontamination, so a supplier site is recovering, though Talgrat's exposure to this site is not stated in the item.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D1-019",
+   "date": "2021-04-17",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka",
+     "Ibaraki"
+    ],
+    "commodities": [
+     "chips",
+     "semiconductors"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka plant that halted chip production has ended with production restarting early, so the supply risk is easing; severity 2 because Talgrat's exposure to Renesas parts is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D1-020",
+   "date": "2021-04-19",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas",
+     "Nissan",
+     "Honda"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "chips"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka 300mm chip plant is in recovery, with restart and full capacity planned by end-May, and it has already tightened chip supply, so it could delay parts for Talgrat if Talgrat buys from Renesas, which the item does not confirm.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D1-021",
+   "date": "2021-04-19",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 4,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductor wafers",
+     "microcontrollers"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "high",
+    "rationale": "A fire at Renesas's Naka wafer fab cut output to near zero, and the recovery ramp to 100% by end of May implies shortages beyond inventory cover for some parts, though Talgrat's exposure to this site is not stated in the item.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "DX-013",
+   "date": "2021-04-21",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductors"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "high",
+    "rationale": "A fire at a supplier's semiconductor fab halted production briefly, but production resumed the same day and the production and shipment outlook was unchanged, so the effect on Talgrat is a watch-level risk.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D1-022",
+   "date": "2021-04-28",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Honda",
+     "Renesas"
+    ],
+    "locations": [
+     "Saitama",
+     "Suzuka",
+     "Mie",
+     "Japan",
+     "Texas"
+    ],
+    "commodities": [
+     "chips"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Japanese chip plant and the Texas storm worsened a chip shortage that forced Honda to halt three plants, which could constrain semiconductor supply if Talgrat buys chips from Renesas or the same market, but Talgrat's exposure is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01",
+     "S02",
+     "S03"
+    ],
+    "site_ids": [
+     "SS02",
+     "SS03"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "impact"
+   }
+  },
+  {
+   "item_id": "D1-023",
+   "date": "2021-06-01",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductors"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "Renesas's Naka fire capacity recovery (88% of pre-fire N3 capacity at end-May 2021, with full recovery expected after mid-June tool commissioning) is a supplier-site recovery that could still delay semiconductor supply, though Talgrat's actual exposure to Renesas is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D1-024",
+   "date": "2021-06-01",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas",
+     "Toyota"
+    ],
+    "locations": [
+     "Naka"
+    ],
+    "commodities": [
+     "car microcontrollers"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "A fire at Renesas's Naka 300mm fab is in recovery, with capacity near full by mid-June and shipments not fully recovering until early July, which could still delay automotive MCU supply that Talgrat may depend on, though Talgrat's direct exposure to Renesas is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "DX-015",
+   "date": "2021-06-03",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "Maersk"
+    ],
+    "locations": [
+     "Yantian port",
+     "Shenzhen",
+     "south China"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Worsening congestion at Yantian port, with carriers skipping calls and Maersk warning of delays of up to 14 days, is likely to delay inbound container shipments, which inventory cover can probably absorb.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D1-025",
+   "date": "2021-06-25",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Naka Factory"
+    ],
+    "commodities": [
+     "semiconductors",
+     "N3 products"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "high",
+    "rationale": "Recovery update on the Naka factory fire at supplier Renesas: production is back to 100% of pre-fire level, but N3 shipments may not return to normal until about late July, so a covered delay is likely.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 1,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D1",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "DX-016",
+   "date": "2021-08-31",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Renesas Electronics",
+     "Dialog Semiconductor"
+    ],
+    "locations": [],
+    "commodities": [
+     "battery management chips",
+     "power management chips",
+     "Wi-Fi chips",
+     "Bluetooth Low Energy chips",
+     "industrial edge computing"
+    ],
+    "signal_stage": "none",
+    "confidence": "medium",
+    "rationale": "The item reports a completed corporate acquisition and strategic rationale, with no disruption to any supply, site, commodity or shipping lane that Talgrat is known to buy.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-019",
+   "date": "2022-02-10",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Western Digital",
+     "Kioxia"
+    ],
+    "locations": [
+     "Yokkaichi",
+     "Kitakami",
+     "Japan"
+    ],
+    "commodities": [
+     "NAND flash",
+     "SSD",
+     "BiCS 3D flash"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Contamination at the Yokkaichi and Kitakami NAND fabs cut NAND availability by at least 6.5 exabytes and is expected to raise flash and SSD prices, which likely means a delay Talgrat's inventory can cover, though its exposure to these suppliers is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-020",
+   "date": "2022-03-18",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "natural_hazard",
+    "severity": 3,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Fukushima Prefecture",
+     "Naka",
+     "Hitachinaka",
+     "Takasaki"
+    ],
+    "commodities": [
+     "semiconductor wafers"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "high",
+    "rationale": "A March 2022 earthquake stopped two Renesas semiconductor fabs, damaged some work in process, and was recovering to full wafer input by late March, so likely delays are covered by inventory but a shortage is possible if Talgrat buys from these fabs.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "natural_hazard",
+    "severity": 2,
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [
+     "SS01"
+    ],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-026",
+   "date": "2023-02-16",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Ford"
+    ],
+    "locations": [
+     "Rouge Electric Vehicle Center",
+     "Dearborn, Michigan"
+    ],
+    "commodities": [
+     "F-150 Lightning electric pickup"
+    ],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "The battery fire and production halt are at Ford's own vehicle plant, and Ford is not named as a supplier, supplier site, commodity, or shipping lane affecting Talgrat's inbound parts.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-028",
+   "date": "2023-04-27",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Chevron"
+    ],
+    "locations": [
+     "Gulf of Oman",
+     "Iran",
+     "Kuwait",
+     "Houston",
+     "Marshall Islands"
+    ],
+    "commodities": [
+     "crude oil"
+    ],
+    "signal_stage": "none",
+    "confidence": "medium",
+    "rationale": "A state seizure of one crude oil tanker in the Gulf of Oman involves no identified Talgrat supplier, part, or inbound lane, and the item itself notes no container rerouting, so it does not plausibly change Talgrat's parts supply.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-033",
+   "date": "2023-08-03",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "International Tin Association",
+     "United Wa State Army"
+    ],
+    "locations": [
+     "Myanmar",
+     "Wa State",
+     "China"
+    ],
+    "commodities": [
+     "tin",
+     "tin ore"
+    ],
+    "signal_stage": "confirmation",
+    "confidence": "medium",
+    "rationale": "Confirmed closure of Wa State tin mines, which supplied over 70% of Myanmar's tin and 77% of China's tin ore imports, is a likely tin supply disruption, though Talgrat's exposure to tin is inferred rather than stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-036",
+   "date": "2023-10-05",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Renault Group",
+     "Ampere",
+     "Luca de Meo"
+    ],
+    "locations": [
+     "Paris"
+    ],
+    "commodities": [],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "The item announces a corporate Capital Market Day and financial targets for Ampere, with no disruption to any part, supplier, site, commodity or shipping lane that Talgrat buys.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-037",
+   "date": "2023-10-23",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "trade_policy",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "China",
+     "United States"
+    ],
+    "commodities": [
+     "high-purity synthetic graphite",
+     "high-strength synthetic graphite",
+     "high-density synthetic graphite",
+     "natural flake graphite",
+     "spherical graphite",
+     "expanded graphite"
+    ],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "China will require export permits for several graphite products from 1 December 2023, a policy change that could affect graphite supply, but no sole-source part or Talgrat supplier is named, so the effect is a watch-level risk.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-038",
+   "date": "2023-11-03",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "A.P. Moller-Maersk",
+     "Maersk"
+    ],
+    "locations": [],
+    "commodities": [],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "This item covers Maersk's quarterly earnings, job cuts and weaker profit outlook, which the schema excludes, and it explicitly notes no route change, so there is no identified change to supply of a part Talgrat buys.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-001",
+   "date": "2023-11-20",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "southern Red Sea",
+     "Yemen",
+     "Israel"
+    ],
+    "commodities": [],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Houthi seizure of the cargo ship Galaxy Leader in the southern Red Sea is the first move against merchant shipping in the campaign, which could disrupt inbound shipping lanes, but Talgrat's exposure to this route is not stated, so severity is a watch-level 2.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "DX-040",
+   "date": "2023-12-14",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Navibulgar",
+     "Ambrey",
+     "EUNAVFOR"
+    ],
+    "locations": [
+     "Arabian Sea",
+     "Gwangyang",
+     "South Korea",
+     "Somali coast",
+     "Somalia"
+    ],
+    "commodities": [
+     "metals"
+    ],
+    "signal_stage": "impact",
+    "confidence": "low",
+    "rationale": "A hijacking of a merchant bulk carrier in the Arabian Sea by Somali pirates could disrupt an inbound Asia-Europe shipping lane, but the item names no Talgrat supplier or part, so the link to Talgrat's supply is inferred.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-003",
+   "date": "2023-12-16",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "MSC",
+     "CMA CGM",
+     "Maersk",
+     "Hapag-Lloyd"
+    ],
+    "locations": [
+     "Red Sea",
+     "the Cape",
+     "US",
+     "UK"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Attacks on container ships in the Red Sea led MSC, CMA CGM, Maersk and Hapag-Lloyd to suspend transits and reroute via the Cape, which could delay inbound shipments on that lane, though Talgrat's exposure is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-004",
+   "date": "2023-12-18",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "Maersk",
+     "Hapag-Lloyd",
+     "MSC",
+     "CMA CGM"
+    ],
+    "locations": [
+     "Red Sea",
+     "Suez"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Houthi attacks on Red Sea shipping are prompting carriers to pause transits and reroute away from Suez, which could delay inbound shipments on that lane, though Talgrat's exposure to this route is not stated and the severity is a judgment given typical inventory cover.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-005",
+   "date": "2023-12-19",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Red Sea",
+     "Bahrain"
+    ],
+    "commodities": [
+     "merchant shipping"
+    ],
+    "signal_stage": "confirmation",
+    "confidence": "medium",
+    "rationale": "Houthi drone and missile attacks on about 10 merchant vessels in the Red Sea threaten an inbound shipping lane, but the item gives no evidence that Talgrat's shipments use this route, so severity is set at watch level.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D4-006",
+   "date": "2024-01-04",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Drewry"
+    ],
+    "locations": [
+     "Shanghai",
+     "Rotterdam",
+     "Los Angeles",
+     "Red Sea",
+     "Suez"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Red Sea and Suez diversions are pushing Asia-Europe container spot rates up sharply, which could affect Talgrat's inbound shipping lanes, but the item gives no direct link to a Talgrat supplier or part, so severity is only a watch-level 2.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D4-007",
+   "date": "2024-01-05",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "Maersk"
+    ],
+    "locations": [
+     "Red Sea",
+     "Gulf of Aden",
+     "Cape of Good Hope"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Maersk has diverted all Red Sea and Gulf of Aden transits around the Cape of Good Hope after the missile strike on the Maersk Hangzhou, lengthening inbound shipping lanes, which likely means delays that inventory can cover, though Talgrat's actual lane exposure is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-008",
+   "date": "2024-01-12",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Volvo Cars",
+     "Tesla"
+    ],
+    "locations": [
+     "Ghent",
+     "Belgium",
+     "Red Sea",
+     "Africa",
+     "Gothenburg",
+     "Grünheide"
+    ],
+    "commodities": [
+     "gearboxes"
+    ],
+    "signal_stage": "impact",
+    "confidence": "low",
+    "rationale": "Red Sea shipping reroutes around Africa delayed gearbox deliveries and halted Volvo's Ghent plant, a shipping-lane disruption that could affect Talgrat's inbound lanes, though no Talgrat supplier or lane is named.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "impact"
+   }
+  },
+  {
+   "item_id": "D4-009",
+   "date": "2024-01-12",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Tesla"
+    ],
+    "locations": [
+     "Gigafactory Berlin-Brandenburg",
+     "Grünheide",
+     "Red Sea",
+     "Cape of Good Hope",
+     "Asia",
+     "Europe"
+    ],
+    "commodities": [
+     "components",
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Red Sea attacks forced Asia-Europe shipping onto Cape of Good Hope routes, creating a component gap that stopped Tesla's Berlin output, but no specific part Talgrat buys is named, so the effect on Talgrat is a watch-level inference.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "impact"
+   }
+  },
+  {
+   "item_id": "D4-010",
+   "date": "2024-01-15",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Suzuki",
+     "Volvo Car",
+     "Tesla",
+     "Reuters",
+     "Dow Jones",
+     "MarketScreener"
+    ],
+    "locations": [
+     "Esztergom",
+     "Hungary",
+     "Japan",
+     "Red Sea"
+    ],
+    "commodities": [
+     "engines"
+    ],
+    "signal_stage": "none",
+    "confidence": "medium",
+    "rationale": "The item reports a one-week production halt at Suzuki's own Hungary plant from late Japanese engine deliveries, and Suzuki is not shown to be a Talgrat supplier, so nothing in it clearly changes Talgrat's supply.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "impact"
+   }
+  },
+  {
+   "item_id": "DX-044",
+   "date": "2024-01-17",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Hapag-Lloyd",
+     "Maersk",
+     "THE Alliance"
+    ],
+    "locations": [],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "This is a planned carrier partnership with no immediate operational change and no disruption to any inbound shipping lane, so it does not change near-term supply.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-011",
+   "date": "2024-02-04",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "Suez Canal Authority"
+    ],
+    "locations": [
+     "Egypt",
+     "Suez Canal",
+     "Red Sea",
+     "Africa"
+    ],
+    "commodities": [
+     "shipping transits"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Houthi attacks in the Red Sea have cut Suez Canal transits by 36% and pushed shipping lines to reroute around Africa, which likely lengthens inbound shipping lead times, though Talgrat's exposure and inventory cover are not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "DX-046",
+   "date": "2024-02-15",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "cyber",
+    "severity": 4,
+    "companies": [
+     "Varta"
+    ],
+    "locations": [
+     "Germany",
+     "Romania",
+     "Indonesia"
+    ],
+    "commodities": [
+     "batteries"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A cyberattack shut down IT and production at all five Varta plants, which likely causes shortages beyond inventory cover for batteries, though Talgrat's dependence on Varta is not stated in the item.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-012",
+   "date": "2024-03-02",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [],
+    "locations": [
+     "Red Sea",
+     "Bab al-Mandab"
+    ],
+    "commodities": [
+     "fertiliser",
+     "fuel oil",
+     "bulk shipping"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A Houthi missile attack in the Bab al-Mandab sank the bulk carrier Rubymar in the Red Sea, a shipping lane Talgrat's inbound freight could use, but the item does not show Talgrat's routing or inventory cover, so severity is an inference.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "DX-048",
+   "date": "2024-04-05",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "natural_hazard",
+    "severity": 2,
+    "companies": [
+     "TSMC"
+    ],
+    "locations": [
+     "eastern Taiwan",
+     "Fab 18"
+    ],
+    "commodities": [
+     "semiconductor wafers",
+     "EUV lithography tools"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "A magnitude 7.2 earthquake in eastern Taiwan disrupted TSMC fabs, but tool recovery is above 70–80% and full-year revenue guidance was kept, so the impact is likely a covered delay for chip supply Talgrat may depend on, though its exposure to TSMC is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-049",
+   "date": "2024-04-11",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Renesas"
+    ],
+    "locations": [
+     "Kofu Factory",
+     "Kai City",
+     "Yamanashi"
+    ],
+    "commodities": [
+     "power semiconductors",
+     "IGBTs"
+    ],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "This reports a planned capacity expansion and fab opening at a supplier, not a disruption to supply, so it does not change Talgrat's supply risk.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-050",
+   "date": "2024-04-13",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "MSC",
+     "Zodiac Maritime"
+    ],
+    "locations": [
+     "Strait of Hormuz",
+     "Fujairah",
+     "Iranian waters",
+     "Damascus"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Iran's seizure of a container ship near the Strait of Hormuz disrupts an inbound shipping lane that could affect Talgrat's supply, but no specific Talgrat supplier or route is named, so the impact is a watch-level risk.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-013",
+   "date": "2024-05-03",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Maersk",
+     "Kuehne+Nagel"
+    ],
+    "locations": [
+     "Red Sea",
+     "Asia-Europe"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "confirmation",
+    "confidence": "medium",
+    "rationale": "The item is mainly Maersk earnings guidance, but it confirms an ongoing Red Sea disruption expected to last into H2 2024 that will keep Asia-Europe capacity tight and rates higher, which is a watch-level risk to inbound shipping lanes.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21",
+     "S23"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-014",
+   "date": "2024-05-06",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "Maersk",
+     "Reuters",
+     "BusinessLive"
+    ],
+    "locations": [
+     "Red Sea",
+     "Suez",
+     "Far East",
+     "northern Europe",
+     "Mediterranean"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Rerouting Asia-Europe container ships away from Suez is estimated to cut Far East to northern Europe and Mediterranean capacity by 15% to 20% in Q2 2024, a likely delay for inbound shipments, though Talgrat's specific lanes and inventory cover are not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "DX-052",
+   "date": "2024-07-10",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "labour",
+    "severity": 2,
+    "companies": [
+     "Samsung Electronics",
+     "Samsung"
+    ],
+    "locations": [
+     "South Korea"
+    ],
+    "commodities": [
+     "chips"
+    ],
+    "signal_stage": "early",
+    "confidence": "low",
+    "rationale": "A labour strike at Samsung Electronics' chip production lines could affect chip supply if Talgrat buys chips via Samsung, but no production disruption has been confirmed and Talgrat's Samsung exposure is unknown, so severity is only a watch-level 2.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": [
+     "ambiguous company 'Samsung': S10"
+    ]
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-053",
+   "date": "2024-08-01",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Renesas",
+     "Altium"
+    ],
+    "locations": [
+     "Australia",
+     "Japan"
+    ],
+    "commodities": [],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "Renesas's acquisition of Altium, a PCB design software firm, is a corporate ownership change that does not alter the supply of any part Talgrat buys.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S01"
+    ],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "DX-055",
+   "date": "2024-10-01",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "labour",
+    "severity": 4,
+    "companies": [
+     "International Longshoremen's Association",
+     "USMX"
+    ],
+    "locations": [
+     "US East Coast",
+     "US Gulf Coast",
+     "Maine",
+     "Texas"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "high",
+    "rationale": "A strike at US East and Gulf Coast ports handling about half of US container imports disrupts inbound shipping lanes Talgrat relies on, likely causing delays beyond some inventory cover, though the strike was suspended after two days.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S02",
+     "S03"
+    ],
+    "site_ids": [
+     "SS02",
+     "SS03"
+    ],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-015",
+   "date": "2024-10-21",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Maersk",
+     "Bloomberg",
+     "BNN Bloomberg"
+    ],
+    "locations": [
+     "Red Sea",
+     "southern Africa"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "The item is mainly Maersk earnings guidance, but it confirms that Houthi attacks in the Red Sea are still forcing container ships around southern Africa, a continuing change to inbound shipping lanes that Talgrat may rely on, with the disruption expected to last at least until the end of 2024.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "DX-057",
+   "date": "2024-12-03",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "trade_policy",
+    "severity": 3,
+    "companies": [],
+    "locations": [
+     "China",
+     "United States"
+    ],
+    "commodities": [
+     "gallium",
+     "germanium",
+     "antimony",
+     "superhard materials",
+     "graphite"
+    ],
+    "signal_stage": "confirmation",
+    "confidence": "medium",
+    "rationale": "China's Commerce Ministry announced an immediate export ban on gallium, germanium, antimony and superhard materials to the US, which could restrict inbound supply of electronic materials, though Talgrat's dependence on these commodities is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-016",
+   "date": "2024-12-26",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Suez Canal Authority"
+    ],
+    "locations": [
+     "Egypt",
+     "Suez Canal",
+     "Red Sea",
+     "Bab al-Mandab"
+    ],
+    "commodities": [],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "The Red Sea and Bab al-Mandab disruption has caused shipping lines to divert away from the Suez Canal, an inbound shipping lane that could affect Talgrat's supply, but the item names no specific Talgrat supplier, part, or shipping route, so the severity is only a watch-level estimate.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-017",
+   "date": "2025-01-20",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Red Sea",
+     "Israel",
+     "Gaza",
+     "United States",
+     "United Kingdom"
+    ],
+    "commodities": [
+     "merchant shipping"
+    ],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Houthi attacks on merchant ships in the Red Sea corridor are still ongoing and the announced limits are conditional and unlikely to restore carrier routing soon, so Talgrat's inbound shipping lane stays at watch level.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D4-018",
+   "date": "2025-01-22",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Yemen",
+     "Red Sea",
+     "Oman"
+    ],
+    "commodities": [],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "The Houthi seizure of the Galaxy Leader in the Red Sea is a shipping-lane disruption, and the crew release is recovery news, but the ship is still held and the item gives no link to any Talgrat supplier or inbound lane, so the impact is only a watch-level signal.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-019",
+   "date": "2025-04-17",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Suez Canal Authority"
+    ],
+    "locations": [
+     "Egypt",
+     "Suez Canal",
+     "Cape of Good Hope"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Houthi attacks have pushed most container lines off the Suez Canal route onto the Cape of Good Hope route, a disruption to an inbound shipping lane, but the item gives no direct link to Talgrat's suppliers or inventory cover, so severity is set at watch level.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-020",
+   "date": "2025-05-07",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Red Sea",
+     "Cape of Good Hope",
+     "Oman",
+     "Israel"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "confirmation",
+    "confidence": "medium",
+    "rationale": "Major container lines are still routing around the Cape of Good Hope and the truce does not cover Israel-linked ships, so an inbound Red Sea shipping lane remains disrupted, though freight-market effects are so far limited.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-021",
+   "date": "2025-05-07",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Oman",
+     "United States",
+     "Yemen",
+     "Red Sea",
+     "Bab al-Mandab",
+     "Israel"
+    ],
+    "commodities": [],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "A US-Houthi ceasefire covering US ships in the Red Sea and Bab al-Mandab could ease inbound shipping disruption, but the statement leaves open whether attacks on Israel-linked ships will stop, so the effect on Talgrat's supply is uncertain and likely only a watch-level change.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D4-022",
+   "date": "2025-07-09",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [],
+    "locations": [
+     "Red Sea",
+     "Eilat"
+    ],
+    "commodities": [],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "Houthi missile and drone-boat attacks sank the bulk carrier Eternity C in the Red Sea, a second sinking within days, which threatens inbound shipping lanes and is likely to cause delays that inventory cover can absorb.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "DX-062",
+   "date": "2025-07-16",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "site_incident",
+    "severity": 3,
+    "companies": [
+     "Molie Quantum Energy",
+     "Molicel",
+     "TCC Group Holdings"
+    ],
+    "locations": [
+     "Kaohsiung",
+     "Tainan science park",
+     "Taiwan"
+    ],
+    "commodities": [
+     "lithium-ion cells"
+    ],
+    "signal_stage": "impact",
+    "confidence": "medium",
+    "rationale": "A fire shut the Kaohsiung lithium-ion cell plant and the supplier cannot fully meet peak orders short term, a likely delay that inventory may cover, though Talgrat's actual exposure to this supplier is not stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [],
+    "commodities": [],
+    "disruption_id": "distractor",
+    "signal_stage": "none"
+   }
+  },
+  {
+   "item_id": "D4-023",
+   "date": "2026-01-15",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Maersk"
+    ],
+    "locations": [
+     "Suez",
+     "Red Sea",
+     "Salalah",
+     "Oman",
+     "Middle East",
+     "India",
+     "US East Coast",
+     "Cape route"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "Maersk's staggered return to the Red Sea and Suez route after Houthi attacks halted is recovery news for an inbound shipping lane, but Maersk keeps Cape rerouting contingencies, so the effect on Talgrat is a watch-level change rather than a confirmed supply gain.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D4-024",
+   "date": "2026-02-05",
+   "triage": {
+    "is_relevant": false,
+    "event_type": null,
+    "severity": null,
+    "companies": [
+     "Maersk"
+    ],
+    "locations": [
+     "Suez"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "none",
+    "confidence": "high",
+    "rationale": "This is an earnings guidance and freight-rate market commentary about Maersk, with no disruption to a supplier, supplier site, commodity or inbound shipping lane that Talgrat buys.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 1,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D4-025",
+   "date": "2026-02-27",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 3,
+    "companies": [
+     "Maersk"
+    ],
+    "locations": [
+     "Red Sea",
+     "Cape of Good Hope",
+     "Salalah"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Maersk rerouting ME11 and MECL sailings from Salalah back around the Cape of Good Hope adds transit delays on inbound Red Sea shipping lanes, which could delay covered-by-inventory parts, though no direct shortage is stated.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": true,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "confirmation"
+   }
+  },
+  {
+   "item_id": "D4-026",
+   "date": "2026-02-28",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Red Sea",
+     "Iran",
+     "Israel"
+    ],
+    "commodities": [],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Anonymous Houthi officials told Reuters the group had decided to resume missile and drone attacks on Red Sea shipping, but no attacks or formal announcement had yet occurred, so this is a watch-level warning for an inbound shipping lane.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D4-027",
+   "date": "2026-03-15",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [],
+    "locations": [
+     "Strait of Hormuz",
+     "Bab al-Mandab Strait",
+     "Red Sea",
+     "Suez",
+     "Yemen",
+     "Iran"
+    ],
+    "commodities": [],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "Houthi warnings threaten attacks on the Bab al-Mandab Strait and Red Sea/Suez inbound shipping route, which could reroute or delay inbound supply, but no actual disruption has occurred yet, so the impact is a watch-level risk.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "early"
+   }
+  },
+  {
+   "item_id": "D4-028",
+   "date": "2026-07-06",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Maersk",
+     "Hapag-Lloyd"
+    ],
+    "locations": [
+     "Suez Canal",
+     "Red Sea",
+     "Cape of Good Hope",
+     "Asia",
+     "Mediterranean",
+     "Turkey"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "early",
+    "confidence": "medium",
+    "rationale": "A carrier is moving one Asia-Mediterranean service back through Suez-Red Sea, a shipping lane Talgrat's inbound freight may use, but it is a reversible routing change after a prior suspension, so impact is likely minor.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [
+     "S21",
+     "S22"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D4-029",
+   "date": "2026-07-09",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Maersk"
+    ],
+    "locations": [
+     "Red Sea",
+     "Suez Canal",
+     "Cape of Good Hope",
+     "Middle East",
+     "India",
+     "US East Coast"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "Maersk is returning its MECL service from Middle East and India to the US East Coast to Red Sea and Suez routing, which shortens transit times and is a watch-level change to an inbound lane if Talgrat ships on that service.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 1,
+    "supplier_ids": [
+     "S21"
+    ],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  },
+  {
+   "item_id": "D4-030",
+   "date": "2026-10-14",
+   "triage": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "companies": [
+     "Linerlytica",
+     "ONE",
+     "HMM",
+     "Evergreen",
+     "Yang Ming",
+     "Zim"
+    ],
+    "locations": [
+     "Suez",
+     "Red Sea",
+     "Cape of Good Hope"
+    ],
+    "commodities": [
+     "container freight"
+    ],
+    "signal_stage": "recovery",
+    "confidence": "medium",
+    "rationale": "Container lines are expected to return to the Suez route by Q1 2027, which eases an inbound shipping-lane disruption, though volumes remain well below pre-crisis levels, so the effect on Talgrat is watch-level.",
+    "error": null
+   },
+   "links": {
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "notes": []
+   },
+   "alert": false,
+   "gold": {
+    "is_relevant": true,
+    "event_type": "logistics",
+    "severity": 2,
+    "supplier_ids": [],
+    "site_ids": [],
+    "lane_ids": [
+     "L1",
+     "L2"
+    ],
+    "commodities": [],
+    "disruption_id": "D4",
+    "signal_stage": "recovery"
+   }
+  }
+ ]
+}

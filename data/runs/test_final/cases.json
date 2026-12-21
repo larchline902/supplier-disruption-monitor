@@ -1,0 +1,294 @@
+{
+ "cases": [
+  {
+   "case_id": "CASE-001",
+   "entity_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "SS02",
+    "SS03"
+   ],
+   "status": "closed",
+   "opened": "2021-02-17",
+   "updated": "2021-03-02",
+   "closed": "2021-03-02",
+   "severity": 3,
+   "peak_severity": 4,
+   "stage": "recovery",
+   "alert_ids": [
+    "ALERT-0001",
+    "ALERT-0002",
+    "ALERT-0003",
+    "ALERT-0004",
+    "ALERT-0005",
+    "ALERT-0006"
+   ],
+   "history": [
+    {
+     "date": "2021-02-17",
+     "item_id": "D3-002",
+     "action": "opened",
+     "severity": 4,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-02-17",
+     "item_id": "D3-003",
+     "action": "updated",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-02-17",
+     "item_id": "D3-004",
+     "action": "updated",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-02-17",
+     "item_id": "D3-005",
+     "action": "updated",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-02-19",
+     "item_id": "D3-006",
+     "action": "updated",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-02-23",
+     "item_id": "D3-007",
+     "action": "updated",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-03-02",
+     "item_id": "D3-008",
+     "action": "closed",
+     "severity": null,
+     "stage": "recovery"
+    }
+   ]
+  },
+  {
+   "case_id": "CASE-002",
+   "entity_ids": [
+    "S02",
+    "S03",
+    "SS02",
+    "SS03"
+   ],
+   "status": "closed",
+   "opened": "2021-03-03",
+   "updated": "2021-03-11",
+   "closed": "2021-03-11",
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "recovery",
+   "alert_ids": [
+    "ALERT-0007"
+   ],
+   "history": [
+    {
+     "date": "2021-03-03",
+     "item_id": "D3-009",
+     "action": "opened",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-03-11",
+     "item_id": "D3-010",
+     "action": "closed",
+     "severity": null,
+     "stage": "recovery"
+    }
+   ]
+  },
+  {
+   "case_id": "CASE-003",
+   "entity_ids": [
+    "L1",
+    "L2"
+   ],
+   "status": "closed",
+   "opened": "2021-03-23",
+   "updated": "2021-03-29",
+   "closed": "2021-03-29",
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "recovery",
+   "alert_ids": [
+    "ALERT-0008"
+   ],
+   "history": [
+    {
+     "date": "2021-03-23",
+     "item_id": "D2-001",
+     "action": "opened",
+     "severity": 3,
+     "stage": "confirmation"
+    },
+    {
+     "date": "2021-03-29",
+     "item_id": "D2-014",
+     "action": "closed",
+     "severity": null,
+     "stage": "recovery"
+    }
+   ]
+  },
+  {
+   "case_id": "CASE-004",
+   "entity_ids": [
+    "L1",
+    "L2",
+    "S21"
+   ],
+   "status": "closed",
+   "opened": "2021-03-30",
+   "updated": "2021-04-02",
+   "closed": "2021-04-02",
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "recovery",
+   "alert_ids": [
+    "ALERT-0009"
+   ],
+   "history": [
+    {
+     "date": "2021-03-30",
+     "item_id": "D2-017",
+     "action": "opened",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2021-04-02",
+     "item_id": "D2-019",
+     "action": "closed",
+     "severity": null,
+     "stage": "recovery"
+    }
+   ]
+  },
+  {
+   "case_id": "CASE-005",
+   "entity_ids": [
+    "S02",
+    "S03",
+    "SS02",
+    "SS03"
+   ],
+   "status": "open",
+   "opened": "2021-05-04",
+   "updated": "2021-05-04",
+   "closed": null,
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "impact",
+   "alert_ids": [
+    "ALERT-0010"
+   ],
+   "history": [
+    {
+     "date": "2021-05-04",
+     "item_id": "D3-015",
+     "action": "opened",
+     "severity": 3,
+     "stage": "impact"
+    }
+   ]
+  },
+  {
+   "case_id": "CASE-006",
+   "entity_ids": [
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "status": "closed",
+   "opened": "2025-04-04",
+   "updated": "2025-06-11",
+   "closed": "2025-06-11",
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "recovery",
+   "alert_ids": [
+    "ALERT-0011",
+    "ALERT-0012",
+    "ALERT-0013"
+   ],
+   "history": [
+    {
+     "date": "2025-04-04",
+     "item_id": "D5-001",
+     "action": "opened",
+     "severity": 3,
+     "stage": "confirmation"
+    },
+    {
+     "date": "2025-04-13",
+     "item_id": "D5-003",
+     "action": "updated",
+     "severity": 3,
+     "stage": "confirmation"
+    },
+    {
+     "date": "2025-06-04",
+     "item_id": "D5-006",
+     "action": "updated",
+     "severity": 3,
+     "stage": "confirmation"
+    },
+    {
+     "date": "2025-06-11",
+     "item_id": "D5-008",
+     "action": "closed",
+     "severity": null,
+     "stage": "recovery"
+    }
+   ]
+  },
+  {
+   "case_id": "CASE-007",
+   "entity_ids": [
+    "S05",
+    "S06",
+    "S07"
+   ],
+   "status": "closed",
+   "opened": "2025-06-20",
+   "updated": "2025-07-21",
+   "closed": "2025-07-21",
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "recovery",
+   "alert_ids": [
+    "ALERT-0014"
+   ],
+   "history": [
+    {
+     "date": "2025-06-20",
+     "item_id": "D5-011",
+     "action": "opened",
+     "severity": 3,
+     "stage": "confirmation"
+    },
+    {
+     "date": "2025-07-21",
+     "item_id": "D5-012",
+     "action": "closed",
+     "severity": null,
+     "stage": "recovery"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{"query": "force majeure notice period Renesas", "relevant": ["C-S01-FM-2"], "note": ""}
+{"query": "Renesas must tell us within seven working days of a force majeure event", "relevant": ["C-S01-FM-2"], "note": "trap: wording of the superseded 2018 clause; the current clause is the right answer"}
+{"query": "how many days does NXP have to tell us about a force majeure event", "relevant": ["C-S02-FM-2"], "note": ""}
+{"query": "can we cancel Infineon orders if force majeure lasts a long time", "relevant": ["C-S03-FM-5"], "note": ""}
+{"query": "Renesas allocation basis during a shortage", "relevant": ["C-S01-AL-1"], "note": ""}
+{"query": "get allocated MCU volume from another Renesas site or from stock", "relevant": ["C-S01-AL-3"], "note": ""}
+{"query": "export licence application for magnets from JL Mag", "relevant": ["C-S06-EX-1"], "note": ""}
+{"query": "how long does Ningbo Yunsheng expect an export licence to take", "relevant": ["C-S05-EX-2"], "note": ""}
+{"query": "Vacuumschmelze reserved capacity for mid-drive magnets", "relevant": ["C-S09-FC-2"], "note": ""}
+{"query": "Shin-Etsu qualification time as second source for servo magnets", "relevant": ["C-S08-SC-2"], "note": ""}
+{"query": "call off reserved LG Energy Solution cell output", "relevant": ["C-S11-FC-3"], "note": ""}
+{"query": "Zollner is the only source for our PCB assemblies", "relevant": ["C-S12-SC-2"], "note": ""}
+{"query": "copper price adjustment for winding wire", "relevant": ["C-S14-SC-4"], "note": ""}
+{"query": "what to do after a fire at a supplier plant", "relevant": ["C-PB-SI-1", "C-PB-SI-2", "C-PB-SI-3"], "note": "any of the confirm-the-event steps"}
+{"query": "supplier plant gives no restart date, when do we escalate", "relevant": ["C-PB-SI-7"], "note": ""}
+{"query": "how long until a fab restarts after a power outage", "relevant": ["C-PB-NH-3", "C-PB-NH-4"], "note": ""}
+{"query": "container ships rerouted round the Cape of Good Hope", "relevant": ["C-PB-LS-7"], "note": "near-duplicate trap: the air playbook has a parallel clause"}
+{"query": "airport closed, air freight capacity and rates", "relevant": ["C-PB-LA-7"], "note": "near-duplicate trap: the sea playbook has a parallel clause"}
+{"query": "strike at a supplier plant, should we build ahead", "relevant": ["C-PB-LB-8"], "note": ""}
+{"query": "supplier files for insolvency, last-time buy", "relevant": ["C-PB-FN-8"], "note": ""}
+{"query": "supplier asks us to change bank details after a cyberattack", "relevant": ["C-PB-CY-7"], "note": ""}
+{"query": "order by hand while the supplier's IT systems are down", "relevant": ["C-PB-CY-6"], "note": ""}
+{"query": "customs holds on export controlled goods", "relevant": ["C-PB-TP-5"], "note": ""}
+{"query": "end-use statement for an export licence", "relevant": ["C-PB-TP-4"], "note": ""}
+{"query": "a quality escape, block the stock", "relevant": ["C-PB-OT-4"], "note": ""}
+{"query": "which product to protect first when a part is short", "relevant": ["C-PF-AL-2"], "note": ""}
+{"query": "hub rotor magnets have no alternative supplier", "relevant": ["C-PF-DS-8"], "note": ""}
+{"query": "how much to raise safety stock during a disruption", "relevant": ["C-PF-SS-11"], "note": ""}
+{"query": "holding cost of extra safety stock", "relevant": ["C-PF-SS-13"], "note": ""}
+{"query": "normal safety stock target for magnet parts", "relevant": ["C-PF-SS-4"], "note": ""}

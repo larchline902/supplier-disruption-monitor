@@ -1,0 +1,312 @@
+{
+ "alerts": [
+  {
+   "disruption_id": "D1",
+   "first_alert": "2021-03-19",
+   "official_impact": "2021-03-19",
+   "warning_days": 0,
+   "days_gained": 3.5,
+   "alert_revenue_at_risk_chf": 19561643.835616436,
+   "short": [
+    {
+     "product_id": "P1",
+     "gap_days": 45,
+     "revenue_per_day_chf": 263013.69863013696,
+     "margin_per_day_chf": 89424.65753424658
+    },
+    {
+     "product_id": "P2",
+     "gap_days": 40,
+     "revenue_per_day_chf": 82191.78082191781,
+     "margin_per_day_chf": 23013.69863013699
+    },
+    {
+     "product_id": "P5",
+     "gap_days": 45,
+     "revenue_per_day_chf": 98630.13698630137,
+     "margin_per_day_chf": 37479.45205479452
+    }
+   ],
+   "products_short": [
+    "P1",
+    "P2",
+    "P5"
+   ],
+   "gap_days": 45,
+   "revenue_per_day_chf": 443835.6164383561,
+   "margin_per_day_chf": 149917.80821917808,
+   "value_revenue_chf": 1553424.6575342466,
+   "value_margin_chf": 524712.3287671233,
+   "alerts": 19,
+   "api_chf": 0.3420638,
+   "analyst_chf": 285.0,
+   "cost_chf": 285.3420638
+  },
+  {
+   "disruption_id": "D4",
+   "first_alert": "2023-12-16",
+   "official_impact": "2023-12-15",
+   "warning_days": -1,
+   "days_gained": 2.5,
+   "alert_revenue_at_risk_chf": 0.0,
+   "short": [],
+   "products_short": [],
+   "gap_days": 0,
+   "revenue_per_day_chf": 0,
+   "margin_per_day_chf": 0,
+   "value_revenue_chf": 0,
+   "value_margin_chf": 0,
+   "alerts": 5,
+   "api_chf": 0.09542355,
+   "analyst_chf": 75.0,
+   "cost_chf": 75.09542355
+  },
+  {
+   "disruption_id": "D2",
+   "first_alert": "2021-03-23",
+   "official_impact": "2021-03-24",
+   "warning_days": 1,
+   "days_gained": 4.5,
+   "alert_revenue_at_risk_chf": 0.0,
+   "short": [],
+   "products_short": [],
+   "gap_days": 0,
+   "revenue_per_day_chf": 0,
+   "margin_per_day_chf": 0,
+   "value_revenue_chf": 0,
+   "value_margin_chf": 0,
+   "alerts": 2,
+   "api_chf": 0.0531726,
+   "analyst_chf": 30.0,
+   "cost_chf": 30.0531726
+  },
+  {
+   "disruption_id": "D3",
+   "first_alert": "2021-02-17",
+   "official_impact": "2021-02-17",
+   "warning_days": 0,
+   "days_gained": 3.5,
+   "alert_revenue_at_risk_chf": 0.0,
+   "short": [],
+   "products_short": [],
+   "gap_days": 0,
+   "revenue_per_day_chf": 0,
+   "margin_per_day_chf": 0,
+   "value_revenue_chf": 0,
+   "value_margin_chf": 0,
+   "alerts": 8,
+   "api_chf": 0.16668585,
+   "analyst_chf": 120.0,
+   "cost_chf": 120.16668585
+  },
+  {
+   "disruption_id": "D5",
+   "first_alert": "2025-04-04",
+   "official_impact": "2025-06-04",
+   "warning_days": 61,
+   "days_gained": 64.5,
+   "alert_revenue_at_risk_chf": 0.0,
+   "short": [],
+   "products_short": [],
+   "gap_days": 0,
+   "revenue_per_day_chf": 0,
+   "margin_per_day_chf": 0,
+   "value_revenue_chf": 0,
+   "value_margin_chf": 0,
+   "alerts": 4,
+   "api_chf": 0.0793458,
+   "analyst_chf": 60.0,
+   "cost_chf": 60.0793458
+  }
+ ],
+ "scenarios": [
+  {
+   "disruption_id": "D1",
+   "outage_days": 90,
+   "days_gained": 3.5,
+   "alert_revenue_at_risk_chf": 6246575.342465753,
+   "short": [
+    {
+     "product_id": "P1",
+     "gap_days": 15,
+     "revenue_per_day_chf": 263013.69863013696,
+     "margin_per_day_chf": 89424.65753424658
+    },
+    {
+     "product_id": "P2",
+     "gap_days": 10,
+     "revenue_per_day_chf": 82191.78082191781,
+     "margin_per_day_chf": 23013.69863013699
+    },
+    {
+     "product_id": "P5",
+     "gap_days": 15,
+     "revenue_per_day_chf": 98630.13698630137,
+     "margin_per_day_chf": 37479.45205479452
+    }
+   ],
+   "products_short": [
+    "P1",
+    "P2",
+    "P5"
+   ],
+   "gap_days": 15,
+   "revenue_per_day_chf": 443835.6164383561,
+   "margin_per_day_chf": 149917.80821917808,
+   "value_revenue_chf": 1553424.6575342466,
+   "value_margin_chf": 524712.3287671233
+  },
+  {
+   "disruption_id": "D1",
+   "outage_days": 120,
+   "days_gained": 3.5,
+   "alert_revenue_at_risk_chf": 19561643.835616436,
+   "short": [
+    {
+     "product_id": "P1",
+     "gap_days": 45,
+     "revenue_per_day_chf": 263013.69863013696,
+     "margin_per_day_chf": 89424.65753424658
+    },
+    {
+     "product_id": "P2",
+     "gap_days": 40,
+     "revenue_per_day_chf": 82191.78082191781,
+     "margin_per_day_chf": 23013.69863013699
+    },
+    {
+     "product_id": "P5",
+     "gap_days": 45,
+     "revenue_per_day_chf": 98630.13698630137,
+     "margin_per_day_chf": 37479.45205479452
+    }
+   ],
+   "products_short": [
+    "P1",
+    "P2",
+    "P5"
+   ],
+   "gap_days": 45,
+   "revenue_per_day_chf": 443835.6164383561,
+   "margin_per_day_chf": 149917.80821917808,
+   "value_revenue_chf": 1553424.6575342466,
+   "value_margin_chf": 524712.3287671233
+  },
+  {
+   "disruption_id": "D3",
+   "outage_days": 90,
+   "days_gained": 3.5,
+   "alert_revenue_at_risk_chf": 4400000.0,
+   "short": [
+    {
+     "product_id": "P3",
+     "gap_days": 24,
+     "revenue_per_day_chf": 175342.46575342465,
+     "margin_per_day_chf": 38575.34246575343
+    },
+    {
+     "product_id": "P4",
+     "gap_days": 5,
+     "revenue_per_day_chf": 38356.16438356164,
+     "margin_per_day_chf": 15342.465753424658
+    }
+   ],
+   "products_short": [
+    "P3",
+    "P4"
+   ],
+   "gap_days": 24,
+   "revenue_per_day_chf": 213698.6301369863,
+   "margin_per_day_chf": 53917.808219178085,
+   "value_revenue_chf": 747945.205479452,
+   "value_margin_chf": 188712.32876712328
+  },
+  {
+   "disruption_id": "D3",
+   "outage_days": 120,
+   "days_gained": 3.5,
+   "alert_revenue_at_risk_chf": 5550684.931506849,
+   "short": [
+    {
+     "product_id": "P3",
+     "gap_days": 24,
+     "revenue_per_day_chf": 175342.46575342465,
+     "margin_per_day_chf": 38575.34246575343
+    },
+    {
+     "product_id": "P4",
+     "gap_days": 35,
+     "revenue_per_day_chf": 38356.16438356164,
+     "margin_per_day_chf": 15342.465753424658
+    }
+   ],
+   "products_short": [
+    "P3",
+    "P4"
+   ],
+   "gap_days": 35,
+   "revenue_per_day_chf": 213698.6301369863,
+   "margin_per_day_chf": 53917.808219178085,
+   "value_revenue_chf": 747945.205479452,
+   "value_margin_chf": 188712.32876712328
+  },
+  {
+   "disruption_id": "D5",
+   "outage_days": 90,
+   "days_gained": 64.5,
+   "alert_revenue_at_risk_chf": 2712328.7671232875,
+   "short": [
+    {
+     "product_id": "P2",
+     "gap_days": 15,
+     "revenue_per_day_chf": 82191.78082191781,
+     "margin_per_day_chf": 23013.69863013699
+    },
+    {
+     "product_id": "P5",
+     "gap_days": 15,
+     "revenue_per_day_chf": 98630.13698630137,
+     "margin_per_day_chf": 37479.45205479452
+    }
+   ],
+   "products_short": [
+    "P2",
+    "P5"
+   ],
+   "gap_days": 15,
+   "revenue_per_day_chf": 180821.91780821918,
+   "margin_per_day_chf": 60493.15068493151,
+   "value_revenue_chf": 2712328.7671232875,
+   "value_margin_chf": 907397.2602739726
+  },
+  {
+   "disruption_id": "D5",
+   "outage_days": 120,
+   "days_gained": 64.5,
+   "alert_revenue_at_risk_chf": 7347945.205479452,
+   "short": [
+    {
+     "product_id": "P2",
+     "gap_days": 45,
+     "revenue_per_day_chf": 82191.78082191781,
+     "margin_per_day_chf": 23013.69863013699
+    },
+    {
+     "product_id": "P5",
+     "gap_days": 37,
+     "revenue_per_day_chf": 98630.13698630137,
+     "margin_per_day_chf": 37479.45205479452
+    }
+   ],
+   "products_short": [
+    "P2",
+    "P5"
+   ],
+   "gap_days": 45,
+   "revenue_per_day_chf": 180821.91780821918,
+   "margin_per_day_chf": 60493.15068493151,
+   "value_revenue_chf": 7347945.205479452,
+   "value_margin_chf": 2422356.164383562
+  }
+ ]
+}

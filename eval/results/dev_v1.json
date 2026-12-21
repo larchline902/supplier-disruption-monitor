@@ -1,0 +1,271 @@
+{
+ "minimal": {
+  "metrics": {
+   "relevance": {
+    "precision": 0.7910447761194029,
+    "recall": 0.9636363636363636,
+    "f1": 0.8688524590163933,
+    "tp": 53,
+    "fp": 14,
+    "fn": 2
+   },
+   "event_type": {
+    "accuracy": 0.9636363636363636,
+    "n": 55
+   },
+   "severity": {
+    "exact": 0.6727272727272727,
+    "within_one": 0.9272727272727272,
+    "n": 55
+   },
+   "linking": {
+    "supplier": {
+     "precision": 0.851063829787234,
+     "recall": 0.975609756097561,
+     "f1": 0.9090909090909092,
+     "tp": 40,
+     "fp": 7,
+     "fn": 1
+    },
+    "site": {
+     "precision": 0.8214285714285714,
+     "recall": 0.8518518518518519,
+     "f1": 0.8363636363636364,
+     "tp": 23,
+     "fp": 5,
+     "fn": 4
+    },
+    "lane": {
+     "precision": 0.9629629629629629,
+     "recall": 0.9285714285714286,
+     "f1": 0.9454545454545454,
+     "tp": 52,
+     "fp": 2,
+     "fn": 4
+    },
+    "all": {
+     "precision": 0.8914728682170543,
+     "recall": 0.9274193548387096,
+     "f1": 0.9090909090909091,
+     "tp": 115,
+     "fp": 14,
+     "fn": 9
+    }
+   },
+   "alerting": {
+    "disruptions": {
+     "D1": {
+      "alerts": 23,
+      "items": 24,
+      "first_alert": "D1-001",
+      "first_alert_date": "2021-03-19",
+      "time_to_alert_days": 0,
+      "first_signal_ok": true
+     },
+     "D4": {
+      "alerts": 8,
+      "items": 29,
+      "first_alert": "D4-003",
+      "first_alert_date": "2023-12-16",
+      "warning_time_days": -1
+     }
+    },
+    "false_alarms": {
+     "count": 4,
+     "distractors": 24,
+     "per_100_distractors": 16.666666666666668,
+     "per_window": {
+      "D1": 1,
+      "D2": 0,
+      "D3": 1,
+      "D4": 1,
+      "D5": 0
+     },
+     "items": [
+      "DX-001",
+      "DX-015",
+      "DX-020",
+      "DX-055"
+     ]
+    },
+    "alerts_total": 35
+   },
+   "cost": {
+    "items": 77,
+    "by_model": {
+     "anthropic:claude-haiku-5-5": {
+      "input_tokens": 428548,
+      "output_tokens": 71841,
+      "requests": 177,
+      "usd": 0.0787753,
+      "usd_per_item": 0.0010230558441558443,
+      "input_tokens_per_item": 5565.558441558442,
+      "output_tokens_per_item": 933.0
+     },
+     "anthropic:claude-sonnet-5-5": {
+      "input_tokens": 83859,
+      "output_tokens": 42422,
+      "requests": 35,
+      "usd": 0.591938,
+      "usd_per_item": 0.007687506493506493,
+      "input_tokens_per_item": 1089.077922077922,
+      "output_tokens_per_item": 550.9350649350649
+     }
+    },
+    "usd_total": 0.6707133,
+    "usd_per_item": 0.008710562337662337,
+    "tokens_per_item": 8138.571428571428,
+    "latency_ms_per_item": 11025.181818181818
+   },
+   "flagged": []
+  },
+  "budget_trips": 0,
+  "cases": {
+   "D1": 7,
+   "D4": 2,
+   "distractor": 4
+  },
+  "citations": {
+   "notes": 36,
+   "options": 112,
+   "citations": 154,
+   "citations_resolved": 154,
+   "invalid_numbers": 0,
+   "quotes_ok": 112,
+   "options_without_citation": 0,
+   "options_only_superseded": 0,
+   "notes_all_valid": 36
+  }
+ },
+ "full": {
+  "metrics": {
+   "relevance": {
+    "precision": 0.9444444444444444,
+    "recall": 0.9272727272727272,
+    "f1": 0.9357798165137615,
+    "tp": 51,
+    "fp": 3,
+    "fn": 4
+   },
+   "event_type": {
+    "accuracy": 0.9272727272727272,
+    "n": 55
+   },
+   "severity": {
+    "exact": 0.6727272727272727,
+    "within_one": 0.9272727272727272,
+    "n": 55
+   },
+   "linking": {
+    "supplier": {
+     "precision": 0.9069767441860465,
+     "recall": 0.9512195121951219,
+     "f1": 0.9285714285714286,
+     "tp": 39,
+     "fp": 4,
+     "fn": 2
+    },
+    "site": {
+     "precision": 0.92,
+     "recall": 0.8518518518518519,
+     "f1": 0.8846153846153846,
+     "tp": 23,
+     "fp": 2,
+     "fn": 4
+    },
+    "lane": {
+     "precision": 1.0,
+     "recall": 0.8214285714285714,
+     "f1": 0.9019607843137255,
+     "tp": 46,
+     "fp": 0,
+     "fn": 10
+    },
+    "all": {
+     "precision": 0.9473684210526315,
+     "recall": 0.8709677419354839,
+     "f1": 0.9075630252100839,
+     "tp": 108,
+     "fp": 6,
+     "fn": 16
+    }
+   },
+   "alerting": {
+    "disruptions": {
+     "D1": {
+      "alerts": 16,
+      "items": 24,
+      "first_alert": "D1-001",
+      "first_alert_date": "2021-03-19",
+      "time_to_alert_days": 0,
+      "first_signal_ok": true
+     },
+     "D4": {
+      "alerts": 0,
+      "items": 29,
+      "first_alert": null,
+      "first_alert_date": null,
+      "warning_time_days": null
+     }
+    },
+    "false_alarms": {
+     "count": 0,
+     "distractors": 24,
+     "per_100_distractors": 0.0,
+     "per_window": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0
+     },
+     "items": []
+    },
+    "alerts_total": 16
+   },
+   "cost": {
+    "items": 77,
+    "by_model": {
+     "anthropic:claude-haiku-5-5": {
+      "input_tokens": 548270,
+      "output_tokens": 58798,
+      "requests": 123,
+      "usd": 0.084226,
+      "usd_per_item": 0.0010938441558441558,
+      "input_tokens_per_item": 7120.38961038961,
+      "output_tokens_per_item": 763.6103896103896
+     },
+     "anthropic:claude-sonnet-5-5": {
+      "input_tokens": 37418,
+      "output_tokens": 20546,
+      "requests": 16,
+      "usd": 0.280296,
+      "usd_per_item": 0.003640207792207792,
+      "input_tokens_per_item": 485.94805194805195,
+      "output_tokens_per_item": 266.83116883116884
+     }
+    },
+    "usd_total": 0.364522,
+    "usd_per_item": 0.004734051948051948,
+    "tokens_per_item": 8636.77922077922,
+    "latency_ms_per_item": 7370.883116883117
+   },
+   "flagged": []
+  },
+  "budget_trips": 0,
+  "cases": {
+   "D1": 1
+  },
+  "citations": {
+   "notes": 17,
+   "options": 50,
+   "citations": 73,
+   "citations_resolved": 73,
+   "invalid_numbers": 0,
+   "quotes_ok": 49,
+   "options_without_citation": 0,
+   "options_only_superseded": 0,
+   "notes_all_valid": 16
+  }
+ }
+}

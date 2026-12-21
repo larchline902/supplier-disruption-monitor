@@ -1,0 +1,50 @@
+{
+ "cases": [
+  {
+   "case_id": "CASE-001",
+   "entity_ids": [
+    "S21"
+   ],
+   "status": "open",
+   "opened": "2025-10-08",
+   "updated": "2025-10-24",
+   "closed": null,
+   "severity": 3,
+   "peak_severity": 3,
+   "stage": "impact",
+   "alert_ids": [
+    "ALERT-0001",
+    "ALERT-0002"
+   ],
+   "history": [
+    {
+     "date": "2025-10-08",
+     "item_id": "D7-007",
+     "action": "opened",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2025-10-10",
+     "item_id": "D7-010",
+     "action": "updated",
+     "severity": 3,
+     "stage": "impact"
+    },
+    {
+     "date": "2025-10-24",
+     "item_id": "D7-021",
+     "action": "partly_recovered",
+     "severity": null,
+     "stage": "recovery",
+     "entity_ids": [
+      "S22"
+     ]
+    }
+   ],
+   "recovered_entity_ids": [
+    "S22"
+   ]
+  }
+ ]
+}

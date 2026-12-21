@@ -1,0 +1,20 @@
+part_id,name,commodity,kind,primary_supplier_id,primary_site_id,alt_supplier_id,alt_site_id,alt_qualification_weeks,sole_source,unit_cost_chf,lead_time_weeks,inventory_days,inbound_lane_id
+PT01,Motor control MCU (32-bit automotive grade),semiconductors,component,S01,SS01,,,,yes,6.50,26,45,L3
+PT02,Battery management MCU,semiconductors,component,S02,SS02,S04,SS06,12,no,3.20,24,35,L4
+PT03,Power MOSFET 80 V,semiconductors,component,S03,SS04,S04,SS05,8,no,0.90,20,40,L5
+PT04,Display MCU,semiconductors,component,S03,SS03,,,,yes,2.40,24,40,L4
+PT05,NdFeB magnet set (mid-drive rotor),rare-earth magnets,component,S05,SS07,S09,SS11,10,no,38.00,12,60,L1
+PT06,NdFeB magnet set (hub rotor),rare-earth magnets,component,S06,SS08,,,,yes,30.00,12,50,L1
+PT07,High-temperature NdFeB magnets (servo rotor),rare-earth magnets,component,S07,SS09,S08,SS10,16,no,55.00,14,55,L1
+PT08,21700 Li-ion cell,battery cells,component,S10,SS12,S11,SS13,20,no,3.10,16,40,L2
+PT09,BMS PCB assembly,electronics,subassembly,S12,SS14,,,,yes,18.00,8,10,L5
+PT10,Motor controller PCB assembly,electronics,subassembly,S12,SS14,,,,yes,42.00,8,10,L5
+PT11,Display PCB assembly,electronics,subassembly,S13,SS15,,,,yes,22.00,8,15,L5
+PT12,Enamelled copper winding wire (kg),copper wire,component,S14,SS16,,,,yes,14.00,6,30,L5
+PT13,Precision ball bearing,bearings,component,S15,SS17,S16,SS18,4,no,2.80,8,30,L5
+PT14,Sintered planetary gear set,metal parts,component,S17,SS19,,,,yes,16.00,10,30,L5
+PT15,Die-cast motor housing,aluminium castings,component,S18,SS20,,,,yes,21.00,10,25,L5
+PT16,Connector,connectors,component,S19,SS21,,,,yes,0.60,6,45,L5
+PT17,Servo power device,semiconductors,component,S04,SS05,S03,SS04,8,no,1.80,20,40,L5
+PT18,Servo encoder,encoders,component,S20,SS22,,,,yes,45.00,10,30,L5
+PT19,Servo drive PCB assembly,electronics,subassembly,S12,SS14,,,,yes,95.00,8,10,L5

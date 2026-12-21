@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#1F6F5C"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+enableStaticServing = true  # app/static: the bundled fonts (docs/ux-plan.md section 9)

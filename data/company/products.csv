@@ -1,0 +1,6 @@
+product_id,name,description,plant,annual_units,unit_price_chf,annual_revenue_chf,gross_margin_pct,finished_goods_days
+P1,TD-M90 mid-drive motor,85 Nm e-bike mid-drive motor with integrated controller,Winterthur CH,160000,600,96000000,34,20
+P2,TD-H45 cargo hub motor,Rear hub motor for cargo e-bikes,Winterthur CH,75000,400,30000000,28,25
+P3,TD-B750 battery pack,750 Wh frame-integrated e-bike battery,Brno CZ,128000,500,64000000,22,15
+P4,TD-C2 display unit,Handlebar display and control unit,Winterthur CH,140000,100,14000000,40,30
+P5,TD-S400 servo motor and drive,400 W servo motor with drive for packaging machines,Brno CZ,45000,800,36000000,38,20

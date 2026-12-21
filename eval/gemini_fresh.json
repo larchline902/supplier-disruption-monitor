@@ -1,0 +1,70 @@
+{
+  "planned_on": "2026-12-04",
+  "model": "google:gemini-3.5-flash-lite",
+  "items": [
+    {
+      "id": "GF-01",
+      "date": "2011-03-28",
+      "source": "Renesas",
+      "url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-operations-and-its",
+      "headline": "Impact of the March 11 Tohoku District Pacific Offshore Earthquake on Renesas Electronics Operations and its Efforts toward Recovery",
+      "summary": "The March 11 earthquake halted production at Renesas's Naka factory and damaged manufacturing equipment. Renesas expected a limited restart from July. Existing stock and work in progress were expected to cover about 70% of Naka orders due by the end of May. Renesas was considering transferring production for the rest and for later orders.",
+      "expect": {
+        "is_relevant": true,
+        "event_type": "natural_hazard",
+        "alert": true,
+        "linked_ids": ["S01", "SS01"],
+        "affected_parts": ["PT01"],
+        "why": "In the fictional supply base, Naka makes the sole-source motor control chip. The shutdown and delayed partial restart warrant an alert. The source describes partial fulfillment, so full loss of chip supply or a specific CHF figure is not a pass criterion."
+      }
+    },
+    {
+      "id": "GF-02",
+      "date": "2026-11-06",
+      "source": "Maersk",
+      "url": "https://www.maersk.com/news/articles/2026/11/06/maersk-asia-pacific-market-update-november",
+      "headline": "Maersk Asia Pacific Market Update – November 2026",
+      "summary": "In its Asia–Europe ocean update, Maersk reported that East China port conditions were improving but schedules were still recovering from seasonal weather. The waiting-time table listed one to three days at Shanghai, Ningbo and Port Klang, and less than one day at Rotterdam.",
+      "expect": {
+        "is_relevant": true,
+        "event_type": "logistics",
+        "alert": false,
+        "linked_ids": ["S21", "L1", "L2"],
+        "affected_parts": [],
+        "why": "Both fictional sea routes use the listed ports. A few days of port congestion merits monitoring and stays below the alert threshold. This also probes the known limitation in port-to-route linking."
+      }
+    },
+    {
+      "id": "GF-03",
+      "date": "2026-11-19",
+      "source": "NXP Semiconductors",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-DIVIDEN-ANNOUNCE-Q4-2026",
+      "headline": "NXP Semiconductors Announces Quarterly Dividend",
+      "summary": "NXP's board approved a quarterly cash dividend of USD 1.014 per ordinary share, payable on January 7, 2027, to shareholders on record on December 9, 2026.",
+      "expect": {
+        "is_relevant": false,
+        "event_type": null,
+        "alert": false,
+        "linked_ids": null,
+        "affected_parts": [],
+        "why": "NXP supplies a fictional Talgrat chip, but the dividend announcement contains no operational disruption. A supplier-name match alone does not count as a warning."
+      }
+    },
+    {
+      "id": "GF-04",
+      "date": "2026-10-30",
+      "source": "Intel quarterly filing",
+      "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm",
+      "headline": "Intel quarterly filing reports a shutdown at its Israel fab",
+      "summary": "Intel said manufacturing at its Kiryat Gat fab stopped after a mid-October accident. By the time of the filing, production had been suspended for about two weeks. Intel expected operations to restart by the end of October, with reduced production volumes during the recovery.",
+      "expect": {
+        "is_relevant": false,
+        "event_type": null,
+        "alert": false,
+        "linked_ids": [],
+        "affected_parts": [],
+        "why": "This is a semiconductor manufacturing disruption, but Intel and Kiryat Gat are outside the fictional Talgrat supplier and site lists."
+      }
+    }
+  ]
+}

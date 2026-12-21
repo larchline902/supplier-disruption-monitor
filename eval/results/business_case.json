@@ -1,0 +1,356 @@
+{
+ "one_off_chf": {
+  "MVP build (this project)": 24000,
+  "Pilot, 3 months in shadow mode next to the weekly review": 23400.0,
+  "Productization (ERP master data link, sign-on, logging)": 58000
+ },
+ "run_per_year_chf": {
+  "Licensed news feed": 15000,
+  "Owner of the inbox and the playbooks": 15000.0,
+  "Hosting and model API": 5000.0,
+  "Review of warnings": 1500.0
+ },
+ "one_off_total_chf": 105400.0,
+ "run_total_per_year_chf": 36500.0,
+ "total_cost_chf": 214900.0,
+ "horizon_years": 3,
+ "efficiency_per_year_chf": 20700.0,
+ "net_run_per_year_chf": -15800.0,
+ "cost_per_year_all_in_chf": 50933.333333333336,
+ "margin_per_day_chf": 149917.80821917808,
+ "revenue_per_day_chf": 443835.6164383561,
+ "days_gained_measured": 3.5,
+ "days_gained_range": [
+  2.5,
+  4.5
+ ],
+ "break_even_days": 1.433452119883041,
+ "event_value_upper_chf": 524712.3287671233,
+ "event_value_base_chf": 262356.16438356164,
+ "realised_share": 0.5,
+ "event_year": 2,
+ "tail_days_gained": 64.5,
+ "tail_value_margin_chf": 2422356.164383562,
+ "tail_value_revenue_chf": 7347945.205479452,
+ "stock_value_per_day_chf": 177574.5205479452,
+ "carrying_rate": 0.2,
+ "carry_per_stock_day_chf": 35514.90410958904,
+ "stock_days_banked": 2,
+ "stock_saving_per_year_chf": 71029.80821917808,
+ "stock_released_chf": 355149.0410958904,
+ "break_even_stock_days": 1.4341396833331532,
+ "cumulative_cash_chf": {
+  "no_event": [
+   -105400.0,
+   -121200.0,
+   -137000.0,
+   -152800.0
+  ],
+  "one_event_base": [
+   -105400.0,
+   -121200.0,
+   125356.16438356164,
+   109556.16438356164
+  ],
+  "one_event_upper": [
+   -105400.0,
+   -121200.0,
+   387712.3287671233,
+   371912.3287671233
+  ],
+  "stock_route": [
+   -105400.0,
+   -50170.191780821915,
+   5059.61643835617,
+   60289.424657534255
+  ],
+  "stock_route_one_event": [
+   -105400.0,
+   -50170.191780821915,
+   -32419.83561643835,
+   22809.972602739734
+  ]
+ },
+ "payback_year": {
+  "no_event": null,
+  "one_event_base": 2,
+  "one_event_upper": 2,
+  "stock_route": 2,
+  "stock_route_one_event": 3
+ },
+ "max_cash_out_chf": {
+  "no_event": -152800.0,
+  "one_event_base": -121200.0,
+  "one_event_upper": -121200.0,
+  "stock_route": -105400.0,
+  "stock_route_one_event": -105400.0
+ },
+ "break_even_interval_years": {
+  "base": 5.150971813813383,
+  "upper": 10.301943627626766
+ },
+ "replay_years": 5,
+ "events_outlasting_stock": 1,
+ "observed_interval_years": 5.0,
+ "survey_interval_years": 3.7,
+ "chance_per_year": 0.2,
+ "chance_in_horizon": 0.4879999999999999,
+ "chance_in_5_years": 0.6723199999999999,
+ "expected_payout_per_year_chf": {
+  "base": 52471.23287671233,
+  "upper": 104942.46575342467
+ },
+ "expected_net_chf": {
+  "observed": {
+   "base": 4613.698630136991,
+   "upper": 162027.39726027398
+  },
+  "survey": {
+   "base": 59921.21436504999,
+   "upper": 272642.4287301
+  }
+ },
+ "sensitivity": [
+  {
+   "route": "protection",
+   "assumption": "Days gained on the event",
+   "cases": [
+    [
+     "2.5",
+     34597.26027397261
+    ],
+    [
+     "3.5",
+     109556.16438356164
+    ],
+    [
+     "4.5",
+     184515.0684931507
+    ]
+   ]
+  },
+  {
+   "route": "protection",
+   "assumption": "Share of the days turned into parts",
+   "cases": [
+    [
+     "25%",
+     -21621.91780821918
+    ],
+    [
+     "50%",
+     109556.16438356164
+    ],
+    [
+     "100%",
+     371912.3287671233
+    ]
+   ]
+  },
+  {
+   "route": "protection",
+   "assumption": "Hours of news reading replaced a week",
+   "cases": [
+    [
+     "0",
+     47456.16438356164
+    ],
+    [
+     "5",
+     109556.16438356164
+    ],
+    [
+     "10",
+     171656.16438356164
+    ]
+   ]
+  },
+  {
+   "route": "protection",
+   "assumption": "News feed licence a year",
+   "cases": [
+    [
+     "CHF 30k",
+     64556.16438356164
+    ],
+    [
+     "CHF 15k",
+     109556.16438356164
+    ],
+    [
+     "CHF 5k",
+     139556.16438356164
+    ]
+   ]
+  },
+  {
+   "route": "stock",
+   "assumption": "Carrying cost of stock a year",
+   "cases": [
+    [
+     "10%",
+     -46255.28767123287
+    ],
+    [
+     "20%",
+     60289.424657534255
+    ],
+    [
+     "30%",
+     166834.13698630134
+    ]
+   ]
+  },
+  {
+   "route": "stock",
+   "assumption": "Days of buffer stock released",
+   "cases": [
+    [
+     "1",
+     -46255.28767123287
+    ],
+    [
+     "2",
+     60289.424657534255
+    ],
+    [
+     "3",
+     166834.1369863014
+    ]
+   ]
+  }
+ ],
+ "alternatives": [
+  [
+   "Change nothing",
+   "0",
+   "The weekly review stays; the team hears 3.5 days later on average"
+  ],
+  [
+   "Hold more stock instead",
+   "62,151 a year, and CHF 310,755 tied up",
+   "The same 1.75 days of cover on every part, with certainty"
+  ],
+  [
+   "Buy a risk-monitoring platform",
+   "14,280 to 68,000 a year and up",
+   "Alerts on a mapped supply base; the briefs against Talgrat's own stock and contracts are not included"
+  ],
+  [
+   "The monitor",
+   "36,500 a year, 15,800 net of the reading it replaces",
+   "Warnings, the stock and money check, and a cited draft for a person to approve"
+  ]
+ ],
+ "evidence": [
+  [
+   "Reaction speed decides who gets the parts",
+   "March 2000, a fire at a Philips chip plant that supplied both Nokia and Ericsson. Nokia was on the case within days and checked daily instead of weekly; its production stayed on target. Ericsson's senior managers were briefed in early April; the company put the lost sales at USD 400m or more and left handset manufacturing the next year.",
+   "Wall Street Journal, 29 Jan 2001, 'Trial by Fire'"
+  ],
+  [
+   "Detection time is part of recovery time",
+   "In the time-to-recover and time-to-survive model used at Ford, a company is safe while its stock outlasts the time to recover. Hearing earlier shortens the time to recover day for day, so the same cover needs less stock.",
+   "Simchi-Levi, Schmidt and Wei, Harvard Business Review, 2014"
+  ],
+  [
+   "Long disruptions are regular",
+   "Experts in four industries expect a disruption of a month or longer every 3.7 years.",
+   "McKinsey Global Institute, 2020"
+  ]
+ ],
+ "one_off_parts": {
+  "MVP build (this project)": [
+   [
+    "one engineer for six weeks: 30 days at CHF 800",
+    24000
+   ]
+  ],
+  "Pilot, 3 months in shadow mode next to the weekly review": [
+   [
+    "an analyst compares it with the weekly review one day a week: 13 days at CHF 800",
+    10400
+   ],
+   [
+    "engineering support: 10 days at CHF 800",
+    8000
+   ],
+   [
+    "news feed licence for a quarter",
+    3750.0
+   ],
+   [
+    "hosting and model API for a quarter",
+    1250.0
+   ]
+  ],
+  "Productization (ERP master data link, sign-on, logging)": [
+   [
+    "an integrator: 30 days at CHF 1,400",
+    42000
+   ],
+   [
+    "internal IT and security review: 20 days at CHF 800",
+    16000
+   ]
+  ]
+ },
+ "run_parts": {
+  "Licensed news feed": [
+   "one licence",
+   15000
+  ],
+  "Owner of the inbox and the playbooks": [
+   "0.1 FTE at CHF 150,000",
+   15000.0
+  ],
+  "Hosting and model API": [
+   "hosting CHF 3,000; 1,000 items a day at the measured USD 0.0065 is CHF 2,000",
+   5000.0
+  ],
+  "Review of warnings": [
+   "100 a year, 10 minutes each, CHF 90 an hour",
+   1500.0
+  ]
+ },
+ "stakeholders": [
+  [
+   "Sponsor",
+   "Head of supply chain",
+   "owns the budget line and the four KPI targets"
+  ],
+  [
+   "Users",
+   "The six people in purchasing who read supplier news today",
+   "read the briefs instead of the news"
+  ],
+  [
+   "Approver",
+   "The buyer responsible for the part",
+   "approves, edits or rejects each brief; nothing is sent without it"
+  ],
+  [
+   "IT",
+   "ERP and identity team",
+   "the master data link, sign-on and logging in productization"
+  ],
+  [
+   "Decision at the gate",
+   "CFO",
+   "compares the pilot's KPI results with other funding requests after three months"
+  ],
+  [
+   "Not involved",
+   "Suppliers and carriers",
+   "the system contacts no one and places no orders"
+  ]
+ ],
+ "assumptions": [
+  "Costs are built up from days and rates in the cost table: an internal day at CHF 800, an integrator day at CHF 1,400. They are our estimates for a company of Talgrat's size, not quotes.",
+  "Today the team of six spends 5 hours a week in total on supplier news (Google Alerts, trade press), 46 weeks a year at CHF 90 an hour; the monitor replaces that reading. To confirm with a practitioner.",
+  "Without the monitor the team acts on average 3.5 days after the official impact date (weekly review), as in eval/value.md.",
+  "Base case: 50% of the days gained become days of supply (allocation, spot buys, re-planning), because in a shortage every customer asks the supplier at once and spare parts are scarce. The upper case uses all of them.",
+  "The scenarios place one event that outlasts stock in year 2 of 3. A survey by the McKinsey Global Institute (2020) puts disruptions of a month or longer at one every 3.7 years; in our replay one of five disruptions between 2021 and 2025 outlasted Talgrat's stock.",
+  "Benefits are counted at gross margin, not revenue. Lower safety stock is not counted."
+ ]
+}

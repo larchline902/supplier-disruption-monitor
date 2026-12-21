@@ -1,0 +1,1249 @@
+{
+ "minimal": {
+  "metrics": {
+   "relevance": {
+    "precision": 0.6792452830188679,
+    "recall": 0.972972972972973,
+    "f1": 0.7999999999999999,
+    "tp": 36,
+    "fp": 17,
+    "fn": 1
+   },
+   "event_type": {
+    "accuracy": 0.972972972972973,
+    "n": 37
+   },
+   "severity": {
+    "exact": 0.43243243243243246,
+    "within_one": 0.972972972972973,
+    "n": 37
+   },
+   "linking": {
+    "supplier": {
+     "precision": 0.43478260869565216,
+     "recall": 0.9090909090909091,
+     "f1": 0.5882352941176471,
+     "tp": 10,
+     "fp": 13,
+     "fn": 1
+    },
+    "site": {
+     "precision": 0.25,
+     "recall": 0.6666666666666666,
+     "f1": 0.36363636363636365,
+     "tp": 2,
+     "fp": 6,
+     "fn": 1
+    },
+    "lane": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 61
+    },
+    "all": {
+     "precision": 0.3870967741935484,
+     "recall": 0.16,
+     "f1": 0.22641509433962265,
+     "tp": 12,
+     "fp": 19,
+     "fn": 63
+    }
+   },
+   "alerting": {
+    "disruptions": {
+     "D6": {
+      "alerts": 4,
+      "items": 15,
+      "first_alert": "D6-008",
+      "first_alert_date": "2025-07-31",
+      "time_to_alert_days": 3,
+      "first_signal_ok": false
+     },
+     "D7": {
+      "alerts": 5,
+      "items": 23,
+      "first_alert": "D7-003",
+      "first_alert_date": "2025-10-08",
+      "time_to_alert_days": 0,
+      "first_signal_ok": false
+     }
+    },
+    "false_alarms": {
+     "count": 2,
+     "distractors": 27,
+     "per_100_distractors": 7.407407407407407,
+     "per_window": {
+      "D6": 0,
+      "D7": 0
+     },
+     "items": [
+      "BX-014",
+      "BX-019"
+     ]
+    },
+    "alerts_total": 11
+   },
+   "cost": {
+    "items": 65,
+    "by_model": {
+     "anthropic:claude-haiku-5-5": {
+      "input_tokens": 98213,
+      "output_tokens": 38699,
+      "requests": 65,
+      "usd": 0.029170800000000004,
+      "usd_per_item": 0.0004487815384615385,
+      "input_tokens_per_item": 1510.9692307692308,
+      "output_tokens_per_item": 595.3692307692307
+     }
+    },
+    "usd_total": 0.029170800000000004,
+    "usd_per_item": 0.0004487815384615385,
+    "tokens_per_item": 2106.3384615384616,
+    "latency_ms_per_item": 4015.2153846153847
+   },
+   "flagged": []
+  },
+  "alerts": 11,
+  "budget_trips": 0,
+  "cases": {
+   "D6": 1,
+   "distractor": 1
+  },
+  "flagged": [],
+  "misses": [
+   {
+    "item_id": "D6-001",
+    "date": "2025-07-28",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Bad weather keeps bunkering suspended in Zhoushan"
+   },
+   {
+    "item_id": "D6-002",
+    "date": "2025-07-28",
+    "why": [
+     "relevance"
+    ],
+    "gold": "natural_hazard sev 2, L1, S05, SS07",
+    "predicted": "not relevant",
+    "headline": "Philippines, Japan, China - Tropical Storm CO-MAY, update (GDACS, JTWC, NDRRMC, media) (ECHO Daily Flash of 28 July 2025)"
+   },
+   {
+    "item_id": "D6-003",
+    "date": "2025-07-29",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S05, SS07",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "East China province prepares for typhoon Co-May's comeback"
+   },
+   {
+    "item_id": "D6-004",
+    "date": "2025-07-30",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Typhoon Co-May to hit Shanghai, travel alerts activated"
+   },
+   {
+    "item_id": "D6-005",
+    "date": "2025-07-30",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 3, none",
+    "headline": "Update: Shanghai Evacuates 280,000 Residents as Tropical Storm Arrives"
+   },
+   {
+    "item_id": "D6-006",
+    "date": "2025-07-30",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S05, SS07",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Typhoon Co-May makes landfall in Zhoushan, China"
+   },
+   {
+    "item_id": "D6-007",
+    "date": "2025-07-31",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 1, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Typhoon Co-may brings strong winds, rainfall"
+   },
+   {
+    "item_id": "D6-008",
+    "date": "2025-07-31",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 3, S05, S23, SS07",
+    "headline": "Typhoon Co-May disrupts port operations and transportation in eastern China"
+   },
+   {
+    "item_id": "D6-009",
+    "date": "2025-08-05",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S22",
+    "predicted": "natural_hazard sev 3, S05, S22, SS07",
+    "headline": "Typhoon delays a million containers on Yangtze"
+   },
+   {
+    "item_id": "D6-010",
+    "date": "2025-08-06",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S22",
+    "predicted": "natural_hazard sev 3, S05, S22, SS07",
+    "headline": "Over 1 Million TEUs Delayed in Yangtze River Delta Due to Typhoon Khanun"
+   },
+   {
+    "item_id": "D6-011",
+    "date": "2025-08-07",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, L2",
+    "predicted": "natural_hazard sev 2, S23",
+    "headline": "Port operational updates from around the world (1 \u2013 7 August 2025)"
+   },
+   {
+    "item_id": "D6-012",
+    "date": "2025-08-13",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 3, S05, SS07",
+    "headline": "FREIGHT MARKET UPDATE | WEEK 33 | 2025"
+   },
+   {
+    "item_id": "D6-013",
+    "date": "2025-08-27",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "FREIGHT MARKET UPDATE | WEEK 35 | 2025"
+   },
+   {
+    "item_id": "D6-014",
+    "date": "2025-09-03",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 1, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Shanghai Port handles record 5.02 million TEUs in August"
+   },
+   {
+    "item_id": "BX-006",
+    "date": "2025-09-23",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "natural_hazard sev 3, none",
+    "headline": "Hong Kong and southern China shutter logistics operations as Super Typhoon Ragasa looms"
+   },
+   {
+    "item_id": "BX-007",
+    "date": "2025-09-25",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Hong Kong Port Resumes Operations After Typhoon Ragasa Disruption"
+   },
+   {
+    "item_id": "BX-009",
+    "date": "2025-10-07",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "labour sev 3, none",
+    "headline": "Shipping Backup as Belgian Pilots Stage Work Slowdown Over Pension Reform"
+   },
+   {
+    "item_id": "D7-001",
+    "date": "2025-10-07",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Sjorders Rotterdamse haven staken vanaf woensdag 48 uur"
+   },
+   {
+    "item_id": "D7-002",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Haven ligt stil door 48-uursstaking sjorders bij ILS en Matrans"
+   },
+   {
+    "item_id": "D7-003",
+    "date": "2025-10-08",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S21",
+    "predicted": "labour sev 3, S21",
+    "headline": "Strike action of lashing companies in Rotterdam"
+   },
+   {
+    "item_id": "D7-004",
+    "date": "2025-10-08",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S21",
+    "predicted": "labour sev 3, S21",
+    "headline": "Port of Rotterdam lashing strike to disrupt vessel operations"
+   },
+   {
+    "item_id": "D7-005",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "48-Hour Lashing Strike Halts Container Operations at Port of Rotterdam"
+   },
+   {
+    "item_id": "D7-006",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Stevedores' strike brings container terminals in Rotterdam to a halt"
+   },
+   {
+    "item_id": "D7-007",
+    "date": "2025-10-08",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S21, S22",
+    "predicted": "labour sev 3, S21, S22",
+    "headline": "Rotterdam Containerships Brought to Halt by Lashers' Strike"
+   },
+   {
+    "item_id": "D7-008",
+    "date": "2025-10-09",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Ship Backlog Grows Amidst Lashers' Strike at Rotterdam Port"
+   },
+   {
+    "item_id": "D7-009",
+    "date": "2025-10-10",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Rotterdam port lashers to continue strike for undefined period of time, union says"
+   },
+   {
+    "item_id": "D7-010",
+    "date": "2025-10-10",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2, S21",
+    "predicted": "labour sev 3, S21",
+    "headline": "Rotterdam Container Ops Remains at Standstill as Lashers Extend Strike"
+   },
+   {
+    "item_id": "D7-011",
+    "date": "2025-10-10",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Entrepreneurs file emergency lawsuit to halt Port of Rotterdam strike"
+   },
+   {
+    "item_id": "D7-012",
+    "date": "2025-10-10",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "[Update] Indefinite Lasher Strike Brings Rotterdam Port to a Standstill as Antwerp Faces Pilot Walkout"
+   },
+   {
+    "item_id": "D7-013",
+    "date": "2025-10-11",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Rotterdam port lashers to suspend strike from Monday"
+   },
+   {
+    "item_id": "BX-010",
+    "date": "2025-10-12",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, none",
+    "headline": "Minister of Economic Affairs invokes Goods Availability Act"
+   },
+   {
+    "item_id": "D7-014",
+    "date": "2025-10-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Court orders end to Rotterdam dockworkers' strike until Friday"
+   },
+   {
+    "item_id": "D7-015",
+    "date": "2025-10-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Striking Rotterdam dock workers back to work after court order"
+   },
+   {
+    "item_id": "D7-016",
+    "date": "2025-10-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, S23",
+    "headline": "Update - 13 October: Rotterdam Port strike suspended"
+   },
+   {
+    "item_id": "BX-011",
+    "date": "2025-10-14",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 4, none",
+    "headline": "China Puts Export Controls on Nexperia After Dutch Takeover"
+   },
+   {
+    "item_id": "BX-012",
+    "date": "2025-10-15",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "labour sev 3, none",
+    "headline": "Backlog and delays persist at the Port of Antwerp as pilots maintain \"maximum rest\" actions"
+   },
+   {
+    "item_id": "D7-017",
+    "date": "2025-10-17",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Rotterdam dockworkers suspend strike after collective labor agreement is reached"
+   },
+   {
+    "item_id": "D7-018",
+    "date": "2025-10-17",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Port of Rotterdam strike comes to an end: Agreement reached after 7-day stoppage"
+   },
+   {
+    "item_id": "D7-019",
+    "date": "2025-10-17",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Port of Rotterdam Strike - October 17, 2025"
+   },
+   {
+    "item_id": "D7-020",
+    "date": "2025-10-20",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 1, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Rotterdam lashers' strike wins new agreement"
+   },
+   {
+    "item_id": "BX-013",
+    "date": "2025-10-21",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "other sev 3, none",
+    "headline": "VDA Statement regarding Nexperia"
+   },
+   {
+    "item_id": "BX-014",
+    "date": "2025-10-21",
+    "why": [
+     "relevance",
+     "alert"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 3, S03",
+    "headline": "Europe Auto Industry Braces for Chip Disruption Within Days"
+   },
+   {
+    "item_id": "BX-015",
+    "date": "2025-10-23",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, none",
+    "headline": "Car giant VW warns of production hit from Nexperia chips row"
+   },
+   {
+    "item_id": "D7-021",
+    "date": "2025-10-24",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S22",
+    "predicted": "labour sev 3, S22",
+    "headline": "Potential Port Delays in the Netherlands and Belgium"
+   },
+   {
+    "item_id": "BX-019",
+    "date": "2025-10-29",
+    "why": [
+     "relevance",
+     "alert"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 4, S01, S03, S04",
+    "headline": "Explainer: Why Nexperia is at the centre of an autos chip crisis"
+   },
+   {
+    "item_id": "BX-020",
+    "date": "2025-10-30",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "other sev 3, none",
+    "headline": "Honda Halts Production at Mexico Plant amid Chip Shortage"
+   },
+   {
+    "item_id": "BX-021",
+    "date": "2025-10-31",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "financial sev 3, none",
+    "headline": "Exclusive-Nexperia cuts wafer supplies to Chinese plant, ratcheting up chip disruptions"
+   },
+   {
+    "item_id": "D7-022",
+    "date": "2025-10-31",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 1, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Netherlands - Port of Rotterdam strike suspended after wage agreement - October 31, 2025"
+   },
+   {
+    "item_id": "BX-022",
+    "date": "2025-11-01",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, none",
+    "headline": "China to exempt some Nexperia chips from export ban"
+   },
+   {
+    "item_id": "BX-024",
+    "date": "2025-11-09",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, none",
+    "headline": "China grants exemptions to export curbs on Nexperia chips for civilian use"
+   },
+   {
+    "item_id": "D7-023",
+    "date": "2025-11-18",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 1, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Union members approve new deal for Rotterdam lashing companies"
+   },
+   {
+    "item_id": "BX-026",
+    "date": "2025-11-19",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, none",
+    "headline": "Dutch government suspends takeover of Chinese-owned Nexperia"
+   },
+   {
+    "item_id": "BX-027",
+    "date": "2025-11-19",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 3, none",
+    "headline": "Auto sector grapples with Nexperia disruption amid hopes for Dutch-China talks"
+   },
+   {
+    "item_id": "D6-015",
+    "date": "2025-11-21",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Early warning system secures cargo throughput of largest port"
+   }
+  ],
+  "citations": {
+   "notes": 0,
+   "options": 0,
+   "citations": 0,
+   "citations_resolved": 0,
+   "invalid_numbers": 0,
+   "quotes_ok": 0,
+   "options_without_citation": 0,
+   "options_only_superseded": 0,
+   "notes_all_valid": 0
+  }
+ },
+ "full": {
+  "metrics": {
+   "relevance": {
+    "precision": 0.9,
+    "recall": 0.972972972972973,
+    "f1": 0.935064935064935,
+    "tp": 36,
+    "fp": 4,
+    "fn": 1
+   },
+   "event_type": {
+    "accuracy": 0.972972972972973,
+    "n": 37
+   },
+   "severity": {
+    "exact": 0.8378378378378378,
+    "within_one": 0.972972972972973,
+    "n": 37
+   },
+   "linking": {
+    "supplier": {
+     "precision": 0.4583333333333333,
+     "recall": 1.0,
+     "f1": 0.6285714285714286,
+     "tp": 11,
+     "fp": 13,
+     "fn": 0
+    },
+    "site": {
+     "precision": 0.3333333333333333,
+     "recall": 1.0,
+     "f1": 0.5,
+     "tp": 3,
+     "fp": 6,
+     "fn": 0
+    },
+    "lane": {
+     "precision": null,
+     "recall": 0.0,
+     "f1": null,
+     "tp": 0,
+     "fp": 0,
+     "fn": 61
+    },
+    "all": {
+     "precision": 0.42424242424242425,
+     "recall": 0.18666666666666668,
+     "f1": 0.2592592592592593,
+     "tp": 14,
+     "fp": 19,
+     "fn": 61
+    }
+   },
+   "alerting": {
+    "disruptions": {
+     "D6": {
+      "alerts": 0,
+      "items": 15,
+      "first_alert": null,
+      "first_alert_date": null,
+      "time_to_alert_days": null,
+      "first_signal_ok": false
+     },
+     "D7": {
+      "alerts": 2,
+      "items": 23,
+      "first_alert": "D7-007",
+      "first_alert_date": "2025-10-08",
+      "time_to_alert_days": 0,
+      "first_signal_ok": false
+     }
+    },
+    "false_alarms": {
+     "count": 0,
+     "distractors": 27,
+     "per_100_distractors": 0.0,
+     "per_window": {
+      "D6": 0,
+      "D7": 0
+     },
+     "items": []
+    },
+    "alerts_total": 2
+   },
+   "cost": {
+    "items": 65,
+    "by_model": {
+     "anthropic:claude-haiku-5-5": {
+      "input_tokens": 389057,
+      "output_tokens": 46087,
+      "requests": 71,
+      "usd": 0.0619492,
+      "usd_per_item": 0.0009530646153846154,
+      "input_tokens_per_item": 5985.492307692308,
+      "output_tokens_per_item": 709.0307692307692
+     },
+     "anthropic:claude-sonnet-5-5": {
+      "input_tokens": 4744,
+      "output_tokens": 2405,
+      "requests": 2,
+      "usd": 0.033538,
+      "usd_per_item": 0.0005159692307692308,
+      "input_tokens_per_item": 72.98461538461538,
+      "output_tokens_per_item": 37.0
+     }
+    },
+    "usd_total": 0.0954872,
+    "usd_per_item": 0.001469033846153846,
+    "tokens_per_item": 6804.507692307692,
+    "latency_ms_per_item": 4830.246153846154
+   },
+   "flagged": []
+  },
+  "alerts": 2,
+  "budget_trips": 0,
+  "cases": {
+   "D7": 1
+  },
+  "flagged": [
+   "D7-010"
+  ],
+  "misses": [
+   {
+    "item_id": "D6-001",
+    "date": "2025-07-28",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Bad weather keeps bunkering suspended in Zhoushan"
+   },
+   {
+    "item_id": "D6-002",
+    "date": "2025-07-28",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S05, SS07",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Philippines, Japan, China - Tropical Storm CO-MAY, update (GDACS, JTWC, NDRRMC, media) (ECHO Daily Flash of 28 July 2025)"
+   },
+   {
+    "item_id": "D6-003",
+    "date": "2025-07-29",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S05, SS07",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "East China province prepares for typhoon Co-May's comeback"
+   },
+   {
+    "item_id": "D6-004",
+    "date": "2025-07-30",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Typhoon Co-May to hit Shanghai, travel alerts activated"
+   },
+   {
+    "item_id": "D6-005",
+    "date": "2025-07-30",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Update: Shanghai Evacuates 280,000 Residents as Tropical Storm Arrives"
+   },
+   {
+    "item_id": "D6-006",
+    "date": "2025-07-30",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S05, SS07",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Typhoon Co-May makes landfall in Zhoushan, China"
+   },
+   {
+    "item_id": "D6-007",
+    "date": "2025-07-31",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 1, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "Typhoon Co-may brings strong winds, rainfall"
+   },
+   {
+    "item_id": "D6-008",
+    "date": "2025-07-31",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, S05, S23, SS07",
+    "headline": "Typhoon Co-May disrupts port operations and transportation in eastern China"
+   },
+   {
+    "item_id": "D6-009",
+    "date": "2025-08-05",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S22",
+    "predicted": "natural_hazard sev 2, S05, S22, SS07",
+    "headline": "Typhoon delays a million containers on Yangtze"
+   },
+   {
+    "item_id": "D6-010",
+    "date": "2025-08-06",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, S22",
+    "predicted": "natural_hazard sev 2, S05, S22, SS07",
+    "headline": "Over 1 Million TEUs Delayed in Yangtze River Delta Due to Typhoon Khanun"
+   },
+   {
+    "item_id": "D6-011",
+    "date": "2025-08-07",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1, L2",
+    "predicted": "natural_hazard sev 2, S23",
+    "headline": "Port operational updates from around the world (1 \u2013 7 August 2025)"
+   },
+   {
+    "item_id": "D6-012",
+    "date": "2025-08-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "FREIGHT MARKET UPDATE | WEEK 33 | 2025"
+   },
+   {
+    "item_id": "D6-013",
+    "date": "2025-08-27",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 2, L1",
+    "predicted": "natural_hazard sev 2, none",
+    "headline": "FREIGHT MARKET UPDATE | WEEK 35 | 2025"
+   },
+   {
+    "item_id": "D6-014",
+    "date": "2025-09-03",
+    "why": [
+     "linking"
+    ],
+    "gold": "natural_hazard sev 1, L1",
+    "predicted": "natural_hazard sev 1, none",
+    "headline": "Shanghai Port handles record 5.02 million TEUs in August"
+   },
+   {
+    "item_id": "D7-001",
+    "date": "2025-10-07",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Sjorders Rotterdamse haven staken vanaf woensdag 48 uur"
+   },
+   {
+    "item_id": "D7-002",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Haven ligt stil door 48-uursstaking sjorders bij ILS en Matrans"
+   },
+   {
+    "item_id": "D7-003",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S21",
+    "predicted": "labour sev 2, S21",
+    "headline": "Strike action of lashing companies in Rotterdam"
+   },
+   {
+    "item_id": "D7-004",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S21",
+    "predicted": "labour sev 2, S21",
+    "headline": "Port of Rotterdam lashing strike to disrupt vessel operations"
+   },
+   {
+    "item_id": "D7-005",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "48-Hour Lashing Strike Halts Container Operations at Port of Rotterdam"
+   },
+   {
+    "item_id": "D7-006",
+    "date": "2025-10-08",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Stevedores' strike brings container terminals in Rotterdam to a halt"
+   },
+   {
+    "item_id": "D7-007",
+    "date": "2025-10-08",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S21, S22",
+    "predicted": "labour sev 3, S21, S22",
+    "headline": "Rotterdam Containerships Brought to Halt by Lashers' Strike"
+   },
+   {
+    "item_id": "D7-008",
+    "date": "2025-10-09",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Ship Backlog Grows Amidst Lashers' Strike at Rotterdam Port"
+   },
+   {
+    "item_id": "D7-009",
+    "date": "2025-10-10",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Rotterdam port lashers to continue strike for undefined period of time, union says"
+   },
+   {
+    "item_id": "D7-010",
+    "date": "2025-10-10",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2, S21",
+    "predicted": "labour sev 3, S21",
+    "headline": "Rotterdam Container Ops Remains at Standstill as Lashers Extend Strike"
+   },
+   {
+    "item_id": "D7-011",
+    "date": "2025-10-10",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "Entrepreneurs file emergency lawsuit to halt Port of Rotterdam strike"
+   },
+   {
+    "item_id": "D7-012",
+    "date": "2025-10-10",
+    "why": [
+     "alert",
+     "linking"
+    ],
+    "gold": "labour sev 3, L1, L2",
+    "predicted": "labour sev 3, none",
+    "headline": "[Update] Indefinite Lasher Strike Brings Rotterdam Port to a Standstill as Antwerp Faces Pilot Walkout"
+   },
+   {
+    "item_id": "D7-013",
+    "date": "2025-10-11",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Rotterdam port lashers to suspend strike from Monday"
+   },
+   {
+    "item_id": "D7-014",
+    "date": "2025-10-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Court orders end to Rotterdam dockworkers' strike until Friday"
+   },
+   {
+    "item_id": "D7-015",
+    "date": "2025-10-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Striking Rotterdam dock workers back to work after court order"
+   },
+   {
+    "item_id": "D7-016",
+    "date": "2025-10-13",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, S23",
+    "headline": "Update - 13 October: Rotterdam Port strike suspended"
+   },
+   {
+    "item_id": "D7-017",
+    "date": "2025-10-17",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Rotterdam dockworkers suspend strike after collective labor agreement is reached"
+   },
+   {
+    "item_id": "D7-018",
+    "date": "2025-10-17",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Port of Rotterdam strike comes to an end: Agreement reached after 7-day stoppage"
+   },
+   {
+    "item_id": "D7-019",
+    "date": "2025-10-17",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Port of Rotterdam Strike - October 17, 2025"
+   },
+   {
+    "item_id": "D7-020",
+    "date": "2025-10-20",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 1, L1, L2",
+    "predicted": "labour sev 1, none",
+    "headline": "Rotterdam lashers' strike wins new agreement"
+   },
+   {
+    "item_id": "BX-014",
+    "date": "2025-10-21",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, S03",
+    "headline": "Europe Auto Industry Braces for Chip Disruption Within Days"
+   },
+   {
+    "item_id": "BX-015",
+    "date": "2025-10-23",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, none",
+    "headline": "Car giant VW warns of production hit from Nexperia chips row"
+   },
+   {
+    "item_id": "D7-021",
+    "date": "2025-10-24",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 2, L1, L2, S22",
+    "predicted": "labour sev 2, S22",
+    "headline": "Potential Port Delays in the Netherlands and Belgium"
+   },
+   {
+    "item_id": "BX-019",
+    "date": "2025-10-29",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "trade_policy sev 2, S01, S03, S04",
+    "headline": "Explainer: Why Nexperia is at the centre of an autos chip crisis"
+   },
+   {
+    "item_id": "D7-022",
+    "date": "2025-10-31",
+    "why": [
+     "linking"
+    ],
+    "gold": "labour sev 1, L1, L2",
+    "predicted": "labour sev 2, none",
+    "headline": "Netherlands - Port of Rotterdam strike suspended after wage agreement - October 31, 2025"
+   },
+   {
+    "item_id": "D7-023",
+    "date": "2025-11-18",
+    "why": [
+     "relevance"
+    ],
+    "gold": "labour sev 1, L1, L2",
+    "predicted": "not relevant",
+    "headline": "Union members approve new deal for Rotterdam lashing companies"
+   },
+   {
+    "item_id": "D6-015",
+    "date": "2025-11-21",
+    "why": [
+     "relevance"
+    ],
+    "gold": "not relevant",
+    "predicted": "natural_hazard sev 2, S05, SS07",
+    "headline": "Early warning system secures cargo throughput of largest port"
+   }
+  ],
+  "citations": {
+   "notes": 2,
+   "options": 7,
+   "citations": 8,
+   "citations_resolved": 8,
+   "invalid_numbers": 0,
+   "quotes_ok": 7,
+   "options_without_citation": 0,
+   "options_only_superseded": 0,
+   "notes_all_valid": 2
+  }
+ },
+ "meta": {
+  "items": 65,
+  "prereg_commit": "fc3735f",
+  "embedder": "hash",
+  "expected_alerts": {
+   "D6": [],
+   "D7": [
+    "D7-009",
+    "D7-010",
+    "D7-011",
+    "D7-012"
+   ],
+   "distractor": []
+  },
+  "api_calls": 0,
+  "cache_hits": 134
+ }
+}

@@ -1,0 +1,6 @@
+lane_id,name,mode,origin,destination,route,carriers,transit_days,transit_days_via_cape
+L1,China to Rotterdam,sea,Ningbo / Shanghai CN,Rotterdam NL then rail to Winterthur and Brno,Strait of Malacca; Red Sea; Suez Canal,S21; S22,32,44
+L2,Malaysia to Rotterdam,sea,Port Klang MY,Rotterdam NL then rail to Brno,Strait of Malacca; Red Sea; Suez Canal,S21; S22,26,38
+L3,Japan to Zurich,air,Tokyo Narita JP,Zurich CH,Direct air freight via S23,S23,3,
+L4,Asia back-end to Zurich,air,Kaohsiung TW / Kuala Lumpur MY (assembly and test of US-made wafers),Zurich CH,Air freight via S23,S23,4,
+L5,Europe road,road,DE / AT / IT / LT / SE / FR,Winterthur CH and Brno CZ,Truck,S23,2,

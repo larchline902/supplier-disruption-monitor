@@ -1,0 +1,96 @@
+[
+ {
+  "prompt": "minimal",
+  "runs": {
+   "without": {
+    "summary": {
+     "time_to_alert_D1": 0,
+     "warning_time_D4": -1,
+     "alerts_D1": 23,
+     "alerts_D4": 8,
+     "false_alarms": 4,
+     "per_100": 16.666666666666668,
+     "relevance_f1": 0.8688524590163933,
+     "usd_per_item": 0.008482146753246754
+    },
+    "fired": 0,
+    "answered": 0
+   },
+   "narrow": {
+    "summary": {
+     "time_to_alert_D1": 0,
+     "warning_time_D4": -1,
+     "alerts_D1": 23,
+     "alerts_D4": 8,
+     "false_alarms": 4,
+     "per_100": 16.666666666666668,
+     "relevance_f1": 0.8688524590163933,
+     "usd_per_item": 0.008512276623376624
+    },
+    "fired": 4,
+    "answered": 4
+   },
+   "wide": {
+    "summary": {
+     "time_to_alert_D1": 0,
+     "warning_time_D4": -1,
+     "alerts_D1": 22,
+     "alerts_D4": 10,
+     "false_alarms": 4,
+     "per_100": 16.666666666666668,
+     "relevance_f1": 0.8688524590163933,
+     "usd_per_item": 0.008844185714285713
+    },
+    "fired": 50,
+    "answered": 50
+   }
+  }
+ },
+ {
+  "prompt": "full",
+  "runs": {
+   "without": {
+    "summary": {
+     "time_to_alert_D1": 0,
+     "warning_time_D4": -1,
+     "alerts_D1": 18,
+     "alerts_D4": 4,
+     "false_alarms": 0,
+     "per_100": 0.0,
+     "relevance_f1": 0.9642857142857142,
+     "usd_per_item": 0.006534307792207793
+    },
+    "fired": 0,
+    "answered": 0
+   },
+   "narrow": {
+    "summary": {
+     "time_to_alert_D1": 0,
+     "warning_time_D4": -1,
+     "alerts_D1": 18,
+     "alerts_D4": 4,
+     "false_alarms": 0,
+     "per_100": 0.0,
+     "relevance_f1": 0.9642857142857142,
+     "usd_per_item": 0.006534307792207793
+    },
+    "fired": 1,
+    "answered": 1
+   },
+   "wide": {
+    "summary": {
+     "time_to_alert_D1": 0,
+     "warning_time_D4": -1,
+     "alerts_D1": 18,
+     "alerts_D4": 8,
+     "false_alarms": 0,
+     "per_100": 0.0,
+     "relevance_f1": 0.9549549549549549,
+     "usd_per_item": 0.0072813857142857135
+    },
+    "fired": 24,
+    "answered": 24
+   }
+  }
+ }
+]
