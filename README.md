@@ -14,7 +14,7 @@ Needs [uv](https://docs.astral.sh/uv/). No API key: the app replays the model an
 git clone https://github.com/larchline902/supplier-disruption-monitor
 cd supplier-disruption-monitor
 uv sync
-uv run streamlit run app/app.py     # http://localhost:8501
+uv run streamlit run app/app.py     # opens the app in your browser
 uv run pytest                       # offline, no key
 ```
 
